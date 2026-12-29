@@ -1,6 +1,11 @@
 # Car manuals for agents (in Markdown)
 
-Vehicle documents as structured Markdown with the documents' own figures (WebP), built for AI
+> [!NOTE]
+> Unofficial, community-edited manuals, not published or endorsed by the vehicle manufacturers.
+> Each one attempts to reproduce its source PDF 1:1, but mistakes are possible: for safety
+> matters, check the original document.
+
+Vehicle documents as structured Markdown with the documents' own figures, built for AI
 agents that answer questions about a car and need to show the exact control or part.
 Brand-agnostic, and not limited to official owner's manuals:
 
@@ -12,6 +17,8 @@ Brand-agnostic, and not limited to official owner's manuals:
 |---|---|---|
 | **Toyota** | | |
 | ↳ [Corolla E210 (E21), after the facelift, 2023+](manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md) | Hatchback and Touring Sports, hybrid (HEV) | PZ49X-12T06-EN, 2024 |
+
+Missing a vehicle? [Request a manual](https://github.com/maureis/car-manuals-md-for-agents/issues/new?template=new-manual.yml).
 
 ## Contributing
 

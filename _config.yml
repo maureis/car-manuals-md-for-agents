@@ -1,0 +1,17 @@
+# GitHub Pages (Jekyll): publishes the Markdown as a website, with README.md as the home page.
+# Links between .md files are rewritten to the generated pages (jekyll-relative-links,
+# enabled by default on GitHub Pages).
+title: Car manuals for agents (in Markdown)
+description: Vehicle documents as structured Markdown with the documents' own figures, built for AI agents.
+theme: jekyll-theme-primer
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - tools/
+  - review/
+  - requirements.txt
+  - pytest.ini
+  - .venv/

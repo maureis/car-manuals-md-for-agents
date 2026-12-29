@@ -1,0 +1,66 @@
+name: Request a manual
+description: Ask for a vehicle's owner's manual or another document (supplement) to be added.
+title: "Request: <brand> <model> <generation or years>"
+labels: ["manual request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the request. Describe the vehicle and the document as precisely as you can:
+        each folder in this repository reproduces one edition of one document.
+        Do not attach a PDF you are not allowed to share.
+  - type: dropdown
+    id: document
+    attributes:
+      label: Document type
+      options:
+        - Owner's manual
+        - Supplement (repair guide, service bulletin, recall notice, other)
+    validations:
+      required: true
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      placeholder: Toyota
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and generation
+      description: Model name, generation or chassis code, and years or facelift if known.
+      placeholder: Corolla E210, after the facelift, 2023+
+    validations:
+      required: true
+  - type: input
+    id: variant
+    attributes:
+      label: Body and powertrain
+      placeholder: Touring Sports, hybrid 2.0
+  - type: input
+    id: market
+    attributes:
+      label: Market and language of the document
+      placeholder: Europe, English
+  - type: input
+    id: publication
+    attributes:
+      label: Publication number and issue date
+      description: Printed on the manual, usually on the cover or the last page.
+      placeholder: PZ49X-12T06-EN, 2024
+  - type: input
+    id: source
+    attributes:
+      label: Where the document is available
+      description: A public link to the manufacturer's page or PDF, if there is one.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I could build it myself (see docs/conventions.md and docs/chapter-workflow.md).
