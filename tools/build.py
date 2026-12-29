@@ -27,7 +27,7 @@ from kb import figures, layout, render  # noqa: E402
 from kb.layout import Box, Figure, Line, Table  # noqa: E402
 from kb import anchors, lint, linktarget  # noqa: E402
 from kb.text import slugify, title_matches  # noqa: E402
-from kb.toc import parse_toc  # noqa: E402
+from kb.toc import parse_outline, parse_toc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -132,7 +132,7 @@ def _title_opens_page(doc, pno):
 def cmd_init(args):
     doc = pymupdf.open(args.pdf)
     a, b = (int(x) for x in args.toc.split("-"))
-    toc = parse_toc(doc, list(range(a, b + 1)))
+    toc = parse_outline(doc) if args.outline else parse_toc(doc, list(range(a, b + 1)))
     first = doc[0].get_text()
     pub = re.search(r"\b(P[A-Z0-9]{4}-[A-Z0-9]{5}-[A-Z]{2})\b", first)
     lo = re.search(r"L/O\s*([\d/]+)", first)
@@ -146,6 +146,8 @@ def cmd_init(args):
         "issue": args.issue or (lo[1] if lo else ""),
         "page_count": doc.page_count,
         "toc_pages": [a, b],
+        # this layout: see kb/single.py; "body" is what `check` compares line by line
+        **({"links": "pdf", "reader": "single-column", "body": [30, 568, 395]} if args.outline else {}),
         "front": toc["front"],
         "parts": toc["parts"],
         "back": toc["back"],
@@ -249,7 +251,7 @@ def nav_blocks(order, idx, pages, top):
     else:
         crumb = (
             f"📚 [Index](../../INDEX.md) › [{p['num']} {p['title']}](../README.md) › "
-            f"[{s['num']}. {s['title']}](../README.md#{s['slug']})"
+            f"[{s['num']}. {s['title']}](../README.md#{render.heading_anchor(s['num'] + '. ' + s['title'])})"
         )
     head = f"{crumb} · {span}\n\n| ⬅️ Previous | Next ➡️ |\n|:---|---:|\n| {prev} | {nxt} |"
     foot = f"---\n\n| ⬅️ Previous | ⬆️ Top | Next ➡️ |\n|:---|:---:|---:|\n| {prev} | [Top](#{top}) | {nxt} |\n"
@@ -354,6 +356,8 @@ def render_topic(manual, order, idx, items, figure_name, links):
 def cmd_chapter(args):
     doc = pymupdf.open(args.pdf)
     manual = load_manual(args.manual_id)
+    if manual.get("reader") == "single-column":
+        return chapter_single(args, doc, manual)
     if pdf_links(manual):
         sys.exit("the page reader here does not know this manual's layout; edit its files directly")
     root = manual_dir(args.manual_id)
@@ -399,6 +403,95 @@ def cmd_chapter(args):
     for _, o in mine:  # after relink, which also moves page anchors out of blocks
         f = root / topic_path(*o)
         for page, msg in lint.check(f.read_text()) if f.exists() else []:
+            print(f"lint p.{page} {f.name}: {msg}")
+
+
+def chapter_single(args, doc, manual):
+    """Draft a part of a manual set in one column (kb/single.py): a topic is a range of pages."""
+    from kb import single
+
+    root = manual_dir(args.manual_id)
+    first, last = part_pages(manual, args.part, doc)
+    order = topics_in_order(manual)
+    slug = find_part(manual, args.part)["slug"]
+    mine = [(i, o) for i, o in enumerate(order) if o[0]["slug"] == slug]
+    names = json.loads(Path(args.names).read_text()) if args.names else {}
+    links, cache, unnamed = page_links(manual, doc), {}, {}
+    # a printed reference to a part title page opens the part's README, which stands in for it
+    titles = {p["sections"][0]["topics"][0]["page"] - 1: p["slug"] for p in manual["parts"]}
+    blank = lambda n: len(doc[n - 1].get_text().split()) <= 12 and not doc[n - 1].get_images()
+    for k, (idx, (p, s, t)) in enumerate(mine):
+        path = topic_path(p, s, t)
+        out = root / path
+        if out.exists() and not args.force:
+            print(f"skip {path} (exists; --force to overwrite)")
+            continue
+        end = mine[k + 1][1][2]["page"] - 1 if k + 1 < len(mine) else last
+        while k + 1 == len(mine) and end > t["page"] and blank(end):
+            end -= 1
+        used, boxed = {}, set()
+
+        def target(page):
+            here = os.path.dirname(path)
+            if page in titles:
+                return os.path.relpath(f"{titles[page]}/README.md", here)
+            return f"{os.path.relpath(links[page][0], here)}#page-{page}"
+
+        def figure(page, index):
+            base = f"p{page:03d}-{index}"
+            digest = cache[page].digest[index]
+            alt = names.get(base) or names.get(digest)
+            if not alt:
+                unnamed.setdefault(digest or base, base)
+            if alt and alt.startswith("`"):
+                boxed.add((page, index))
+                return None, alt
+            used[(page, index)] = f"{base}-{slugify(alt)}.webp" if alt else f"{base}.webp"
+            return used[(page, index)], alt or f"Figure, page {page}"
+
+        if p.get("matter") and t["title"] == "Index":
+            body, flags = single.index_body(doc, t["page"], end, target), []
+        else:
+            body, flags = single.topic_body(doc, t["page"], end, target, figure, cache)
+        for page, msg in flags:
+            print(f"note p.{page}: {msg}")
+        shown = end
+        while shown > t["page"] and blank(shown):  # a blank page keeps its anchor, not its number
+            shown -= 1
+        title_line = next((ln for ln in body.split("\n") if ln.startswith("# ")), "# " + t["title"])
+        top = render.heading_anchor(title_line[2:].replace("\\", ""))
+        head, foot = nav_blocks(order, idx, [t["page"], shown], top)
+        front = ["---", f"title: {json.dumps(t['title'], ensure_ascii=False)}"]
+        if p.get("matter"):
+            front.append(f"part: {json.dumps(p['title'])}")
+        else:
+            front += [f"part: {json.dumps(str(p['num']) + ' ' + p['title'], ensure_ascii=False)}",
+                      f"section: {json.dumps(s['num'] + '. ' + s['title'], ensure_ascii=False)}"]
+        front += [f"pages: [{t['page']}, {shown}]", "---"]
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text("\n".join(front) + "\n\n" + head + "\n\n" + body + "\n\n" + foot)
+        for old in (out.parent / "figures").glob("*.webp"):  # an earlier draft's figures of these pages
+            if t["page"] <= int(old.name[1:4]) <= end:
+                old.unlink()
+        for (page, index), name in used.items():
+            (out.parent / "figures").mkdir(exist_ok=True)
+            data, _ = figures.export_webp(doc, page - 1, cache[page].rect_of[index], icon=cache[page].digest[index] is not None)
+            (out.parent / "figures" / name).write_bytes(data)
+        lost = [i for n in range(t["page"], end + 1) if n in cache for i in cache[n].rect_of if (n, i) not in used and (n, i) not in boxed]
+        if lost:
+            print(f"figures not placed in {path}: {lost}")
+    print(f"part {args.part}: pages {first}-{last}, {len(mine)} topics")
+    if "text" in cache:
+        print("line-end hyphens:", "; ".join(f"{a} ({v})" for (a, _), v in sorted(cache["text"].joins.items()) if v != "joined"))
+    if unnamed:
+        print(f"{len(unnamed)} pictures without a description:", unnamed)
+    if args.no_relink:
+        return
+    pending = relink(manual, doc, root)
+    print(f"{len(pending)} pending page links (target not built yet)")
+    for _, o in mine:
+        f = root / topic_path(*o)
+        for page, msg in lint.check(f.read_text()):
             print(f"lint p.{page} {f.name}: {msg}")
 
 
@@ -649,6 +742,8 @@ def main():
     a.add_argument("pdf")
     a.add_argument("manual_id")
     a.add_argument("--toc", required=True, help="printed TOC pages, e.g. 2-5")
+    a.add_argument("--outline", action="store_true",
+                   help="take the contents from the PDF bookmarks and use the single-column reader (kb/single.py)")
     a.add_argument("--title", default="Owner's Manual")
     a.add_argument("--model", help="model as printed on the cover, e.g. \"Corolla HEV HB-TS\"")
     a.add_argument("--publication", help="publication number (guessed from the cover if omitted)")
@@ -659,6 +754,10 @@ def main():
     c.add_argument("manual_id")
     c.add_argument("part", help="part number, or front / back for the front or back matter")
     c.add_argument("--force", action="store_true")
+    c.add_argument("--no-relink", action="store_true",
+                   help="single-column reader: write only this part's files, so parts can be drafted at the same time; "
+                        "run relink once afterwards")
+    c.add_argument("--names", help="single-column reader: JSON of figure descriptions by name (p017-2) or image digest")
     c.set_defaults(fn=cmd_chapter)
     r = sub.add_parser("rename")
     r.add_argument("manual_id")

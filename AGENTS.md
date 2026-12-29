@@ -55,8 +55,8 @@ The tooling that built the Corolla manual is there to help:
 Setup: Python 3.14 venv in `.venv/` (`pip install -r requirements.txt`). Run tools as
 `./.venv/bin/python -W ignore tools/build.py …` from the repository root and tests as
 `./.venv/bin/python -m pytest`. Page tests are pinned to the Corolla edition
-PZ49X-12T06-EN: set `MANUAL_PDF` to its path to run them; without it they are skipped. If
-you change the tooling, keep these tests green.
+PZ49X-12T06-EN: set `MANUAL_PDF` to its path to run them; without it they are skipped
+(`MULTIMEDIA_PDF` does the same for the multimedia manual PZ49X-9AQ49-EN). If you change the tooling, keep these tests green.
 
 ## Where to start
 

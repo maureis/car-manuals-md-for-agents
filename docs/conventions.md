@@ -124,6 +124,8 @@ and a breadcrumb without a chapter page: `📚 [Index](../INDEX.md) › Front ma
 | `●` bullet | `- ` list item |
 | Grey step numbers `1`, `2` | ordered list |
 | `▶ Type A` | bold line `**Type A**` |
+| Heading in a white bar with a grey block (multimedia manual, p. 83) | `### Heading`; inside a WARNING/NOTICE/INFORMATION box `#### Heading` |
+| "Related Links" at the end of a section | bold line `**Related Links**`, then the links as a list, where printed |
 | Bold callout number of a figure legend (`1` Light switch) | list item `- **1** Light switch`, so the number stays as printed |
 | Page reference printed as `see page 8` or `Memory function 115` | `see [page 8](…#page-8)`, `[115](…#page-115)` |
 | Boxed letter `A` (figure callout, legend) | `` `A` `` |
@@ -163,6 +165,9 @@ A page link whose target topic is not built yet carries the title `"pending"`:
 `tools/build.py relink` rewrites every page link and the navigation in place and drops the
 mark once the target file and its page anchor exist.
 
+A printed reference to a part's title page (which gets no file) opens that part's `README.md`,
+which stands in for it (multimedia manual, p. 17 "→P.179").
+
 Text the manual prints with a typo stays as printed (e.g. "itmay", p. 85).
 
 An icon printed in front of a heading goes inline at the start of the heading, and a
@@ -195,6 +200,9 @@ anchors and are listed as `omitted_text: "410–413"`.
 ```
 
 - Printed DANGER → `[!CAUTION]`, like WARNING.
+- Printed INFORMATION (a framed box, multimedia manual p. 14) → `[!NOTE]`.
+- A box whose head is printed again on the next page in mid-sentence is one box: the repeated
+  label is left out (multimedia manual, p. 261).
 - Printed WARNING (death or injury) → `[!CAUTION]`; printed NOTICE (damage) → `[!WARNING]`.
 - The printed label stays as the first bold line, so the original wording survives.
 

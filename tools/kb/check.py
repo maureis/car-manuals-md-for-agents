@@ -8,6 +8,7 @@ expression whose first group is the page and whose optional second group holds f
 (", 136, 140"). Default: Toyota's "→P.200".
 """
 
+import html
 import os
 import re
 import unicodedata
@@ -66,47 +67,80 @@ def _counted_links(line, xref=re.compile(TOYOTA_XREF)):
     return n
 
 
+def topic_range(text):
+    m = re.search(r"^pages: \[(\d+), (\d+)\]", text, re.M)
+    return int(m[1]), int(m[2])
+
+
 def _printed_lines(manual, doc, root, topics, issues, stats):
     """Every printed line of a built chapter is in its files, and nothing else is.
 
     Compared as letters and digits only, so wrapping, hyphens and markup do not count. Needs
     chapters that start on a page of their own, and manual.json "body": the height range of the
     text between running header and footer. Pages under "omitted_text" are not compared."""
-    top, bottom = manual["body"]
+    from .single import page_refs
+
+    top, bottom, right = (manual["body"] + [10**6])[:3]  # right: where the chapter tab begins
+    single = manual.get("reader") == "single-column"
     letters = lambda s: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s))
     chapters = [(p, s) for p in manual["parts"] for s in p["sections"]]
+    if single:  # numbered sections, and pages between parts (title pages) that belong to no topic
+        chapters = [(p, s | {"page": s["topics"][0]["page"]}) for p, s in chapters]
+        for kind in ("front", "back"):
+            chapters += [({"slug": f"{kind}-matter"}, {"slug": "", "title": kind, "page": t["page"], "topics": [t]}) for t in manual[kind]]
     for i, (p, s) in enumerate(chapters):
         folder = root / p["slug"] / (s["slug"] or "")
         files = [folder / f'{t["slug"]}.md' for t in s["topics"]]
         if not all(f in topics for f in files) or any(omitted_pages(topics[f]) for f in files):
             continue
-        last = chapters[i + 1][1]["page"] - 1 if i + 1 < len(chapters) else manual["last_page"]
+        if single:
+            last = max(topic_range(topics[f])[1] for f in files)
+        else:
+            last = chapters[i + 1][1]["page"] - 1 if i + 1 < len(chapters) else manual["last_page"]
         md = ""
         for f in files:
             body = topics[f]
             body = body[re.search(r'^<a id="page-', body, re.M).start(): body.rindex("\n---\n")]
             body = re.sub(r"!\[[^\]]*\]\([^)]*\)|^> \[!\w+\]$", "", body, flags=re.M)
-            body = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body)
-            md += re.sub(r"<[^>]+>", "", body)
-        printed = sum(len(doc[p - 1].get_links()) for p in range(s["page"], last + 1))
-        linked = sum(len(re.findall(r"#page-\d+", topics[f])) for f in files)
+            # (inside an HTML table "[Link key](1)" is text, not a link)
+            body = re.sub(r"^(?!\s*<tr>).*$", lambda m: re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", m[0]), body, flags=re.M)
+            md += html.unescape(re.sub(r"<[^>]+>", "", body))
+        if single:  # a reference wrapped over two lines is two links in the PDF: compare the targets
+            printed = sorted({(n, to) for n in range(s["page"], last + 1) for _, to in page_refs(doc[n - 1])})
+            printed = sorted({to for _, to in printed})
+            starts = {t["sections"][0]["topics"][0]["page"] - 1 for t in manual["parts"]}  # part title pages
+            linked = sorted({int(x) for f in files for x in re.findall(r"#page-(\d+)", topics[f])})
+            printed = [x for x in printed if x not in starts]
+        else:
+            printed = sum(len(doc[p - 1].get_links()) for p in range(s["page"], last + 1))
+            linked = sum(len(re.findall(r"#page-\d+", topics[f])) for f in files)
         if printed != linked:
             issues["chapter with other links than printed"].append((s["title"], printed, linked))
         partly = set().union(*(omitted_pages(topics[f], "omitted_text") for f in files))
+        boxes = md
         md, size, title = letters(md), 0, letters(s["title"])
+        heads = defaultdict(list)  # page -> its printed lines
         for page in range(s["page"], last + 1):
             for b in doc[page - 1].get_text("dict")["blocks"]:
                 for ln in b.get("lines", []):
-                    if not top < ln["bbox"][1] < bottom:
+                    if not top < ln["bbox"][1] < bottom or ln["bbox"][0] > right:
                         continue
                     line = letters("".join(x["text"] for x in ln["spans"]))
                     if s.get("split") and page == s["page"] and line and title.startswith(line):
                         title = title[len(line):]  # the title of a split chapter heads its README
                         continue
                     size += len(line)
+                    heads[page].append(line)
                     stats["printed lines compared"] += 1
                     if line not in md and page not in partly:
                         issues["printed line not in the Markdown"].append((s["title"], page, "".join(x["text"] for x in ln["spans"])))
+        if single:
+            size += sum(n for p, n in manual.get("picture_letters", {}).items() if s["page"] <= int(p) <= last)
+            for t in s["topics"]:  # a title printed only in the running header (alphabetical index)
+                size += len(letters(t["title"])) if letters(t["title"])[:12] not in "".join(heads[t["page"]]) else 0
+            for label in ("WARNING", "NOTICE", "INFORMATION"):  # a box's head repeated on its next page is left out
+                again = sum(1 for p, lines in heads.items() if p > s["page"] and lines[:1] == [label])
+                size -= len(label) * min(again, max(0, sum(x.count(label) for x in heads.values()) - boxes.count(f"**{label}**")))
         if size != len(md) and not partly:
             issues["chapter text longer or shorter than printed"].append((s["title"], f"{len(md) - size:+d} characters"))
 
@@ -164,7 +198,7 @@ def run(manual, doc, root):
             issues["page link outside the target topic's pages"].append((rel(f), frag, rel(dest), rng[dest]))
 
     for f, t in text.items():
-        for m in MD_LINK.finditer(t):
+        for m in MD_LINK.finditer(re.sub(r"^\s*<tr>.*$", "", t, flags=re.M)):
             if not m[1]:
                 check_link(f, m[3], m[2] if "#page-" in m[3] else None, True)
         for m in HTML_LINK.finditer(t):
@@ -205,8 +239,8 @@ def run(manual, doc, root):
             if not m:
                 continue
             page, j = int(m[1]), i + 1
-            if len(page_words(page).split()) <= 3:
-                continue  # no text layer beyond the page number and running header (certification pages)
+            if len(page_words(page).split()) <= (5 if manual.get("reader") == "single-column" else 3):
+                continue  # no text layer beyond the page number, running header and chapter tab (certification pages)
             while j < len(lines) and (not lines[j].strip(" >") or ANCHOR_LINE.fullmatch(lines[j])
                                       or re.fullmatch(r">?\s*(!\[.*\)|\[!\w+\])\s*", lines[j])):
                 j += 1

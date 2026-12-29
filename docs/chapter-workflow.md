@@ -18,6 +18,9 @@ chapter ends up on the review page.
    The tools assume the printed page number equals the PDF page number counted from 1
    (printed page N is `doc[N - 1]` in PyMuPDF), as in the first manual. Check this on a few
    pages; a manual with an offset or unnumbered front pages needs the mapping added first.
+   A manual whose PDF bookmarks list every topic needs no printed contents pages:
+   `--outline` instead of `--toc` takes the tree from the bookmarks. It also sets
+   `"reader": "single-column"`; see "Manuals set in one column" below.
 3. Build its first chapter with the steps below and expect to adapt the reader. It is tuned to
    the Toyota layout of the first manual:
    - `tools/kb/toc.py`: TOC entry, section (`1-1.`) and part patterns;
@@ -274,6 +277,31 @@ after each page anchor on that PDF page, every printed cross-reference linked, e
 file used under its page's anchor, INDEX and README page ranges, and topic start pages against
 `manual.json`. Done when it reports no findings. (Run before the last chapter, it reports the
 links to unbuilt topics as missing targets.)
+
+## Manuals set in one column
+
+The Corolla multimedia manual (PZ49X-9AQ49-EN) has a layout of its own: one column, framed
+figures at the side, every topic on a page of its own, every page reference a link in the PDF.
+`"reader": "single-column"` in `manual.json` selects `tools/kb/single.py`; its docstring lists what
+it relies on. Differences from the steps above:
+
+- **Descriptions of pictures.** The same icon is printed dozens of times. `chapter --names <json>`
+  takes descriptions by figure (`"p017-1"`) or by image digest (every copy of an icon at once),
+  and names the files with them. The run lists the pictures without a description by digest. A
+  description of a boxed letter printed as a picture is the letter itself (`` "`B`" ``): it becomes
+  text. Count those letters per page in `manual.json` `"picture_letters"`, so `check` can compare
+  the length of the text.
+- **The same picture is not always the same meaning.** On p. 128 one image stands for "show" and
+  "hide" the main menu, and only its orientation on the page differs. A name by figure wins over
+  a name by digest: check icon pairs against the page.
+- **Fast rebuilds.** `chapter --no-relink` skips the relink, so the parts can be drafted in
+  parallel (they write to different folders) and relinked once at the end.
+- **Hand-written parts** (certification scans, text printed as a picture, the pictorial index)
+  belong in a script that is run after each rebuild, not in the drafts.
+- **Marks cut from a scanned page** are rendered from the page itself: `export_webp` isolates the
+  figure and drops a picture that is larger than the crop.
+- **`check` compares every printed line** (`"body"`) and the length of each section. It found
+  lost and doubled text that the page review had missed; run it after every reader fix.
 
 ## Building several chapters in parallel
 

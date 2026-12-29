@@ -369,12 +369,13 @@ def isolate(doc, pno, pad):
     return tmp
 
 
-def export_webp(doc, pno, rect):
+def export_webp(doc, pno, rect, icon=False):
     """Lossless palette WebP of one figure (0-based page index), rendered from an isolated page.
 
+    icon: cut just inside its edge, so the bracket printed beside it leaves no trace.
     Returns (bytes, palette label).
     """
     pad = rect + (-1, -1, 1, 1)
     iso = isolate(doc, pno, pad)
-    px = iso[0].get_pixmap(clip=pad, dpi=DPI)
+    px = iso[0].get_pixmap(clip=rect + (0.4, 0.4, -0.4, -0.4) if icon else pad, dpi=DPI)
     return webp_bytes(Image.frombytes("RGB", (px.width, px.height), px.samples))

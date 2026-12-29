@@ -92,3 +92,31 @@ def parse_toc(doc, pages):
             s["slug"] = f'{s["num"]}-{slugify(s["title"])}'
     parts.sort(key=lambda p: p["num"])
     return {"front": front, "parts": parts, "back": back}
+
+
+def parse_outline(doc):
+    """The same structure as parse_toc from the PDF's bookmarks: parts "1 …", sections "1-1. …",
+    topics below them; other top entries are front matter (their children) or the index."""
+    front, back, parts = [], [], []
+    clean = lambda t: re.sub(r"\s+", " ", t).strip()
+    entry = lambda t, page: {"title": t, "slug": slugify(t), "page": page}
+    top = section = None
+    for level, title, page, *_ in doc.get_toc():
+        title = clean(title)
+        if level == 1:
+            m = re.match(r"(\d+) (.+)$", title)
+            section = None
+            top = {"num": int(m[1]), "title": m[2], "sections": [], "slug": f"{m[1]}-{slugify(m[2])}"} if m else title
+            if m:
+                parts.append(top)
+            elif title == "Index":
+                back.append(entry("Index", page))
+        elif level == 2 and isinstance(top, dict):
+            num, _, name = title.partition(". ")
+            section = {"num": num, "title": name, "topics": [], "slug": f"{num}-{slugify(name)}"}
+            top["sections"].append(section)
+        elif level == 2:
+            front.append(entry(title, page))
+        elif level == 3 and section is not None:
+            section["topics"].append(entry(title, page))
+    return {"front": front, "parts": parts, "back": back}

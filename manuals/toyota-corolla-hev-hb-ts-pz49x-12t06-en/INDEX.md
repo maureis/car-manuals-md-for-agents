@@ -16,6 +16,8 @@ How to use this index:
 - **Variants** lists what the topic depends on, such as body type, engine, market or equipment.
   The manual covers several vehicles, so check that the passage applies before answering.
 - Answer with the topic, section and page number.
+- For the multimedia system (screen, navigation, audio, phone, Apple CarPlay, Android Auto) see also
+  the [Multimedia Owner's Manual, PZ49X-9AQ49-EN](../toyota-corolla-hev-hb-ts-multimedia-pz49x-9aq49-en/INDEX.md).
 
 ## Front matter
 
