@@ -5,6 +5,10 @@ title: Car manuals for agents (in Markdown)
 description: Vehicle documents as structured Markdown with the documents' own figures, built for AI agents.
 theme: jekyll-theme-primer
 
+# Generates /sitemap.xml (a GitHub Pages whitelisted plugin).
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 kramdown:
   input: GFM
