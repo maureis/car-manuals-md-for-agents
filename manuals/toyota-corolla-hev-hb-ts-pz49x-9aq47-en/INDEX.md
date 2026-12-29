@@ -4,6 +4,8 @@ title: "Index"
 
 # Toyota Corolla HEV HB-TS: Owner's Manual (PZ49X-9AQ47-EN)
 
+**[⬇️ Jump to the table of contents](#front-matter)**
+
 Knowledge base built from the owner's manual for the Corolla hybrid, hatchback and Touring Sports
 (wagon), publication PZ49X-9AQ47-EN, issue 1/10/2026, 680 pages. Each topic file reproduces its
 pages of the manual 1:1, with the manual's illustrations in the section's `figures/` folder.

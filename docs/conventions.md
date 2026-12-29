@@ -243,6 +243,10 @@ heading. Per topic, in manual order grouped by part and section:
   for "child restraint system"); synonyms appear only in INDEX, never in topic files;
 - variants, when the topic is conditional.
 
+When the introduction is long (notes on editions, for example), a link right under the `#` heading
+leads to the first `##` heading of the list:
+`**[⬇️ Jump to the table of contents](#front-matter)**`.
+
 INDEX is read by people as well as agents, so its text (the introduction, notes on editions,
 descriptions) states facts about the document and the vehicle and gives no orders on how to reply.
 Write "much of this edition does not apply to such a car", not "do not answer from this edition";
