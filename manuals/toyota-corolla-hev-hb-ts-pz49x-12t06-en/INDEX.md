@@ -1,3 +1,7 @@
+---
+title: "Index"
+---
+
 # Toyota Corolla HEV HB-TS: Owner's Manual (PZ49X-12T06-EN)
 
 Knowledge base built from the owner's manual for the Corolla hybrid, hatchback and Touring Sports

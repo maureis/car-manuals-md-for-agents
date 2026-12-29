@@ -9,6 +9,14 @@ theme: jekyll-theme-primer
 plugins:
   - jekyll-sitemap
 
+# Browser title suffix per document: "<page title> | <title_suffix>" (see _layouts/default.html).
+# Every manual and supplement folder needs an entry (docs/conventions.md, "Website").
+defaults:
+  - scope:
+      path: manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en
+    values:
+      title_suffix: "Toyota Corolla HEV HB-TS Owner's Manual (PZ49X-12T06-EN)"
+
 markdown: kramdown
 kramdown:
   input: GFM

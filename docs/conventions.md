@@ -183,8 +183,9 @@ variants in general terms; nothing in the repository refers to a specific vehicl
 
 ## INDEX
 
-`manuals/<manual-id>/INDEX.md` is the agent's orientation point. Per topic, in manual order
-grouped by part and section:
+`manuals/<manual-id>/INDEX.md` is the agent's orientation point. It opens with the front
+matter `title: "Index"` (the website's page title, see "Website"), then the document's `#`
+heading. Per topic, in manual order grouped by part and section:
 
 - link to the topic file and its page range;
 - one or two sentences on what the topic covers, drawn from the manual;
@@ -211,3 +212,22 @@ manual's folder. Everything above applies, with these differences:
 - **Fidelity** is to that document: a bulletin that changes a procedure in the manual is
   reproduced as printed, and the manual's files stay as the manual prints them.
 
+
+## Website
+
+The repository is published with GitHub Pages (Jekyll, `_config.yml`). A page's browser title
+is `<page title> | <title_suffix>`: the page title comes from the front matter `title`, or else
+the first `#` heading; the suffix is set per document folder in `_config.yml` under
+`defaults` (applied by `_layouts/default.html`, cut to 60 characters).
+
+Every new manual or supplement adds one entry there, with a short readable name of the
+document (make, model, document type, number):
+
+```yaml
+  - scope:
+      path: manuals/<manual-id>
+    values:
+      title_suffix: "Toyota Corolla HEV HB-TS Owner's Manual (PZ49X-12T06-EN)"
+```
+
+Without an entry, its pages fall back to the site title.
