@@ -15,20 +15,21 @@ Vehicles covered:
   "English ID8 II/26". Its chapters describe equipment "offered or may be offered in future across all models, even if they are not
   included in the vehicle in question".
 - Whether a function exists in a vehicle depends on its model, equipment and national market.
-  Check that before answering, above all for the BMW Theatre Screen, the BMW Touch Command and
-  everything about charging, which only some models have.
+  This matters
+  most for the BMW Theatre Screen, the BMW Touch Command and everything about charging, which only
+  some models have.
 - It supplements the vehicle's own Owner's Handbook, to which it refers for the rest ("see Owner's
   Handbook for the vehicle"). In this repository:
   [4 Series Gran Coupé](../bmw-4-series-gran-coupe-01405b8f5c5-en/INDEX.md).
 
 How to use this index:
 
-- Find the chapter by its keywords. They hold the handbook's own terms and the everyday words a
-  user may type, such as "sat nav" for "navigation system".
+- Find the chapter by its keywords. They hold the handbook's own terms and everyday words,
+  such as "sat nav" for "navigation system".
 - A chapter is one file, or, when it is long, a folder whose `README.md` lists its topics.
 - Go to the page anchor (`#page-N`) for the exact page.
 - **Variants** lists what the chapter depends on, such as equipment or market.
-- Answer with the chapter, topic and page number.
+- Chapter, topic and page number identify a passage in the printed handbook.
 
 ## Front matter
 

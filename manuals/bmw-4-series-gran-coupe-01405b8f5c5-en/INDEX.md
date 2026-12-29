@@ -22,18 +22,18 @@ Vehicles covered:
 
 How to use this index:
 
-- Find the chapter by its keywords. They hold the handbook's own terms and the everyday words a
-  user may type, such as "boot" for "luggage compartment".
+- Find the chapter by its keywords. They hold the handbook's own terms and everyday words,
+  such as "boot" for "luggage compartment".
 - A chapter is one file, or, when it is long, a folder whose `README.md` lists its topics.
 - Go to the page anchor (`#page-N`) for the exact page.
 - **Variants** lists what the chapter depends on, such as engine, market or equipment. The
-  handbook describes all equipment offered for the model range, so check that the passage
-  applies to the vehicle before answering.
+  handbook describes all equipment offered for the model range, so a passage may not apply
+  to a given vehicle.
 - The Quick reference is a short overview; the full instructions and the safety warnings are in
   the later parts.
 - Navigation, entertainment and communication have their own handbook, shared by BMW models:
   [Navigation, Entertainment, Communication](../bmw-navigation-entertainment-communication-01405b8fdb5-en/INDEX.md).
-- Answer with the chapter, topic and page number.
+- Chapter, topic and page number identify a passage in the printed handbook.
 
 ## Front matter
 

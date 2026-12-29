@@ -25,7 +25,7 @@ edition applies to cars built from 8 January 2024 until the next edition, PZ49X-
   anti-glare inside mirror
   ([p. 165](3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/inside-rear-view-mirror.md#page-165))
   has no on/off setting. This list is not complete.
-- **Cars built from January 2026**: use
+- **Cars built from January 2026** are covered by
   [PZ49X-9AQ47-EN](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/INDEX.md).
 
 ### Earlier editions, from this one backwards
@@ -43,9 +43,9 @@ one (main differences only, from a comparison of the text without the illustrati
   break suggestion works from 50 km/h, not 65 km/h
   ([p. 259](4-driving/4-5-using-the-driving-support-systems/lda-lane-departure-alert.md#page-259)), and the engine oil check has no upper limit
   warning ([p. 391](6-maintenance-and-care/6-3-do-it-yourself-maintenance/engine-compartment.md#page-391)).
-  Otherwise this edition is a good guide for such a car.
-- **PZ49X-12R89-EN**, cars built from 30 September 2022 (684 pages): a different car in many ways, so
-  do not answer from this edition. Its traction motors are weaker (53 and 80 kW, here 70 and 83 kW,
+  The rest of this edition largely applies to such a car.
+- **PZ49X-12R89-EN**, cars built from 30 September 2022 (684 pages): a different car in many ways, to
+  which much of this edition does not apply. Its traction motors are weaker (53 and 80 kW, here 70 and 83 kW,
   [p. 507](8-vehicle-specifications/8-1-specifications/maintenance-data-fuel-oil-level-etc.md#page-507)),
   the 2.0 has a nickel-metal hydride traction battery, and fluids and capacities differ. It has S-IPA
   (parking assist) and audio system chapters, but no 12.3-inch display, PDA, Emergency Driving Stop
@@ -54,8 +54,8 @@ one (main differences only, from a comparison of the text without the illustrati
   PZ49X-12N30-EN (4 November 2019), PZ49X-12L35-EN (1 January 2019).
 
 This edition describes Toyota Safety Sense software Ver. 2 (p. 232). The software can be updated
-after purchase, so check the version in the car before answering questions about the driving support
-systems. For a car with Ver. 3, read PZ49X-9AQ47-EN instead:
+after purchase, so the version in the car decides which edition describes its driving support
+systems. Ver. 3 is described in PZ49X-9AQ47-EN:
 [Toyota Safety Sense software update, p. 237](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense-software-update.md#page-237)
 and the rest of its [section 4-5, pp. 237–338](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/README.md#4-5-using-the-driving-support-systems).
 That edition is written for newer cars, so it also describes equipment an older car may lack, such as
@@ -63,12 +63,12 @@ the camera of the [driver monitor, p. 247](../toyota-corolla-hev-hb-ts-pz49x-9aq
 
 How to use this index:
 
-- Find the topic by its keywords. They hold the manual's own terms and the everyday words a user
-  may type, such as "child seat" for "child restraint system".
+- Find the topic by its keywords. They hold the manual's own terms and everyday words,
+  such as "child seat" for "child restraint system".
 - Open the topic file and go to the page anchor (`#page-N`) for the exact page.
 - **Variants** lists what the topic depends on, such as body type, engine, market or equipment.
-  The manual covers several vehicles, so check that the passage applies before answering.
-- Answer with the topic, section and page number.
+  The manual covers several vehicles, so a passage may not apply to a given car.
+- Topic, section and page number identify a passage in the printed manual.
 - For the multimedia system (screen, navigation, audio, phone, Apple CarPlay, Android Auto) see also
   the [Multimedia Owner's Manual, PZ49X-9AQ49-EN](../toyota-corolla-hev-hb-ts-multimedia-pz49x-9aq49-en/INDEX.md).
 

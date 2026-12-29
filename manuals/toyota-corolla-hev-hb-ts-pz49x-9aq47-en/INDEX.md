@@ -16,8 +16,8 @@ differs from this one only in the points below.
 
 ### Differences for cars built from January to September 2026
 
-The topic files reproduce the October edition. For a car built before October 2026 (or when the
-build date is unknown), check this list before answering. Page numbers are those of this edition;
+The topic files reproduce the October edition. For a car built before
+October 2026 the points below differ. Page numbers are those of this edition;
 "January" is what PZ49X-9AL73-EN says.
 
 - **Headlight switch** ([p. 217](4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-217) to 219):
@@ -59,27 +59,26 @@ build date is unknown), check this list before answering. Page numbers are those
 Page numbers also differ by up to two pages from p. 219 on. The comparison covered the text of the
 manual without its illustrations and without the certifications.
 
-To read the January edition itself, open Toyota's
-[owner's manual catalogue](https://www.toyota.co.uk/customer/manuals), choose Corolla, "Corolla Hybrid
-Hatchback / Touring Sports", and the line-off date 5 January 2026, or search for PZ49X-9AL73-EN.
+The January edition, PZ49X-9AL73-EN, is in Toyota's
+[owner's manual catalogue](https://www.toyota.co.uk/customer/manuals) under Corolla, "Corolla Hybrid
+Hatchback / Touring Sports", line-off date 5 January 2026.
 
-For cars built before 2026 use the
-[edition PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md); it says what to do for
-cars built from February 2025.
+Cars built before 2026 are covered by earlier editions, listed in the index of
+[PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md).
 
 This edition describes Toyota Safety Sense software Ver. 3
 ([p. 237](4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense-software-update.md#page-237)).
-The software can be updated after purchase, so check the version in the car before answering
-questions about the driving support systems.
+The software can be updated after purchase, so the version in the car can differ from the one
+described here.
 
 How to use this index:
 
-- Find the topic by its keywords. They hold the manual's own terms and the everyday words a user
-  may type, such as "child seat" for "child restraint system".
+- Find the topic by its keywords. They hold the manual's own terms and everyday words,
+  such as "child seat" for "child restraint system".
 - Open the topic file and go to the page anchor (`#page-N`) for the exact page.
 - **Variants** lists what the topic depends on, such as body type, engine, market or equipment.
-  The manual covers several vehicles, so check that the passage applies before answering.
-- Answer with the topic, section and page number.
+  The manual covers several vehicles, so a passage may not apply to a given car.
+- Topic, section and page number identify a passage in the printed manual.
 - For the multimedia system (screen, navigation, audio, phone, Apple CarPlay, Android Auto) see also
   the [Multimedia Owner's Manual, PZ49X-9AQ49-EN](../toyota-corolla-hev-hb-ts-multimedia-pz49x-9aq49-en/INDEX.md).
 

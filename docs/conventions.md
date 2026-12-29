@@ -239,9 +239,15 @@ heading. Per topic, in manual order grouped by part and section:
 
 - link to the topic file and its page range;
 - one or two sentences on what the topic covers, drawn from the manual;
-- keywords: the manual's own terms plus everyday synonyms a user may type (e.g. "child seat"
+- keywords: the manual's own terms plus everyday synonyms (e.g. "child seat"
   for "child restraint system"); synonyms appear only in INDEX, never in topic files;
 - variants, when the topic is conditional.
+
+INDEX is read by people as well as agents, so its text (the introduction, notes on editions,
+descriptions) states facts about the document and the vehicle and gives no orders on how to reply.
+Write "much of this edition does not apply to such a car", not "do not answer from this edition";
+"the version in the car can differ", not "check the version before answering". Directions for
+finding something ("open the topic file") are fine, because they serve every reader.
 
 ## Supplements
 

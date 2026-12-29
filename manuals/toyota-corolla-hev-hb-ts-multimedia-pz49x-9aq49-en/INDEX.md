@@ -13,7 +13,7 @@ Vehicles and software covered:
 
 - The manual is written for one model, "COROLLA HEV HB-TS" on its cover. It is not a general manual
   for Toyota multimedia systems. It states neither the generation (such as E21) nor the production
-  years it covers, so check that it fits a vehicle built before the issue date.
+  years it covers, so it may not fit a vehicle built before the issue date.
 - It describes system software Ver.2300 and earlier (p. 6). A vehicle with later software can differ;
   p. 6 links to the online manual.
 - Everything outside the multimedia system is in the vehicle's own manual, to which this one refers
@@ -25,13 +25,14 @@ Vehicles and software covered:
 
 How to use this index:
 
-- Find the topic by its keywords. They hold the manual's own terms and the everyday words a user
-  may type, such as "reversing camera" for "rear view monitor system".
+- Find the topic by its keywords. They hold the manual's own terms and everyday words,
+  such as "reversing camera" for "rear view monitor system".
 - Open the topic file and go to the page anchor (`#page-N`) for the exact page.
 - **Variants** lists what the topic depends on: the display size (8-inch or 10.5-inch), Type A or
   Type B, equipment, a navigation function or built-in navigation system, and the region. The manual
-  does not say which vehicles are Type A or Type B. Check that the passage applies before answering.
-- Answer with the topic, section and page number.
+  does not say which vehicles are Type A or Type B. A passage may therefore not apply to
+  a given vehicle.
+- Topic, section and page number identify a passage in the printed manual.
 
 ## Front matter
 
