@@ -4,6 +4,9 @@ How a manual is represented in this repository. Fidelity is the governing rule: 
 reproduces the printed manual 1:1 (wording, order, conditions, footnotes). Markdown only
 replaces the visual layout; it never rewords, summarises or adds.
 
+These conventions bind every contribution, however it was built (see AGENTS.md). Other
+documents than owner's manuals follow them too, with the differences under "Supplements".
+
 ## Manual folder
 
 ```
@@ -155,3 +158,23 @@ grouped by part and section:
 - keywords: the manual's own terms plus everyday synonyms a user may type (e.g. "child seat"
   for "child restraint system"); synonyms appear only in INDEX, never in topic files;
 - variants, when the topic is conditional.
+
+## Supplements
+
+Documents other than an official owner's manual (repair guides, manufacturer service
+bulletins, recall notices and the like) live in `supplements/<document-id>/`, never inside a
+manual's folder. Everything above applies, with these differences:
+
+- **Id:** make, model, document type and the number printed on the document, lower case with
+  hyphens (`toyota-corolla-e21-service-bulletin-t-sb-0123-24`). Without a printed number, use
+  the title and the issue date.
+- **`document.json`** instead of `manual.json`: title, publisher, document type, number, issue
+  date, page count, and the vehicles it applies to as printed (model, years, VIN ranges).
+- **Structure** follows the document's own structure: parts and sections when it has them; a
+  short document (a bulletin of a few pages) holds its topic files directly in its folder, or
+  is a single topic.
+- **INDEX** opens with the document's identity (publisher, number, date, vehicles it applies
+  to, and the manual edition it amends, if any) before the topic list.
+- **Fidelity** is to that document: a bulletin that changes a procedure in the manual is
+  reproduced as printed, and the manual's files stay as the manual prints them.
+

@@ -6,6 +6,7 @@
   build.py relink  <pdf> <manual-id>                                  rewrite navigation and page links in place
   build.py show    <pdf> <manual-id> <page> [<page> ...]                render pages, print their Markdown
   build.py review  <pdf> <manual-id> <part>                           build review/chapter-<n>/index.html
+  build.py check   <pdf> <manual-id>                                  check links and pages of the whole manual
 
 Drafts are written once: a topic file that exists is left alone unless --force is given,
 because drafts are corrected by hand afterwards (see docs/chapter-workflow.md).
@@ -477,6 +478,21 @@ def cmd_relink(args):
     print(f"{len(pending)} pending page links (target not built yet)")
 
 
+def cmd_check(args):
+    """Check links and pages of the whole manual against the PDF; exit 1 on any finding."""
+    from kb import check
+
+    stats, issues = check.run(load_manual(args.manual_id), pymupdf.open(args.pdf), manual_dir(args.manual_id))
+    for k, v in stats.items():
+        print(f"{k}: {v}")
+    for k, found in issues.items():
+        print(f"\n{k}: {len(found)}")
+        for x in found[:50]:
+            print(f"  {x}")
+    print("\nno findings" if not issues else f"\n{sum(map(len, issues.values()))} findings")
+    sys.exit(1 if issues else 0)
+
+
 # ---------------------------------------------------------------- show
 
 def cmd_show(args):
@@ -526,6 +542,10 @@ def main():
     k.add_argument("pdf")
     k.add_argument("manual_id")
     k.set_defaults(fn=cmd_relink)
+    h = sub.add_parser("check", help="check links and pages of the whole manual against the PDF")
+    h.add_argument("pdf")
+    h.add_argument("manual_id")
+    h.set_defaults(fn=cmd_check)
     w = sub.add_parser("show", help="render pages and print their Markdown")
     w.add_argument("pdf")
     w.add_argument("manual_id")

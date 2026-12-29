@@ -1,8 +1,12 @@
 # Chapter workflow
 
-Steps for building one chapter (manual part) of a manual. Content rules live in
-`docs/conventions.md`. You are the **gatekeeper**: the owner reviews only what you flag, so
-every doubtful case in the chapter ends up on the review page.
+A suggested way to build one chapter (manual part) of a manual with a coding agent: it built
+the Corolla manual and is the tested route, but not a requirement (see AGENTS.md). Content
+rules live in `docs/conventions.md` and bind whatever route you take. A supplement can be
+built the same way, scaled down.
+
+You are the **gatekeeper**: the owner reviews only what you flag, so every doubtful case in the
+chapter ends up on the review page.
 
 ## Adding a manual
 
@@ -21,6 +25,11 @@ every doubtful case in the chapter ends up on the review page.
    - `tools/kb/render.py`: fonts and colours of titles, headings, bullets and step numbers;
    - `tools/kb/figures.py`: header and chapter-tab bands, figure size limits;
    - `tools/kb/glyphs.py`: boxed letters and circled numbers.
+   - `manual.json` `"xref"`: how the manual prints a cross-reference, for `build.py check`;
+     a regular expression with the page as the first group and further pages (", 136, 140")
+     as the optional second, e.g. `"page (\\d{1,4})((?:\\s*,\\s*\\d{1,4})*)"`. Without it the
+     Toyota form "→P.200" is assumed. The reader turns references into links with its own
+     patterns (`BARE_XREF` and the arrow form in `tools/kb/render.py`): adapt both together.
    Keep the existing manual working: its pinned tests in `tools/tests/` must stay green, and
    a layout difference becomes a setting or a detected case, not a replaced rule. Add pinned
    tests for the new manual's pages the same way.
@@ -251,6 +260,14 @@ topic is the one meant. Where relink chose wrong, improve the rule in `tools/kb/
 (pin the case in `tools/tests/test_linktarget.py`) and relink again; a hand fix is undone by
 the next run. Corolla: 140 such links on 40 pages; the topic-at-the-top rule got 109 wrong.
 Done when no link is pending and every page link opens the right topic.
+
+Finally run `tools/build.py check <pdf> <manual-id>` (`tools/kb/check.py`). It checks the whole
+manual against the PDF and exits 1 on any finding: link targets and fragments, page link labels
+against their anchors and the target topic's pages, one page anchor per page in order, the text
+after each page anchor on that PDF page, every printed cross-reference linked, every figure
+file used under its page's anchor, INDEX and README page ranges, and topic start pages against
+`manual.json`. Done when it reports no findings. (Run before the last chapter, it reports the
+links to unbuilt topics as missing targets.)
 
 ## Building several chapters in parallel
 
