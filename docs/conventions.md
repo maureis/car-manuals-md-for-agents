@@ -7,6 +7,12 @@ replaces the visual layout; it never rewords, summarises or adds.
 These conventions bind every contribution, however it was built (see AGENTS.md). Other
 documents than owner's manuals follow them too, with the differences under "Supplements".
 
+## Lists of documents
+
+The table of manuals appears twice, in the same form: in the root `README.md` and in
+`manuals/README.md` (links relative to each file). A new manual or edition adds its row to
+both.
+
 ## Manual folder
 
 ```
@@ -218,7 +224,8 @@ manual's folder. Everything above applies, with these differences:
 The repository is published with GitHub Pages (Jekyll, `_config.yml`). A page's browser title
 is `<page title> | <title_suffix>`: the page title comes from the front matter `title`, or else
 the first `#` heading; the suffix is set per document folder in `_config.yml` under
-`defaults` (applied by `_layouts/default.html`, cut to 60 characters).
+`defaults` (applied by `_layouts/default.html`, cut to 60 characters). The same suffix is the
+heading at the top of each page of that document, linking to its `INDEX.md`.
 
 Every new manual or supplement adds one entry there, with a short readable name of the
 document (make, model, document type, number):
@@ -231,3 +238,7 @@ document (make, model, document type, number):
 ```
 
 Without an entry, its pages fall back to the site title.
+
+Page links written as HTML (`<a href="ecall.md#page-74">`, inside HTML tables) are not
+rewritten to the generated pages by Jekyll; the layout rewrites every `.md#page-` in a page to
+`.html#page-`. Keep such links pointing at a topic file, not at a `README.md`.

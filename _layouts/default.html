@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-{% comment %} Primer v0.6.0 layout; only change: the <title> carries the document's title_suffix
+{% comment %} Primer v0.6.0 layout; changes: the <title> carries the document's title_suffix
    (set per folder in _config.yml defaults) instead of the site title. {% endcomment %}
 {% seo title=false %}
     {% assign suffix = page.title_suffix | default: site.title %}
@@ -15,11 +15,22 @@
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
-      {% if site.title and site.title != page.title %}
+      {% comment %} Inside a document folder (one with a title_suffix): a small link home, then the
+         document's name linking to its INDEX (left out on the INDEX itself, which opens with that
+         name). Elsewhere: Primer's site-title heading. {% endcomment %}
+      {% if page.title_suffix %}
+      {% assign dirs = page.path | split: "/" %}
+      <p class="text-gray mb-2"><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></p>
+      {% if page.name != "INDEX.md" %}
+      <h1><a href="{{ "/" | append: dirs[0] | append: "/" | append: dirs[1] | append: "/INDEX.html" | relative_url }}">{{ page.title_suffix }}</a></h1>
+      {% endif %}
+      {% elsif site.title and site.title != page.title %}
       <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
       {% endif %}
 
-      {{ content }}
+      {% comment %} Raw HTML page links (<a href="x.md#page-N"> in HTML tables) are not rewritten by
+         jekyll-relative-links; Markdown links already point to .html here. {% endcomment %}
+      {{ content | replace: '.md#page-', '.html#page-' }}
 
       {% if site.github.private != true and site.github.license %}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
