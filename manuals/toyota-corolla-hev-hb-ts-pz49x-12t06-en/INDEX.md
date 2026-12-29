@@ -8,6 +8,13 @@ Knowledge base built from the owner's manual for the Corolla hybrid, hatchback a
 (wagon), publication PZ49X-12T06-EN, issue 08/01/2024, 648 pages. Each topic file reproduces its
 pages of the manual 1:1, with the manual's illustrations in the section's `figures/` folder.
 
+Which cars it covers: the cover gives "L/O 08/01/2024", read here as the line-off (production) date,
+so the edition is taken to apply to cars built from 8 January 2024 until the next edition.
+
+This edition describes Toyota Safety Sense software Ver. 2 (p. 232). The software can be updated
+after purchase, so check the version in the car before answering questions about the driving support
+systems.
+
 How to use this index:
 
 - Find the topic by its keywords. They hold the manual's own terms and the everyday words a user

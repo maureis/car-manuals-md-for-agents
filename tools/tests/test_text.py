@@ -45,3 +45,12 @@ def test_title_matches_first_line_of_wrapped_title():
     # p. 126: the title wraps inside a word
     assert title_matches("Energy monitor/con-", "Energy monitor/consumption screen")
     assert not title_matches("Energy mon", "Energy monitor/consumption screen")
+
+
+def test_dingbat_bullets_stored_as_letters():
+    from kb.text import normalise
+
+    assert normalise("l", "ZapfDingbats") == "●"
+    assert normalise("n", "ZapfDingbats") == "■"
+    assert normalise("■", "ZapfDingbats") == "■"
+    assert normalise("nl", "Arial") == "nl"

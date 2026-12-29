@@ -398,6 +398,8 @@ def cmd_chapter(args):
     unplaced = [f.name for info in infos.values() for f in info.figures if not any(f.name in (root / topic_path(*o)).read_text() for _, o in mine if (root / topic_path(*o)).exists())]
     if unplaced:
         print("figures not placed in any topic:", unplaced)
+    if args.no_relink:
+        return
     pending = relink(manual, doc, root)  # also resolves earlier chapters' links into this one
     print(f"{len(pending)} pending page links (target not built yet)")
     for _, o in mine:  # after relink, which also moves page anchors out of blocks
@@ -755,7 +757,7 @@ def main():
     c.add_argument("part", help="part number, or front / back for the front or back matter")
     c.add_argument("--force", action="store_true")
     c.add_argument("--no-relink", action="store_true",
-                   help="single-column reader: write only this part's files, so parts can be drafted at the same time; "
+                   help="write only this part's files, so parts can be drafted at the same time; "
                         "run relink once afterwards")
     c.add_argument("--names", help="single-column reader: JSON of figure descriptions by name (p017-2) or image digest")
     c.set_defaults(fn=cmd_chapter)

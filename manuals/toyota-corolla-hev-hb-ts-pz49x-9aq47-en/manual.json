@@ -1,0 +1,943 @@
+{
+  "id": "toyota-corolla-hev-hb-ts-pz49x-9aq47-en",
+  "title": "Owner's Manual",
+  "model": "Corolla HEV HB-TS",
+  "publication": "PZ49X-9AQ47-EN",
+  "issue": "1/10/2026",
+  "page_count": 680,
+  "toc_pages": [
+    2,
+    5
+  ],
+  "front": [
+    {
+      "title": "For your information",
+      "slug": "for-your-information",
+      "page": 6
+    },
+    {
+      "title": "Reading this manual",
+      "slug": "reading-this-manual",
+      "page": 10
+    },
+    {
+      "title": "How to search",
+      "slug": "how-to-search",
+      "page": 11
+    },
+    {
+      "title": "Pictorial index",
+      "slug": "pictorial-index",
+      "page": 12
+    }
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "For safety and security",
+      "sections": [
+        {
+          "num": "1-1",
+          "title": "For safe use",
+          "topics": [
+            {
+              "title": "Before driving",
+              "slug": "before-driving",
+              "page": 32
+            },
+            {
+              "title": "For safe driving",
+              "slug": "for-safe-driving",
+              "page": 33
+            },
+            {
+              "title": "Seat belts",
+              "slug": "seat-belts",
+              "page": 35
+            },
+            {
+              "title": "SRS airbags",
+              "slug": "srs-airbags",
+              "page": 39
+            },
+            {
+              "title": "Exhaust gas precautions",
+              "slug": "exhaust-gas-precautions",
+              "page": 47
+            }
+          ],
+          "slug": "1-1-for-safe-use"
+        },
+        {
+          "num": "1-2",
+          "title": "Child safety",
+          "topics": [
+            {
+              "title": "Airbag manual on-off system",
+              "slug": "airbag-manual-on-off-system",
+              "page": 48
+            },
+            {
+              "title": "Riding with children",
+              "slug": "riding-with-children",
+              "page": 49
+            },
+            {
+              "title": "Child restraint systems",
+              "slug": "child-restraint-systems",
+              "page": 50
+            }
+          ],
+          "slug": "1-2-child-safety"
+        },
+        {
+          "num": "1-3",
+          "title": "Emergency assistance",
+          "topics": [
+            {
+              "title": "eCall",
+              "slug": "ecall",
+              "page": 72
+            }
+          ],
+          "slug": "1-3-emergency-assistance"
+        },
+        {
+          "num": "1-4",
+          "title": "Hybrid system",
+          "topics": [
+            {
+              "title": "Hybrid system features",
+              "slug": "hybrid-system-features",
+              "page": 82
+            },
+            {
+              "title": "Hybrid system precautions",
+              "slug": "hybrid-system-precautions",
+              "page": 87
+            }
+          ],
+          "slug": "1-4-hybrid-system"
+        },
+        {
+          "num": "1-5",
+          "title": "Theft deterrent system",
+          "topics": [
+            {
+              "title": "Immobilizer system",
+              "slug": "immobilizer-system",
+              "page": 92
+            },
+            {
+              "title": "Double locking system",
+              "slug": "double-locking-system",
+              "page": 93
+            },
+            {
+              "title": "Alarm",
+              "slug": "alarm",
+              "page": 94
+            }
+          ],
+          "slug": "1-5-theft-deterrent-system"
+        }
+      ],
+      "slug": "1-for-safety-and-security"
+    },
+    {
+      "num": 2,
+      "title": "Vehicle status information and indicators",
+      "sections": [
+        {
+          "num": "2-1",
+          "title": "Instrument cluster",
+          "topics": [
+            {
+              "title": "Warning lights and indicators",
+              "slug": "warning-lights-and-indicators",
+              "page": 100
+            },
+            {
+              "title": "Gauges and meters (7-inch display)",
+              "slug": "gauges-and-meters-7-inch-display",
+              "page": 104
+            },
+            {
+              "title": "Gauges and meters (12.3-inch display)",
+              "slug": "gauges-and-meters-12-3-inch-display",
+              "page": 108
+            },
+            {
+              "title": "Multi-information display (7-inch display)",
+              "slug": "multi-information-display-7-inch-display",
+              "page": 113
+            },
+            {
+              "title": "Multi-information display (12.3-inch display)",
+              "slug": "multi-information-display-12-3-inch-display",
+              "page": 120
+            },
+            {
+              "title": "Head-up display",
+              "slug": "head-up-display",
+              "page": 127
+            },
+            {
+              "title": "Energy monitor/consumption screen",
+              "slug": "energy-monitor-consumption-screen",
+              "page": 131
+            }
+          ],
+          "slug": "2-1-instrument-cluster"
+        }
+      ],
+      "slug": "2-vehicle-status-information-and-indicators"
+    },
+    {
+      "num": 3,
+      "title": "Before driving",
+      "sections": [
+        {
+          "num": "3-1",
+          "title": "Key information",
+          "topics": [
+            {
+              "title": "Keys",
+              "slug": "keys",
+              "page": 136
+            },
+            {
+              "title": "Digital Key",
+              "slug": "digital-key",
+              "page": 138
+            }
+          ],
+          "slug": "3-1-key-information"
+        },
+        {
+          "num": "3-2",
+          "title": "Opening, closing and locking the doors",
+          "topics": [
+            {
+              "title": "Side doors",
+              "slug": "side-doors",
+              "page": 140
+            },
+            {
+              "title": "Back door",
+              "slug": "back-door",
+              "page": 144
+            },
+            {
+              "title": "Smart entry & start system",
+              "slug": "smart-entry-and-start-system",
+              "page": 156
+            }
+          ],
+          "slug": "3-2-opening-closing-and-locking-the-doors"
+        },
+        {
+          "num": "3-3",
+          "title": "Adjusting the seats",
+          "topics": [
+            {
+              "title": "Front seats",
+              "slug": "front-seats",
+              "page": 163
+            },
+            {
+              "title": "Rear seats",
+              "slug": "rear-seats",
+              "page": 164
+            },
+            {
+              "title": "Head restraints",
+              "slug": "head-restraints",
+              "page": 166
+            }
+          ],
+          "slug": "3-3-adjusting-the-seats"
+        },
+        {
+          "num": "3-4",
+          "title": "Adjusting the steering wheel and mirrors",
+          "topics": [
+            {
+              "title": "Steering wheel",
+              "slug": "steering-wheel",
+              "page": 168
+            },
+            {
+              "title": "Inside rear view mirror",
+              "slug": "inside-rear-view-mirror",
+              "page": 169
+            },
+            {
+              "title": "Outside rear view mirrors",
+              "slug": "outside-rear-view-mirrors",
+              "page": 170
+            }
+          ],
+          "slug": "3-4-adjusting-the-steering-wheel-and-mirrors"
+        },
+        {
+          "num": "3-5",
+          "title": "Opening and closing the windows",
+          "topics": [
+            {
+              "title": "Power windows",
+              "slug": "power-windows",
+              "page": 172
+            },
+            {
+              "title": "Panoramic moon roof",
+              "slug": "panoramic-moon-roof",
+              "page": 174
+            }
+          ],
+          "slug": "3-5-opening-and-closing-the-windows"
+        },
+        {
+          "num": "3-6",
+          "title": "Favorite settings",
+          "topics": [
+            {
+              "title": "My Settings",
+              "slug": "my-settings",
+              "page": 179
+            }
+          ],
+          "slug": "3-6-favorite-settings"
+        }
+      ],
+      "slug": "3-before-driving"
+    },
+    {
+      "num": 4,
+      "title": "Driving",
+      "sections": [
+        {
+          "num": "4-1",
+          "title": "Before driving",
+          "topics": [
+            {
+              "title": "Driving the vehicle",
+              "slug": "driving-the-vehicle",
+              "page": 183
+            },
+            {
+              "title": "Cargo and luggage",
+              "slug": "cargo-and-luggage",
+              "page": 189
+            },
+            {
+              "title": "Trailer towing",
+              "slug": "trailer-towing",
+              "page": 191
+            }
+          ],
+          "slug": "4-1-before-driving"
+        },
+        {
+          "num": "4-2",
+          "title": "Driving procedures",
+          "topics": [
+            {
+              "title": "Power (ignition) switch",
+              "slug": "power-ignition-switch",
+              "page": 198
+            },
+            {
+              "title": "EV drive mode",
+              "slug": "ev-drive-mode",
+              "page": 202
+            },
+            {
+              "title": "Hybrid transmission (vehicles without paddle shift switches)",
+              "slug": "hybrid-transmission-vehicles-without-paddle-shift-switches",
+              "page": 204
+            },
+            {
+              "title": "Hybrid transmission (vehicles with paddle shift switches)",
+              "slug": "hybrid-transmission-vehicles-with-paddle-shift-switches",
+              "page": 207
+            },
+            {
+              "title": "Turn signal lever",
+              "slug": "turn-signal-lever",
+              "page": 211
+            },
+            {
+              "title": "Parking brake",
+              "slug": "parking-brake",
+              "page": 211
+            },
+            {
+              "title": "Brake Hold",
+              "slug": "brake-hold",
+              "page": 214
+            }
+          ],
+          "slug": "4-2-driving-procedures"
+        },
+        {
+          "num": "4-3",
+          "title": "Operating the lights and wipers",
+          "topics": [
+            {
+              "title": "Headlight switch",
+              "slug": "headlight-switch",
+              "page": 217
+            },
+            {
+              "title": "AHB (Automatic High Beam)",
+              "slug": "ahb-automatic-high-beam",
+              "page": 223
+            },
+            {
+              "title": "AHS (Adaptive High-beam System)",
+              "slug": "ahs-adaptive-high-beam-system",
+              "page": 226
+            },
+            {
+              "title": "Fog light switch",
+              "slug": "fog-light-switch",
+              "page": 229
+            },
+            {
+              "title": "Windshield wipers and washer",
+              "slug": "windshield-wipers-and-washer",
+              "page": 230
+            },
+            {
+              "title": "Rear window wiper and washer",
+              "slug": "rear-window-wiper-and-washer",
+              "page": 233
+            }
+          ],
+          "slug": "4-3-operating-the-lights-and-wipers"
+        },
+        {
+          "num": "4-4",
+          "title": "Refueling",
+          "topics": [
+            {
+              "title": "Opening the fuel tank cap",
+              "slug": "opening-the-fuel-tank-cap",
+              "page": 235
+            }
+          ],
+          "slug": "4-4-refueling"
+        },
+        {
+          "num": "4-5",
+          "title": "Using the driving support systems",
+          "topics": [
+            {
+              "title": "Toyota Safety Sense software update",
+              "slug": "toyota-safety-sense-software-update",
+              "page": 237
+            },
+            {
+              "title": "Toyota Safety Sense",
+              "slug": "toyota-safety-sense",
+              "page": 239
+            },
+            {
+              "title": "Driver monitor",
+              "slug": "driver-monitor",
+              "page": 247
+            },
+            {
+              "title": "PCS (Pre-Collision System)",
+              "slug": "pcs-pre-collision-system",
+              "page": 248
+            },
+            {
+              "title": "LTA (Lane Tracing Assist)",
+              "slug": "lta-lane-tracing-assist",
+              "page": 259
+            },
+            {
+              "title": "LDA (Lane Departure Alert)",
+              "slug": "lda-lane-departure-alert",
+              "page": 264
+            },
+            {
+              "title": "PDA (Proactive driving assist)",
+              "slug": "pda-proactive-driving-assist",
+              "page": 269
+            },
+            {
+              "title": "RSA (Road Sign Assist)",
+              "slug": "rsa-road-sign-assist",
+              "page": 274
+            },
+            {
+              "title": "Dynamic radar cruise control",
+              "slug": "dynamic-radar-cruise-control",
+              "page": 278
+            },
+            {
+              "title": "Cruise control",
+              "slug": "cruise-control",
+              "page": 290
+            },
+            {
+              "title": "Emergency Driving Stop System",
+              "slug": "emergency-driving-stop-system",
+              "page": 294
+            },
+            {
+              "title": "Speed limiter",
+              "slug": "speed-limiter",
+              "page": 296
+            },
+            {
+              "title": "BSM (Blind Spot Monitor)",
+              "slug": "bsm-blind-spot-monitor",
+              "page": 299
+            },
+            {
+              "title": "Toyota parking assist-sensor",
+              "slug": "toyota-parking-assist-sensor",
+              "page": 304
+            },
+            {
+              "title": "RCTA (Rear Crossing Traffic Alert) function",
+              "slug": "rcta-rear-crossing-traffic-alert-function",
+              "page": 311
+            },
+            {
+              "title": "PKSB (Parking Support Brake)",
+              "slug": "pksb-parking-support-brake",
+              "page": 317
+            },
+            {
+              "title": "Parking Support Brake function (static objects)",
+              "slug": "parking-support-brake-function-static-objects",
+              "page": 323
+            },
+            {
+              "title": "Parking Support Brake function (rear-crossing vehicles)",
+              "slug": "parking-support-brake-function-rear-crossing-vehicles",
+              "page": 326
+            },
+            {
+              "title": "Safe Exit Assist",
+              "slug": "safe-exit-assist",
+              "page": 328
+            },
+            {
+              "title": "Driving mode select switch",
+              "slug": "driving-mode-select-switch",
+              "page": 332
+            },
+            {
+              "title": "GPF (Gasoline Particulate Filter) system",
+              "slug": "gpf-gasoline-particulate-filter-system",
+              "page": 333
+            },
+            {
+              "title": "Driving assist systems",
+              "slug": "driving-assist-systems",
+              "page": 334
+            }
+          ],
+          "slug": "4-5-using-the-driving-support-systems"
+        },
+        {
+          "num": "4-6",
+          "title": "Driving tips",
+          "topics": [
+            {
+              "title": "Hybrid vehicle driving tips",
+              "slug": "hybrid-vehicle-driving-tips",
+              "page": 339
+            },
+            {
+              "title": "Winter driving tips",
+              "slug": "winter-driving-tips",
+              "page": 341
+            }
+          ],
+          "slug": "4-6-driving-tips"
+        }
+      ],
+      "slug": "4-driving"
+    },
+    {
+      "num": 5,
+      "title": "Interior features",
+      "sections": [
+        {
+          "num": "5-1",
+          "title": "Using the air conditioning system and defogger",
+          "topics": [
+            {
+              "title": "Automatic air conditioning system",
+              "slug": "automatic-air-conditioning-system",
+              "page": 346
+            },
+            {
+              "title": "Heated steering wheel/seat heaters",
+              "slug": "heated-steering-wheel-seat-heaters",
+              "page": 354
+            }
+          ],
+          "slug": "5-1-using-the-air-conditioning-system-and-defogger"
+        },
+        {
+          "num": "5-2",
+          "title": "Using the interior lights",
+          "topics": [
+            {
+              "title": "Interior lights list",
+              "slug": "interior-lights-list",
+              "page": 356
+            }
+          ],
+          "slug": "5-2-using-the-interior-lights"
+        },
+        {
+          "num": "5-3",
+          "title": "Using the storage features",
+          "topics": [
+            {
+              "title": "List of storage features",
+              "slug": "list-of-storage-features",
+              "page": 359
+            },
+            {
+              "title": "Luggage compartment features",
+              "slug": "luggage-compartment-features",
+              "page": 362
+            }
+          ],
+          "slug": "5-3-using-the-storage-features"
+        },
+        {
+          "num": "5-4",
+          "title": "Other interior features",
+          "topics": [
+            {
+              "title": "Other interior features",
+              "slug": "other-interior-features",
+              "page": 371
+            }
+          ],
+          "slug": "5-4-other-interior-features"
+        }
+      ],
+      "slug": "5-interior-features"
+    },
+    {
+      "num": 6,
+      "title": "Maintenance and care",
+      "sections": [
+        {
+          "num": "6-1",
+          "title": "Maintenance and care",
+          "topics": [
+            {
+              "title": "Cleaning and protecting the vehicle exterior",
+              "slug": "cleaning-and-protecting-the-vehicle-exterior",
+              "page": 384
+            },
+            {
+              "title": "Cleaning and protecting the vehicle interior",
+              "slug": "cleaning-and-protecting-the-vehicle-interior",
+              "page": 387
+            }
+          ],
+          "slug": "6-1-maintenance-and-care"
+        },
+        {
+          "num": "6-2",
+          "title": "Matte paint care guide",
+          "topics": [
+            {
+              "title": "Basic knowledge about matte clear coat",
+              "slug": "basic-knowledge-about-matte-clear-coat",
+              "page": 390
+            },
+            {
+              "title": "Washing your vehicle (vehicles with matte clear coat)",
+              "slug": "washing-your-vehicle-vehicles-with-matte-clear-coat",
+              "page": 394
+            },
+            {
+              "title": "Frequently Asked Questions (vehicles with matte clear coat)",
+              "slug": "frequently-asked-questions-vehicles-with-matte-clear-coat",
+              "page": 397
+            }
+          ],
+          "slug": "6-2-matte-paint-care-guide"
+        },
+        {
+          "num": "6-3",
+          "title": "Maintenance",
+          "topics": [
+            {
+              "title": "Maintenance requirements",
+              "slug": "maintenance-requirements",
+              "page": 401
+            }
+          ],
+          "slug": "6-3-maintenance"
+        },
+        {
+          "num": "6-4",
+          "title": "Do-it-yourself maintenance",
+          "topics": [
+            {
+              "title": "Do-it-yourself service precautions",
+              "slug": "do-it-yourself-service-precautions",
+              "page": 403
+            },
+            {
+              "title": "Hood",
+              "slug": "hood",
+              "page": 405
+            },
+            {
+              "title": "Positioning a floor jack",
+              "slug": "positioning-a-floor-jack",
+              "page": 406
+            },
+            {
+              "title": "Engine compartment",
+              "slug": "engine-compartment",
+              "page": 408
+            },
+            {
+              "title": "12-volt battery (M20A-FXS engine)",
+              "slug": "12-volt-battery-m20a-fxs-engine",
+              "page": 417
+            },
+            {
+              "title": "Tires",
+              "slug": "tires",
+              "page": 419
+            },
+            {
+              "title": "Tire inflation pressure",
+              "slug": "tire-inflation-pressure",
+              "page": 435
+            },
+            {
+              "title": "Wheels",
+              "slug": "wheels",
+              "page": 436
+            },
+            {
+              "title": "Air conditioning filter",
+              "slug": "air-conditioning-filter",
+              "page": 438
+            },
+            {
+              "title": "Cleaning the hybrid battery (traction battery) air intake vents",
+              "slug": "cleaning-the-hybrid-battery-traction-battery-air-intake-vents",
+              "page": 440
+            },
+            {
+              "title": "Electronic key battery",
+              "slug": "electronic-key-battery",
+              "page": 443
+            },
+            {
+              "title": "Checking and replacing fuses",
+              "slug": "checking-and-replacing-fuses",
+              "page": 445
+            },
+            {
+              "title": "Light bulbs",
+              "slug": "light-bulbs",
+              "page": 448
+            }
+          ],
+          "slug": "6-4-do-it-yourself-maintenance"
+        }
+      ],
+      "slug": "6-maintenance-and-care"
+    },
+    {
+      "num": 7,
+      "title": "When trouble arises",
+      "sections": [
+        {
+          "num": "7-1",
+          "title": "Essential information",
+          "topics": [
+            {
+              "title": "Emergency flashers",
+              "slug": "emergency-flashers",
+              "page": 454
+            },
+            {
+              "title": "If your vehicle has to be stopped in an emergency",
+              "slug": "if-your-vehicle-has-to-be-stopped-in-an-emergency",
+              "page": 454
+            },
+            {
+              "title": "If the vehicle is submerged or water on the road is rising",
+              "slug": "if-the-vehicle-is-submerged-or-water-on-the-road-is-rising",
+              "page": 455
+            }
+          ],
+          "slug": "7-1-essential-information"
+        },
+        {
+          "num": "7-2",
+          "title": "Steps to take in an emergency",
+          "topics": [
+            {
+              "title": "If your vehicle needs to be towed",
+              "slug": "if-your-vehicle-needs-to-be-towed",
+              "page": 457
+            },
+            {
+              "title": "If you think something is wrong",
+              "slug": "if-you-think-something-is-wrong",
+              "page": 460
+            },
+            {
+              "title": "If a warning light turns on or a warning buzzer sounds",
+              "slug": "if-a-warning-light-turns-on-or-a-warning-buzzer-sounds",
+              "page": 462
+            },
+            {
+              "title": "If a warning message is displayed",
+              "slug": "if-a-warning-message-is-displayed",
+              "page": 471
+            },
+            {
+              "title": "If you have a flat tire (vehicles with an emergency tire puncture repair kit)",
+              "slug": "if-you-have-a-flat-tire-vehicles-with-an-emergency-tire-puncture-repair-kit",
+              "page": 477
+            },
+            {
+              "title": "If you have a flat tire (vehicles with a spare tire)",
+              "slug": "if-you-have-a-flat-tire-vehicles-with-a-spare-tire",
+              "page": 488
+            },
+            {
+              "title": "If the hybrid system will not start",
+              "slug": "if-the-hybrid-system-will-not-start",
+              "page": 501
+            },
+            {
+              "title": "If you lose your keys",
+              "slug": "if-you-lose-your-keys",
+              "page": 502
+            },
+            {
+              "title": "If the electronic key does not operate properly",
+              "slug": "if-the-electronic-key-does-not-operate-properly",
+              "page": 503
+            },
+            {
+              "title": "If the 12-volt battery is discharged",
+              "slug": "if-the-12-volt-battery-is-discharged",
+              "page": 505
+            },
+            {
+              "title": "If your vehicle overheats",
+              "slug": "if-your-vehicle-overheats",
+              "page": 511
+            },
+            {
+              "title": "If the vehicle becomes stuck",
+              "slug": "if-the-vehicle-becomes-stuck",
+              "page": 515
+            }
+          ],
+          "slug": "7-2-steps-to-take-in-an-emergency"
+        }
+      ],
+      "slug": "7-when-trouble-arises"
+    },
+    {
+      "num": 8,
+      "title": "Vehicle specifications",
+      "sections": [
+        {
+          "num": "8-1",
+          "title": "Specifications",
+          "topics": [
+            {
+              "title": "Maintenance data (fuel, oil level, etc.)",
+              "slug": "maintenance-data-fuel-oil-level-etc",
+              "page": 518
+            },
+            {
+              "title": "Fuel information",
+              "slug": "fuel-information",
+              "page": 528
+            }
+          ],
+          "slug": "8-1-specifications"
+        },
+        {
+          "num": "8-2",
+          "title": "Customization",
+          "topics": [
+            {
+              "title": "Customizable features",
+              "slug": "customizable-features",
+              "page": 529
+            }
+          ],
+          "slug": "8-2-customization"
+        },
+        {
+          "num": "8-3",
+          "title": "Initialization",
+          "topics": [
+            {
+              "title": "Items to initialize",
+              "slug": "items-to-initialize",
+              "page": 545
+            }
+          ],
+          "slug": "8-3-initialization"
+        },
+        {
+          "num": "8-4",
+          "title": "Free/open source software information",
+          "topics": [
+            {
+              "title": "Free/open source software information",
+              "slug": "free-open-source-software-information",
+              "page": 546
+            }
+          ],
+          "slug": "8-4-free-open-source-software-information"
+        }
+      ],
+      "slug": "8-vehicle-specifications"
+    }
+  ],
+  "back": [
+    {
+      "title": "What to do if... (Troubleshooting)",
+      "slug": "what-to-do-if-troubleshooting",
+      "page": 548
+    },
+    {
+      "title": "Alphabetical Index",
+      "slug": "alphabetical-index",
+      "page": 551
+    },
+    {
+      "title": "Certifications",
+      "slug": "certifications",
+      "page": 564
+    },
+    {
+      "title": "GAS STATION INFORMATION",
+      "slug": "gas-station-information",
+      "page": 680
+    }
+  ]
+}

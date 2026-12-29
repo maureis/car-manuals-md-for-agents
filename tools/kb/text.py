@@ -13,6 +13,11 @@ SYMBOLS = {
 }
 
 
+# ZapfDingbats glyphs that some editions store as plain letters (PZ49X-9AQ47-EN) instead of the
+# symbols themselves (PZ49X-12T06-EN).
+DINGBATS = {"l": "●", "n": "■"}
+
+
 def slugify(text: str) -> str:
     """Lower-case ASCII slug: 'Airbag manual on-off system' -> 'airbag-manual-on-off-system'."""
     text = text.replace("&", " and ")
@@ -20,7 +25,9 @@ def slugify(text: str) -> str:
     return "-".join(words)
 
 
-def normalise(text: str) -> str:
+def normalise(text: str, font: str = "") -> str:
+    if font.startswith("ZapfDingbats"):
+        text = "".join(DINGBATS.get(c, c) for c in text)
     for k, v in SYMBOLS.items():
         text = text.replace(k, v)
     return text

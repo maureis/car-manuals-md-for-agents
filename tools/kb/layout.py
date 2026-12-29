@@ -451,7 +451,7 @@ def read_page(doc, pno):
                     if not s["text"] or s["size"] < 4:  # invisible running-header copies
                         continue
                     spans.append(
-                        Span(s["bbox"][0], normalise(s["text"]), s["font"], s["size"], s["color"], bool(s["flags"] & 1) or s["size"] < 8)
+                        Span(s["bbox"][0], normalise(s["text"], s["font"]), s["font"], s["size"], s["color"], bool(s["flags"] & 1) or s["size"] < 8)
                     )
                 if spans and "".join(x.text for x in spans).strip():
                     # line box from the text spans only: a 12 pt arrow glyph would stretch it
