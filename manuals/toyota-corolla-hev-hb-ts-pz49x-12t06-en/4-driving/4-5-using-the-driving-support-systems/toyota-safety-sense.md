@@ -79,13 +79,13 @@ pages: [234, 239]
 
 ### AHS (Adaptive High-beam System)\*
 
-→[P.220](../4-3-operating-the-lights-and-wipers/ahb-automatic-high-beam.md#page-220)
+→[P.220](../4-3-operating-the-lights-and-wipers/ahs-adaptive-high-beam-system.md#page-220)
 
 \*: If equipped
 
 ### AHB (Automatic High Beam)\*
 
-→[P.217](../4-3-operating-the-lights-and-wipers/headlight-switch.md#page-217)
+→[P.217](../4-3-operating-the-lights-and-wipers/ahb-automatic-high-beam.md#page-217)
 
 \*: If equipped
 
@@ -95,7 +95,7 @@ pages: [234, 239]
 
 ### RSA (Road Sign Assist)
 
-→[P.266](pda-proactive-driving-assist.md#page-266)
+→[P.266](rsa-road-sign-assist.md#page-266)
 
 ### Dynamic radar cruise control
 
@@ -107,7 +107,7 @@ pages: [234, 239]
 
 ### Speed limiter
 
-→[P.287](emergency-driving-stop-system.md#page-287)
+→[P.287](speed-limiter.md#page-287)
 
 ## Sensors used by Toyota Safety Sense
 

@@ -36,7 +36,7 @@ pages: [203, 206]
 Even when performing the following actions with the intent of enabling engine braking, engine braking will not occur because cruise control or radar cruise control will not be canceled.
 
 - While driving in D or S mode, downshifting to 5 or 4. (→[P.205](hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-205), [205](hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-205))
-- When switching the driving mode to Sport mode while driving in the D position. (→[P.323](../4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+- When switching the driving mode to Sport mode while driving in the D position. (→[P.323](../4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
 ### Restraining sudden start (Drive-Start Control)
 
@@ -111,7 +111,7 @@ The shift lever can be shifted while the both buttons are pressed.
 
 ## Selecting the driving mode
 
-→[P.323](../4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323)
+→[P.323](../4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323)
 
 ## Selecting shift ranges in the D position
 

@@ -91,9 +91,8 @@ Found in chapter 3:
   new line ("Observe the following precautions." / "Failure to do so …", pp. 140–173), but the
   lead-in line is usually too full for the reader to see a break. Add the `\` by hand where the
   image shows it.
-- **Page shared by two topics, the new one opening the right column** (p. 152, 166): a
-  cross-reference to that page links to the earlier topic (the rule: topic at the top of the
-  page). Note it; it is settled in "After the last chapter", since relink rewrites links.
+- **Page shared by two topics** (p. 152, 166): relink picks the topic a cross-reference means
+  (`docs/conventions.md`, page anchors); check those links in "After the last chapter".
 - **Paragraph at the column margin under a numbered or bulleted item** (pink callouts `1`/`2`,
   small print under a bullet): stays a separate paragraph, so the list restarts. Faithful; note it.
 
@@ -130,9 +129,7 @@ Found in chapter 2:
 - **Icon legend columns** (warning light lists, pp. 97–99): the reader gives each text line to
   the icon it overlaps most and each caption ("(Red)") to the icon above it. Check every entry,
   especially one icon serving two texts (p. 98) or a wide icon whose text starts further right.
-- **Links into a page shared by two topics** (pp. 109, 115, 122, 126) open the topic at the top
-  of the page, often not the one meant; note them for the relink check after the last chapter
-  (a hand fix is undone by the next `build.py chapter` run).
+- **Links into a page shared by two topics** (pp. 109, 115, 122, 126): see chapter 3 above.
 
 Found in chapter 6:
 
@@ -170,8 +167,8 @@ Found in chapter 7:
   "→Follow the instructions …", p. 450): no break is found; add the `<br>` by hand.
 - **Scanned documents** (declarations of conformity for the jack, pp. 483–484): raster
   pictures; their text exists only in the figure.
-- **Two topics starting on one page** (pp. 436, 488): links to the page open the later topic;
-  see `docs/todo-after-last-chapter.md`.
+- **Two topics starting on one page** (pp. 436, 488): relink picks between them by the words
+  before the link, else the later topic.
 
 Handled by the reader since chapter 7 (pinned in `tools/tests/test_layout.py`): the icon cell
 of a "Warning light | Details/Actions" table is not taken as the icon's frame, so its caption
@@ -248,10 +245,12 @@ chapter on `main`.
 ## After the last chapter
 
 Run `tools/build.py relink <pdf> <manual-id>` and resolve what it still reports as pending:
-`grep -rn 'pending' manuals/<manual-id>` lists each link. For a page shared by two topics,
-check that the link points to the topic the cross-reference means. The cases found so far are
-listed in `docs/todo-after-last-chapter.md`; add new ones there while building a chapter.
-Done when no link is pending, every page link opens the right topic and that file is deleted.
+`grep -rn 'pending' manuals/<manual-id>` lists each link. Then check every link into a page
+shared by topics: list each with the words before it and the topic it opens, and confirm the
+topic is the one meant. Where relink chose wrong, improve the rule in `tools/kb/linktarget.py`
+(pin the case in `tools/tests/test_linktarget.py`) and relink again; a hand fix is undone by
+the next run. Corolla: 140 such links on 40 pages; the topic-at-the-top rule got 109 wrong.
+Done when no link is pending and every page link opens the right topic.
 
 ## Building several chapters in parallel
 

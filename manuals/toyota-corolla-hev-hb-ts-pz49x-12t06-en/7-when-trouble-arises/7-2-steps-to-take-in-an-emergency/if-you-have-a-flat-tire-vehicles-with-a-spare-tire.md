@@ -17,7 +17,7 @@ pages: [471, 486]
 
 **Your vehicle is equipped with a spare tire. The flat tire can be replaced with the spare tire.**
 
-**For details about tires: →[P.400](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/12-volt-battery.md#page-400)**
+**For details about tires: →[P.400](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/tires.md#page-400)**
 
 > [!CAUTION]
 > **WARNING**
@@ -344,7 +344,7 @@ The vehicle becomes lower when driving with the compact spare tire compared to w
 
 ### After completing the tire change
 
-The tire pressure warning system must be reset. (→[P.400](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/12-volt-battery.md#page-400))
+The tire pressure warning system must be reset. (→[P.400](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/tires.md#page-400))
 
 ### When using the spare tire
 
@@ -453,7 +453,7 @@ Align the cutout of the wheel ornament with the valve stem as shown in the illus
 >
 > #### To avoid damage to the tire pressure warning valves and transmitters
 >
-> When a tire is repaired with liquid sealants, the tire pressure warning valve and transmitter may not operate properly. If a liquid sealant is used, contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer as soon as possible. Make sure to replace the tire pressure warning valve and transmitter when replacing the tire. (→[P.400](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/12-volt-battery.md#page-400))
+> When a tire is repaired with liquid sealants, the tire pressure warning valve and transmitter may not operate properly. If a liquid sealant is used, contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer as soon as possible. Make sure to replace the tire pressure warning valve and transmitter when replacing the tire. (→[P.400](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/tires.md#page-400))
 
 ---
 

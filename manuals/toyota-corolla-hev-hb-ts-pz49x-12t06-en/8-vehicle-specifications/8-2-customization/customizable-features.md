@@ -80,7 +80,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*2: After the intrusion sensor is off, unlocking the doors using the entry function (if equipped) or wireless remote control will re-enable the intrusion sensor.
 
-### Gauges, meters and multi-information display (→[P.96](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/warning-lights-and-indicators.md#page-96), [100](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-7-inch-display.md#page-100), [104](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-12-3-inch-display.md#page-104), [109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-12-3-inch-display.md#page-109), [115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-115))
+### Gauges, meters and multi-information display (→[P.96](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/warning-lights-and-indicators.md#page-96), [100](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-7-inch-display.md#page-100), [104](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-12-3-inch-display.md#page-104), [109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-109), [115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-12-3-inch-display.md#page-115))
 
 <table>
 <tr><td>Function*1</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -124,7 +124,7 @@ Definition of symbols: O = Available, — = Not available
 <tr><td>Pop-up display*3</td><td>On</td><td>Off</td><td>—</td><td>O</td><td>—</td></tr>
 </table>
 
-\*1: For details about each function: →[P.109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-12-3-inch-display.md#page-109), [115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-115)
+\*1: For details about each function: →[P.109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-109), [115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-115)
 
 \*2: The default setting varies according to country.
 
@@ -146,7 +146,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*10:12.3-inch display when 2-dial display is selected
 
-### Head-up display\*1 (→[P.122](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-12-3-inch-display.md#page-122))
+### Head-up display\*1 (→[P.122](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/head-up-display.md#page-122))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -171,7 +171,7 @@ Definition of symbols: O = Available, — = Not available
 |---|---|---|---|---|---|
 | Rear seat reminder function | On | Off | — | O | — |
 
-### Entry function\*1 and wireless remote control (→[P.136](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-136), [152](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/back-door.md#page-152))
+### Entry function\*1 and wireless remote control (→[P.136](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-136), [152](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/smart-entry-and-start-system.md#page-152))
 
 | Function | Default setting | Customized setting | `A` | `B` | `C` |
 |---|---|---|---|---|---|
@@ -190,7 +190,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*2: This setting changes in accordance with My Settings.
 
-### Smart entry & start system (→[P.136](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-136), [152](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/back-door.md#page-152))
+### Smart entry & start system (→[P.136](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-136), [152](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/smart-entry-and-start-system.md#page-152))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -207,7 +207,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*2: On some models
 
-### Wireless remote control (→[P.133](../../3-before-driving/3-1-key-information/keys.md#page-133), [136](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-136), [140](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-140))
+### Wireless remote control (→[P.133](../../3-before-driving/3-1-key-information/keys.md#page-133), [136](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-136), [140](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/back-door.md#page-140))
 
 | Function | Default setting | Customized setting | `A` | `B` | `C` |
 |---|---|---|---|---|---|
@@ -232,7 +232,7 @@ Definition of symbols: O = Available, — = Not available
 |---|---|---|---|---|
 | ACC customization Enabling/Disabling ACC mode | On, Off | O | — | O |
 
-### Power back door\* (→[P.140](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-140))
+### Power back door\* (→[P.140](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/back-door.md#page-140))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -246,7 +246,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*: If equipped
 
-### Outside rear view mirrors (→[P.166](../../3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/inside-rear-view-mirror.md#page-166))
+### Outside rear view mirrors (→[P.166](../../3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/outside-rear-view-mirrors.md#page-166))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -258,7 +258,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*: If equipped
 
-### Power windows and panoramic moon roof\* (→[P.169](../../3-before-driving/3-5-opening-and-closing-the-windows/power-windows.md#page-169), [171](../../3-before-driving/3-5-opening-and-closing-the-windows/power-windows.md#page-171))
+### Power windows and panoramic moon roof\* (→[P.169](../../3-before-driving/3-5-opening-and-closing-the-windows/power-windows.md#page-169), [171](../../3-before-driving/3-5-opening-and-closing-the-windows/panoramic-moon-roof.md#page-171))
 
 | Function | Default setting | Customized setting | `A` | `B` | `C` |
 |---|---|---|---|---|---|
@@ -268,7 +268,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*: If equipped
 
-### Panoramic moon roof\* (→[P.171](../../3-before-driving/3-5-opening-and-closing-the-windows/power-windows.md#page-171))
+### Panoramic moon roof\* (→[P.171](../../3-before-driving/3-5-opening-and-closing-the-windows/panoramic-moon-roof.md#page-171))
 
 | Function | Default setting | Customized setting | `A` | `B` | `C` |
 |---|---|---|---|---|---|
@@ -304,7 +304,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*: This setting changes in accordance with My Settings.
 
-### AHS (Adaptive High-beam System)\*1 (→[P.220](../../4-driving/4-3-operating-the-lights-and-wipers/ahb-automatic-high-beam.md#page-220))
+### AHS (Adaptive High-beam System)\*1 (→[P.220](../../4-driving/4-3-operating-the-lights-and-wipers/ahs-adaptive-high-beam-system.md#page-220))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -319,7 +319,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*1: If equipped
 
-\*2: The headlights will operate under Automatic High Beam control. (→[P.217](../../4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-217))
+\*2: The headlights will operate under Automatic High Beam control. (→[P.217](../../4-driving/4-3-operating-the-lights-and-wipers/ahb-automatic-high-beam.md#page-217))
 
 <a id="page-523"></a>
 
@@ -366,7 +366,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*3: When the set speed is shown in “MPH”
 
-### Speed limiter (→[P.287](../../4-driving/4-5-using-the-driving-support-systems/emergency-driving-stop-system.md#page-287))
+### Speed limiter (→[P.287](../../4-driving/4-5-using-the-driving-support-systems/speed-limiter.md#page-287))
 
 <table>
 <tr><td>Function</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -397,7 +397,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*2: This setting changes in accordance with My setting.
 
-### RSA (Road Sign Assist) (→[P.266](../../4-driving/4-5-using-the-driving-support-systems/pda-proactive-driving-assist.md#page-266))
+### RSA (Road Sign Assist) (→[P.266](../../4-driving/4-5-using-the-driving-support-systems/rsa-road-sign-assist.md#page-266))
 
 | Function | Customized setting | `A` | `B` | `C` |
 |---|---|---|---|---|
@@ -422,7 +422,7 @@ Definition of symbols: O = Available, — = Not available
 |---|---|---|---|---|
 | Driver break suggestion | On, Off | — | O | — |
 
-### BSM (Blind Spot Monitor)\* (→[P.290](../../4-driving/4-5-using-the-driving-support-systems/speed-limiter.md#page-290))
+### BSM (Blind Spot Monitor)\* (→[P.290](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-290))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -434,7 +434,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*: If equipped
 
-### RCTA (Rear Cross Traffic Alert) function\*1 (→[P.302](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-302))
+### RCTA (Rear Cross Traffic Alert) function\*1 (→[P.302](../../4-driving/4-5-using-the-driving-support-systems/rcta-rear-crossing-traffic-alert-function.md#page-302))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>
@@ -449,7 +449,7 @@ Definition of symbols: O = Available, — = Not available
 
 <a id="page-526"></a>
 
-### Toyota parking assist-sensor\*1 (→[P.295](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-295))
+### Toyota parking assist-sensor\*1 (→[P.295](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-295))
 
 | Function | Default setting | Customized setting | `A` | `B` | `C` |
 |---|---|---|---|---|---|
@@ -480,7 +480,7 @@ Definition of symbols: O = Available, — = Not available
 
 \*: If equipped
 
-### Driving mode select switch (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+### Driving mode select switch (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
 <table>
 <tr><td>Function</td><td>Default setting</td><td>Customized setting</td><td><code>A</code></td><td><code>B</code></td><td><code>C</code></td></tr>

@@ -211,7 +211,7 @@ Close all windows. If dust thrown up by the vehicle is still drawn into the vehi
   - Fan speed restricted when automatic mode is selected
 - To improve air conditioning performance, perform the following operations:
   - Adjust the fan speed
-  - Turn off Eco drive mode (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+  - Turn off Eco drive mode (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 - Even when the drive mode is set to
 
 <a id="page-342"></a>
@@ -256,7 +256,7 @@ A nanoe™ X generator is installed in this air conditioning system. This provid
 
 ### Air conditioning filter
 
-→[P.419](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/wheels.md#page-419)
+→[P.419](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/air-conditioning-filter.md#page-419)
 
 ### Using the voice command system
 

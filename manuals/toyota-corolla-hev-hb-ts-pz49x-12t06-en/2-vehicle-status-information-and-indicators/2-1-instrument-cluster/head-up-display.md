@@ -23,7 +23,7 @@ pages: [122, 126]
 
 ![Head-up display system components](figures/p122-1-head-up-display-system-components.webp)
 
-Can be changed the head-up display type. (→[P.122](multi-information-display-12-3-inch-display.md#page-122))
+Can be changed the head-up display type. (→[P.122](head-up-display.md#page-122))
 
 The content displayed will differ according to the driving conditions and displaymode of the head-up display. Depending on the situation, pop-up displays will also be displayed.
 
@@ -41,9 +41,9 @@ These images are examples only, and may vary slightly from actual conditions.
 
 `C` Speedometer
 
-`D` Shift position (→[P.200](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-200))
+`D` Shift position (→[P.200](../../4-driving/4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
-`E` RSA (Road Sign Assist) display area (→[P.266](../../4-driving/4-5-using-the-driving-support-systems/pda-proactive-driving-assist.md#page-266))
+`E` RSA (Road Sign Assist) display area (→[P.266](../../4-driving/4-5-using-the-driving-support-systems/rsa-road-sign-assist.md#page-266))
 
 ### Standard
 
@@ -55,9 +55,9 @@ These images are examples only, and may vary slightly from actual conditions.
 
 `B` Speedometer
 
-`C` Shift position (→[P.200](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-200))
+`C` Shift position (→[P.200](../../4-driving/4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
-`D` RSA (Road Sign Assist) display area (→[P.266](../../4-driving/4-5-using-the-driving-support-systems/pda-proactive-driving-assist.md#page-266))
+`D` RSA (Road Sign Assist) display area (→[P.266](../../4-driving/4-5-using-the-driving-support-systems/rsa-road-sign-assist.md#page-266))
 
 ### Minimum
 

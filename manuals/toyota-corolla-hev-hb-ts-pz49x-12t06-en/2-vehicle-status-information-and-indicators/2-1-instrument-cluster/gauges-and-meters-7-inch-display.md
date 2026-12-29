@@ -43,12 +43,12 @@ Displays the quantity of fuel remaining in the tank
 
 `F` Odometer and trip meter display (→[P.102](gauges-and-meters-7-inch-display.md#page-102))
 
-`G` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-200))
+`G` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
 `H` Multi-information display
 
-Presents the driver with a variety of vehicle data (→[P.109](gauges-and-meters-12-3-inch-display.md#page-109))\
-Displays warning messages if a malfunction occurs (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))
+Presents the driver with a variety of vehicle data (→[P.109](multi-information-display-7-inch-display.md#page-109))\
+Displays warning messages if a malfunction occurs (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-message-is-displayed.md#page-453))
 
 `I` Speedometer
 

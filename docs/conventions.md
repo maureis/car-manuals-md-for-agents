@@ -95,8 +95,14 @@ across the turn is joined. The position is approximate on purpose: the block sta
 link lands at the start of the block where the page begins. Anchors of consecutive pages that
 land at the same point stand on consecutive lines. `tools/build.py relink` applies the rule to
 every built topic (`tools/kb/anchors.py`), and the lint reports an anchor left inside a block.
-Anchor ids are the targets of cross-reference links. A link goes to the topic at the top of the
-target page.
+Anchor ids are the targets of cross-reference links. Every topic with text on a page holds that
+page's anchor, so a page shared by topics has the anchor in each. A link to such a page goes to
+the topic that starts there (references point at where a subject begins), unless the words
+before the link (its sentence, table cell, or the line above a bare link) name a heading another
+topic has on that page: "`D` Clock (→P.109)" opens "Adjusting the clock" at the end of the
+gauges topic, not the display topic starting on p. 109. With two topics starting on the page and
+no heading named, the later one. `tools/build.py relink` applies this (`tools/kb/linktarget.py`);
+a link it gets wrong is fixed by improving that rule, not by hand.
 
 A page link whose target topic is not built yet carries the title `"pending"`:
 `[P.159](../../3-…/front-seats.md#page-159 "pending")` (in HTML tables `title="pending"`).

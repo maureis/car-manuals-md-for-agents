@@ -39,7 +39,7 @@ This function will operate in situations such as the following if an object is d
 
 ## Types of sensors
 
-→[P.295](bsm-blind-spot-monitor.md#page-295)
+→[P.295](toyota-parking-assist-sensor.md#page-295)
 
 > [!CAUTION]
 > **WARNING**

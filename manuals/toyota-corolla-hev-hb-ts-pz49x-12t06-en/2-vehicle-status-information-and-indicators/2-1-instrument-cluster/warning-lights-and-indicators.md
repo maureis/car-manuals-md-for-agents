@@ -108,14 +108,14 @@ Warning lights inform the driver of malfunctions in the indicated vehicle’s sy
 
 The indicators inform the driver of the operating state of the vehicle’s various systems.
 
-![Turn signal indicator](figures/p098-1-turn-signal-indicator.webp) Turn signal indicator (→[P.207](../../4-driving/4-2-driving-procedures/parking-brake.md#page-207))
+![Turn signal indicator](figures/p098-1-turn-signal-indicator.webp) Turn signal indicator (→[P.207](../../4-driving/4-2-driving-procedures/turn-signal-lever.md#page-207))
 
 ![Tail light indicator](figures/p098-2-tail-light-indicator.webp) Tail light indicator (→[P.213](../../4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-213))
 
 ![Headlight high beam indicator](figures/p098-3-headlight-high-beam-indicator.webp) Headlight high beam indicator (→[P.214](../../4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-214))
 
 ![Adaptive High-beam System indicator / Automatic High Beam indicator](figures/p098-4-adaptive-high-beam-and-automatic-high-beam-indicator.webp) Adaptive High-beam System indicator (if equipped) (→[P.221](../../4-driving/4-3-operating-the-lights-and-wipers/ahs-adaptive-high-beam-system.md#page-221))\
-Automatic High Beam indicator (if equipped) (→[P.217](../../4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-217))
+Automatic High Beam indicator (if equipped) (→[P.217](../../4-driving/4-3-operating-the-lights-and-wipers/ahb-automatic-high-beam.md#page-217))
 
 ![Front fog light indicator](figures/p098-5-front-fog-light-indicator.webp) Front fog light indicator (if equipped) (→[P.224](../../4-driving/4-3-operating-the-lights-and-wipers/fog-light-switch.md#page-224))
 
@@ -135,9 +135,9 @@ Automatic High Beam indicator (if equipped) (→[P.217](../../4-driving/4-3-oper
 
 ![Dynamic radar cruise control indicator (green/white)](figures/p098-13-dynamic-radar-cruise-control-indicator.webp) (Green/White) Dynamic radar cruise control indicator (→[P.273](../../4-driving/4-5-using-the-driving-support-systems/dynamic-radar-cruise-control.md#page-273))
 
-![Speed limiter indicator](figures/p098-14-speed-limiter-indicator.webp) Speed limiter indicator (→[P.287](../../4-driving/4-5-using-the-driving-support-systems/emergency-driving-stop-system.md#page-287))
+![Speed limiter indicator](figures/p098-14-speed-limiter-indicator.webp) Speed limiter indicator (→[P.287](../../4-driving/4-5-using-the-driving-support-systems/speed-limiter.md#page-287))
 
-![Driving assist information indicator](figures/p098-15-driving-assist-information-indicator.webp) Driving assist information indicator\*1,2 (→[P.291](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-291), [302](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-302), [313](../../4-driving/4-5-using-the-driving-support-systems/pksb-parking-support-brake.md#page-313))
+![Driving assist information indicator](figures/p098-15-driving-assist-information-indicator.webp) Driving assist information indicator\*1,2 (→[P.291](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-291), [302](../../4-driving/4-5-using-the-driving-support-systems/rcta-rear-crossing-traffic-alert-function.md#page-302), [313](../../4-driving/4-5-using-the-driving-support-systems/pksb-parking-support-brake.md#page-313))
 
 <a id="page-99"></a>
 
@@ -153,13 +153,13 @@ Automatic High Beam indicator (if equipped) (→[P.217](../../4-driving/4-3-oper
 
 !["READY" indicator](figures/p099-6-ready-indicator.webp) “READY” indicator (→[P.194](../../4-driving/4-2-driving-procedures/power-ignition-switch.md#page-194))
 
-![EV drive mode indicator](figures/p099-7-ev-drive-mode-indicator.webp) EV drive mode indicator (→[P.198](../../4-driving/4-2-driving-procedures/power-ignition-switch.md#page-198))
+![EV drive mode indicator](figures/p099-7-ev-drive-mode-indicator.webp) EV drive mode indicator (→[P.198](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-198))
 
 ![Parking brake indicator](figures/p099-8-parking-brake-indicator.webp) Parking brake indicator (→[P.207](../../4-driving/4-2-driving-procedures/parking-brake.md#page-207))
 
-![Brake hold standby indicator](figures/p099-9-brake-hold-standby-indicator.webp) Brake hold standby indicator\*1 (→[P.210](../../4-driving/4-2-driving-procedures/parking-brake.md#page-210))
+![Brake hold standby indicator](figures/p099-9-brake-hold-standby-indicator.webp) Brake hold standby indicator\*1 (→[P.210](../../4-driving/4-2-driving-procedures/brake-hold.md#page-210))
 
-![Brake hold operated indicator](figures/p099-10-brake-hold-operated-indicator.webp) Brake hold operated indicator\*1 (→[P.210](../../4-driving/4-2-driving-procedures/parking-brake.md#page-210))
+![Brake hold operated indicator](figures/p099-10-brake-hold-operated-indicator.webp) Brake hold operated indicator\*1 (→[P.210](../../4-driving/4-2-driving-procedures/brake-hold.md#page-210))
 
 ![EV indicator](figures/p099-11-ev-indicator.webp) EV indicator (→[P.82](../../1-for-safety-and-security/1-4-hybrid-system/hybrid-system-features.md#page-82))
 
@@ -169,17 +169,17 @@ Automatic High Beam indicator (if equipped) (→[P.217](../../4-driving/4-3-oper
 
 !["PASSENGER AIR BAG" indicator](figures/p099-14-passenger-air-bag-indicator.webp) “PASSENGER AIR BAG” indicator\*1, 6 (→[P.46](../../1-for-safety-and-security/1-2-child-safety/airbag-manual-on-off-system.md#page-46))
 
-![Eco drive mode indicator](figures/p099-15-eco-drive-mode-indicator.webp) Eco drive mode indicator (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+![Eco drive mode indicator](figures/p099-15-eco-drive-mode-indicator.webp) Eco drive mode indicator (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
-![Sport mode indicator](figures/p099-16-sport-mode-indicator.webp) Sport mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+![Sport mode indicator](figures/p099-16-sport-mode-indicator.webp) Sport mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
-![Custom mode indicator](figures/p099-17-custom-mode-indicator.webp) Custom mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+![Custom mode indicator](figures/p099-17-custom-mode-indicator.webp) Custom mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
-![Comfort mode indicator](figures/p099-18-comfort-mode-indicator.webp) Comfort mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+![Comfort mode indicator](figures/p099-18-comfort-mode-indicator.webp) Comfort mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
-![Sport S mode indicator](figures/p099-19-sport-s-mode-indicator.webp) Sport S mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+![Sport S mode indicator](figures/p099-19-sport-s-mode-indicator.webp) Sport S mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
-![Sport S+ mode indicator](figures/p099-20-sport-s-plus-mode-indicator.webp) Sport S+ mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+![Sport S+ mode indicator](figures/p099-20-sport-s-plus-mode-indicator.webp) Sport S+ mode indicator (if equipped) (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
 \*1: These lights come on when the power switch is turned to ON to indicate that a system check is being performed. They will turn off after the hybrid system is started, or after a few seconds. There may be a malfunction in a system if the lights do not come on, or turn off. Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 

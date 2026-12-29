@@ -23,7 +23,7 @@ The following keys are provided with the vehicle.
 
 `A` Electronic keys
 
-  - Operating the smart entry & start system (→[P.152](../3-2-opening-closing-and-locking-the-doors/back-door.md#page-152))
+  - Operating the smart entry & start system (→[P.152](../3-2-opening-closing-and-locking-the-doors/smart-entry-and-start-system.md#page-152))
   - Operating the wireless remote control function (→[P.133](keys.md#page-133))
 
 `B` Mechanical keys
@@ -91,7 +91,7 @@ If this message is displayed but you have not had a new electronic key registere
 >
 > #### When an electronic key is lost
 >
-> →[P.488](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-electronic-key-does-not-operate-properly.md#page-488)
+> →[P.488](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-you-lose-your-keys.md#page-488)
 
 ## Wireless remote control
 
@@ -127,7 +127,7 @@ After using the mechanical key, store it in the electronic key. Carry the mechan
 
 ### If you lose your mechanical keys
 
-→[P.488](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-electronic-key-does-not-operate-properly.md#page-488)
+→[P.488](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-you-lose-your-keys.md#page-488)
 
 ### If a wrong key is used
 

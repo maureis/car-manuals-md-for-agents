@@ -47,10 +47,10 @@ Displays the engine coolant temperature
 
 `H` Multi-information display
 
-Presents the driver with a variety of vehicle data (→[P.115](multi-information-display-7-inch-display.md#page-115))\
+Presents the driver with a variety of vehicle data (→[P.115](multi-information-display-12-3-inch-display.md#page-115))\
 Displays warning messages if a malfunction occurs (→[P.444](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-444))
 
-`I` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-200))
+`I` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
 `J` Fuel gauge
 
@@ -64,7 +64,7 @@ Displays the quantity of fuel remaining in the tank
 
 `A` Multi-information display
 
-Presents the driver with a variety of vehicle data (→[P.115](multi-information-display-7-inch-display.md#page-115))\
+Presents the driver with a variety of vehicle data (→[P.115](multi-information-display-12-3-inch-display.md#page-115))\
 Displays warning messages if a malfunction occurs (→[P.444](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-444))
 
 `B` Outside temperature
@@ -87,7 +87,7 @@ Displays the engine coolant temperature
 
 `G` Speedometer
 
-`H` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-200))
+`H` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
 `I` Fuel gauge
 
@@ -101,7 +101,7 @@ Displays the quantity of fuel remaining in the tank
 
 `A` Multi-information display
 
-Presents the driver with a variety of vehicle data (→[P.115](multi-information-display-7-inch-display.md#page-115))\
+Presents the driver with a variety of vehicle data (→[P.115](multi-information-display-12-3-inch-display.md#page-115))\
 Displays warning messages if a malfunction occurs (→[P.444](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-444))
 
 `B` Outside temperature
@@ -118,7 +118,7 @@ Displays the engine coolant temperature
 
 `F` Odometer and trip meter display (→[P.108](gauges-and-meters-12-3-inch-display.md#page-108))
 
-`G` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/ev-drive-mode.md#page-200))
+`G` Shift position indicator (→[P.200](../../4-driving/4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
 `H` Fuel gauge
 
@@ -175,7 +175,7 @@ The Hybrid System Indicator will operate in the following situations:
 
 ### Liquid crystal display
 
-→[P.115](multi-information-display-7-inch-display.md#page-115)
+→[P.115](multi-information-display-12-3-inch-display.md#page-115)
 
 ### Free/Open Source Software Information
 

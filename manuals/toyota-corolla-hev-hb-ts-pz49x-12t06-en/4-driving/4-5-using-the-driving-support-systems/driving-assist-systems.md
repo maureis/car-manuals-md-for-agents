@@ -29,7 +29,7 @@ Generates an increased level of braking force after the brake pedal is depressed
 
 ### Adaptive Variable Suspension System (if equipped)
 
-By independently controlling the damping force of the shock absorbers for each of the 4 wheels according to the road and driving conditions, this system helps riding comfort with superior vehicle stability, and helps good vehicle posture. Also, the damping force changes depending on the selected driving mode. (→[P.323](safe-exit-assist.md#page-323))
+By independently controlling the damping force of the shock absorbers for each of the 4 wheels according to the road and driving conditions, this system helps riding comfort with superior vehicle stability, and helps good vehicle posture. Also, the damping force changes depending on the selected driving mode. (→[P.323](driving-mode-select-switch.md#page-323))
 
 ### VSC (Vehicle Stability Control)
 

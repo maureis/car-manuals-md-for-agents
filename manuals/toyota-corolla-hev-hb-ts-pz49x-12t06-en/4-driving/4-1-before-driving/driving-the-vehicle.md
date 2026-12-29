@@ -25,7 +25,7 @@ pages: [179, 185]
 
 ### Driving
 
-1. With the brake pedal depressed, shift the shift lever to D. (→[P.200](../4-2-driving-procedures/ev-drive-mode.md#page-200))
+1. With the brake pedal depressed, shift the shift lever to D. (→[P.200](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 2. Release the parking brake. (→[P.207](../4-2-driving-procedures/parking-brake.md#page-207))
 3. If the parking brake is in automatic mode, the parking brake will be released automatically. (→[P.207](../4-2-driving-procedures/parking-brake.md#page-207))
 4. Gradually release the brake pedal and gently depress the accelerator pedal to accelerate the vehicle.
@@ -35,7 +35,7 @@ pages: [179, 185]
 1. With the shift lever in D, depress the brake pedal.
 2. If necessary, set the parking brake.(→[P.207](../4-2-driving-procedures/parking-brake.md#page-207))
 
-If the vehicle is to be stopped for an extended period of time, shift the shift lever to P. (→[P.200](../4-2-driving-procedures/ev-drive-mode.md#page-200))
+If the vehicle is to be stopped for an extended period of time, shift the shift lever to P. (→[P.200](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
 ### Parking the vehicle
 
@@ -44,7 +44,7 @@ If the vehicle is to be stopped for an extended period of time, shift the shift 
 
 Make sure the parking brake indicator light is on.
 
-3. Shift the shift lever to P. (→[P.200](../4-2-driving-procedures/ev-drive-mode.md#page-200))
+3. Shift the shift lever to P. (→[P.200](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 
 Do not press the shift release button after shifting the shift lever to P.
 
@@ -142,7 +142,7 @@ Comply with the relevant vehicle registration laws and confirm the availability 
 >   The exhaust system and exhaust gases can be extremely hot. These hot parts may cause a fire if there is any flammable material nearby.
 > - During normal driving, do not turn off the hybrid system. Turning the hybrid system off while driving will not cause loss of steering or braking control, however, power assist to the steering will be lost. This will make it more difficult to steer smoothly, so you should pull over and stop the vehicle as soon as it is safe to do so.\
 >   In the event of an emergency, such as if it becomes impossible to stop the vehicle in the normal way: →[P.436](../../7-when-trouble-arises/7-1-essential-information/if-your-vehicle-has-to-be-stopped-in-an-emergency.md#page-436)
-> - Vehicles without paddle shift switches: Use engine braking (shift position B) to maintain a safe speed when driving down a steep hill. Using the brakes continuously may cause the brakes to overheat and lose effectiveness. (→[P.200](../4-2-driving-procedures/ev-drive-mode.md#page-200))
+> - Vehicles without paddle shift switches: Use engine braking (shift position B) to maintain a safe speed when driving down a steep hill. Using the brakes continuously may cause the brakes to overheat and lose effectiveness. (→[P.200](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200))
 > - Vehicles with paddle shift switches: Use engine braking (downshift) to maintain a safe speed when driving down a steep hill.\
 >   Using the brakes continuously may cause the brakes to overheat and lose effectiveness. (→[P.203](../4-2-driving-procedures/hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-203))
 > - Do not adjust the positions of the steering wheel, the seat, or the inside or outside rear view mirrors while driving.\

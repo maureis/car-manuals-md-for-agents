@@ -34,14 +34,14 @@ One of the following may be the cause of the problem:
 
 One of the following may be the cause of the problem:
 
-- The 12-volt battery may be discharged. (→[P.490](if-the-electronic-key-does-not-operate-properly.md#page-490))
+- The 12-volt battery may be discharged. (→[P.490](if-the-12-volt-battery-is-discharged.md#page-490))
 - The 12-volt battery terminal connections may be loose or corroded. (→[P.395](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/engine-compartment.md#page-395))
 
 ## The interior lights and headlights do not turn on, or the horn does not sound.
 
 One of the following may be the cause of the problem:
 
-- The 12-volt battery may be discharged. (→[P.490](if-the-electronic-key-does-not-operate-properly.md#page-490))
+- The 12-volt battery may be discharged. (→[P.490](if-the-12-volt-battery-is-discharged.md#page-490))
 - One or both of the 12-volt battery terminals may be disconnected. (→[P.395](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/engine-compartment.md#page-395))
 
 Contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer if the problem cannot be repaired, or if repair procedures are unknown.

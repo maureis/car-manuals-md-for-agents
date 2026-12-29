@@ -65,7 +65,7 @@ When the sensors detect an object, such as a wall, a graphic is shown on the aud
 
 ## Turning Toyota parking assist-sensor on/off
 
-Use the meter control switches to enable/disable the Toyota parking assist-sensor. (→[P.109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/gauges-and-meters-12-3-inch-display.md#page-109), [P.115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-115))
+Use the meter control switches to enable/disable the Toyota parking assist-sensor. (→[P.109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-109), [P.115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-12-3-inch-display.md#page-115))
 
 **7-inch display**
 

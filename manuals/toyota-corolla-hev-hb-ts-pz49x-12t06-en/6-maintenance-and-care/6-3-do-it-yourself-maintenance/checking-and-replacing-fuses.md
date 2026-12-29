@@ -130,7 +130,7 @@ Replace the blown fuse with a new fuse of an appropriate amperage rating. The am
 ### After a fuse is replaced
 
 - When installing the lid, make sure that the tab is installed securely.
-- If the lights do not turn on even after the fuse has been replaced, a bulb may need replacement. (→[P.429](checking-and-replacing-fuses.md#page-429))
+- If the lights do not turn on even after the fuse has been replaced, a bulb may need replacement. (→[P.429](light-bulbs.md#page-429))
 - If the replaced fuse blows again, have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 
 ### If there is an overload in a circuit

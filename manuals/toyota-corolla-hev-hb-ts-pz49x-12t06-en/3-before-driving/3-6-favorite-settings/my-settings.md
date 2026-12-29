@@ -29,7 +29,7 @@ An individual can be identified using the following authentication devices.
 
 - Electronic key
 
-An individual is identified when the smart entry & start system detects their electronic key. (→[P.152](../3-2-opening-closing-and-locking-the-doors/back-door.md#page-152))
+An individual is identified when the smart entry & start system detects their electronic key. (→[P.152](../3-2-opening-closing-and-locking-the-doors/smart-entry-and-start-system.md#page-152))
 
 - Bluetooth® device
 

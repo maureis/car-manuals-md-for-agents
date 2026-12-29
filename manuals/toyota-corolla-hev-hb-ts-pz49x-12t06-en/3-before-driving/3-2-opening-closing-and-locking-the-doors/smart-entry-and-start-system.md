@@ -123,7 +123,7 @@ The system can be operated when the electronic key is inside the vehicle.
 
 <a id="page-155"></a>
 
-A combination of exterior and interior buzzers as well as warning messages shown on the multi-information display are used to prevent theft of the vehicle and accidents resulting from erroneous operation. Take appropriate measures based on the displayed message. (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))
+A combination of exterior and interior buzzers as well as warning messages shown on the multi-information display are used to prevent theft of the vehicle and accidents resulting from erroneous operation. Take appropriate measures based on the displayed message. (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-message-is-displayed.md#page-453))
 
 When only an alarm sounds, circumstances and correction procedures are as follows.
 
@@ -250,7 +250,7 @@ Some functions can be customized. (→[P.515](../../8-vehicle-specifications/8-2
 >
 > #### Caution regarding interference with electronic devices
 >
-> - People with implantable cardiac pacemakers, cardiac resynchronization therapy-pacemakers or implantable cardioverter defibrillators should maintain a reasonable distance between themselves and the smart entry & start system antennas. (→[P.152](back-door.md#page-152))\
+> - People with implantable cardiac pacemakers, cardiac resynchronization therapy-pacemakers or implantable cardioverter defibrillators should maintain a reasonable distance between themselves and the smart entry & start system antennas. (→[P.152](smart-entry-and-start-system.md#page-152))\
 >   The radio waves may affect the operation of such devices. If necessary, the entry function can be disabled. Ask any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer for details, such as the frequency of radio waves and timing of the emitted radio waves. Then, consult your doctor to see if you should disable the entry function.
 > - Users of any electrical medical device other than implantable cardiac pacemakers, cardiac resynchronization therapy-pacemakers or implantable cardioverter defibrillators should consult the manufacturer of the device for information about its operation under the influence of radio waves.\
 >   Radio waves could have unexpected effects on the operation of such medical devices.

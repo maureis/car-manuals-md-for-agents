@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from kb import figures, layout, render  # noqa: E402
 from kb.layout import Box, Figure, Line, Table  # noqa: E402
-from kb import anchors, lint  # noqa: E402
+from kb import anchors, lint, linktarget  # noqa: E402
 from kb.text import slugify, title_matches  # noqa: E402
 from kb.toc import parse_toc  # noqa: E402
 
@@ -49,7 +49,8 @@ def topic_path(part, section, topic):
 
 
 def page_links(manual, doc=None):
-    """page -> (topic path, title) of the topic at the top of that page.
+    """page -> (topic path, title) of the topic at the top of that page (the fallback target;
+    relink picks among the topics sharing a page with kb.linktarget).
 
     A page where one topic ends and the next begins links to the ending topic, unless the
     new topic's title opens the page (checked in the PDF when doc is given).
@@ -396,6 +397,20 @@ def relink(manual, doc, root):
             texts[path] = f.read_text() if f.exists() else None
         return texts[path] is not None and f'<a id="page-{page}"></a>' in texts[path]
 
+    start = {topic_path(*o): o[2]["page"] for o in order}
+    title = {topic_path(*o): o[2]["title"] for o in order}
+    on_page = {}
+
+    def topics_on(page):
+        """[(path, headings on the page, starts here)] of every built topic with the page's anchor."""
+        if page not in on_page:
+            on_page[page] = []
+            for p in index:
+                if has_anchor(p, page):
+                    labels = linktarget.labels_on_page(texts[p], page, start[p] == page, title[p])
+                    on_page[page].append((p, labels, start[p] == page))
+        return on_page[page]
+
     pending = []
     for path, i in index.items():
         f = root / path
@@ -403,15 +418,21 @@ def relink(manual, doc, root):
             continue
         text = f.read_text()
         here = os.path.dirname(path)
+        line, previous = "", ""
 
-        def target(page):
-            dest = links.get(int(page))
+        def target(page, pos):
+            page = int(page)
+            dest = links.get(page)
             if dest is None:
                 return None, True
-            return os.path.relpath(dest[0], here), not has_anchor(dest[0], page)
+            dest = dest[0]
+            cands = topics_on(page)
+            if len(cands) > 1:  # a page shared by topics: the one the words before the link mean
+                dest = linktarget.choose(linktarget.context(line, pos, previous), cands, dest)
+            return os.path.relpath(dest, here), not has_anchor(dest, page)
 
         def md_link(m):
-            rel, missing = target(m[3])
+            rel, missing = target(m[3], m.start())
             if rel is None:
                 return m[0]
             if missing:
@@ -419,7 +440,7 @@ def relink(manual, doc, root):
             return f'[{m[1]}]({rel}#page-{m[3]}{" \"pending\"" if missing else ""})'
 
         def html_link(m):
-            rel, missing = target(m[2])
+            rel, missing = target(m[2], m.start())
             if rel is None:
                 return m[0]
             if missing:
@@ -431,7 +452,16 @@ def relink(manual, doc, root):
         foot_start = text.rindex("\n---\n\n") + 1
         body = text[body_start:foot_start].rstrip()
         body = anchors.hoist(body)  # page anchors stay outside blocks (docs/conventions.md)
-        body = HTML_PAGE_LINK.sub(html_link, MD_PAGE_LINK.sub(md_link, body))
+        out = []
+        for line in body.split("\n"):
+            # both link forms read positions in the original line
+            done = MD_PAGE_LINK.sub(md_link, line)
+            if done != line:
+                line = done
+            out.append(HTML_PAGE_LINK.sub(html_link, line))
+            if out[-1].strip(" >"):
+                previous = out[-1]
+        body = "\n".join(out)
         pages = [int(x) for x in re.search(r"^pages: \[(\d+), (\d+)\]", text, re.M).groups()]
         top = re.search(r"\[Top\]\(#([^)]+)\)", text[foot_start:])[1]
         head, foot = nav_blocks(order, i, pages, top)

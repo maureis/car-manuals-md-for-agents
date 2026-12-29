@@ -38,7 +38,7 @@ Clean with mild soap and lukewarm water using a cloth or sponge. Also check the 
 >
 > #### Water in the vehicle
 >
-> - Do not splash or spill liquid in the vehicle, such as on the floor, in the hybrid battery (traction battery) air intake vent, and in the luggage compartment. (→[P.379](cleaning-and-protecting-the-vehicle-exterior.md#page-379))\
+> - Do not splash or spill liquid in the vehicle, such as on the floor, in the hybrid battery (traction battery) air intake vent, and in the luggage compartment. (→[P.379](cleaning-and-protecting-the-vehicle-interior.md#page-379))\
 >   Doing so may cause the hybrid battery, electrical components, etc. to malfunction or catch fire.
 > - Do not get any of the SRS components or wiring in the vehicle interior wet. (→[P.37](../../1-for-safety-and-security/1-1-for-safe-use/srs-airbags.md#page-37))\
 >   An electrical malfunction may cause the airbags to deploy or not function properly, resulting in death or serious injury.

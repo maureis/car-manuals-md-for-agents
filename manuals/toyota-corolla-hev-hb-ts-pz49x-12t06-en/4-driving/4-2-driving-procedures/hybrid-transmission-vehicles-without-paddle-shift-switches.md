@@ -111,7 +111,7 @@ If the vehicle is driven continuously in the B position, fuel efficiency will be
 
 ## Selecting the driving mode
 
-→[P.323](../4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323)
+→[P.323](../4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323)
 
 ---
 

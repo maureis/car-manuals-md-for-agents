@@ -150,9 +150,9 @@ Disable the following systems, as the systems may not operate properly.
 - Dynamic radar cruise control [P.270](../4-5-using-the-driving-support-systems/dynamic-radar-cruise-control.md#page-270)
 - Cruise control [P.281](../4-5-using-the-driving-support-systems/cruise-control.md#page-281)
 - PKSB (Parking Support Brake) (if equipped) [P.308](../4-5-using-the-driving-support-systems/pksb-parking-support-brake.md#page-308)
-- BSM (Blind Spot Monitor) (if equipped) [P.290](../4-5-using-the-driving-support-systems/speed-limiter.md#page-290)
-- Toyota parking assist-sensor (if equipped) [P.295](../4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-295)
-- RCTA (Rear Cross Traffic Alert) function (if equipped) [P.302](../4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-302)
+- BSM (Blind Spot Monitor) (if equipped) [P.290](../4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-290)
+- Toyota parking assist-sensor (if equipped) [P.295](../4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-295)
+- RCTA (Rear Cross Traffic Alert) function (if equipped) [P.302](../4-5-using-the-driving-support-systems/rcta-rear-crossing-traffic-alert-function.md#page-302)
 
 ### Break-in schedule
 
@@ -214,7 +214,7 @@ Consider the total combined length of your vehicle and trailer and ensure that t
 
 ### Transmission information
 
-To maintain engine braking efficiency and charging system performance when using engine braking, do not use the transmission in D. (→[P.200](../4-2-driving-procedures/ev-drive-mode.md#page-200), [203](../4-2-driving-procedures/hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-203))
+To maintain engine braking efficiency and charging system performance when using engine braking, do not use the transmission in D. (→[P.200](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200), [203](../4-2-driving-procedures/hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-203))
 
 ### If the engine overheats
 

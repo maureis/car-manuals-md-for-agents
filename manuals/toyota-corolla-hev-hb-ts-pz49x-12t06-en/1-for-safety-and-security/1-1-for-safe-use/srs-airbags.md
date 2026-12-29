@@ -88,7 +88,7 @@ The main SRS airbag system components are shown above. The SRS airbag system is 
 - The hybrid system will be stopped and fuel supply to the engine will be stopped. (→[P.87](../1-4-hybrid-system/hybrid-system-precautions.md#page-87))
 - The brakes and stop lights will be controlled automatically. (→[P.326](../../4-driving/4-5-using-the-driving-support-systems/driving-assist-systems.md#page-326))
 - The interior lights will turn on automatically. (→[P.349](../../5-interior-features/5-2-using-the-interior-lights/interior-lights-list.md#page-349))
-- The emergency flashers will turn on automatically. (→[P.436](../../7-when-trouble-arises/7-1-essential-information/if-your-vehicle-has-to-be-stopped-in-an-emergency.md#page-436))
+- The emergency flashers will turn on automatically. (→[P.436](../../7-when-trouble-arises/7-1-essential-information/emergency-flashers.md#page-436))
 - Vehicles with eCall: If any of the following situations occur, the system is designed to send an emergency call\* to the eCall control center, notifying them of the vehicle’s location (without needing to push the “SOS” button) and an agent will attempt to speak with the occupants to ascertain the level of emergency and assistance required. If the occupants are unable to communicate, the agent automatically treats the call as an emergency and helps to dispatch the necessary emergency services. (→[P.70](../1-3-emergency-assistance/ecall.md#page-70))
   - An SRS airbag is deployed.
   - A seat belt pretensioner is activated.
@@ -211,7 +211,7 @@ In the following cases, the vehicle will require inspection and/or repair. Conta
 > The seat should be adjusted as recommended above, while still maintaining control of the foot pedals, steering wheel, and your view of the instrument panel controls.
 >
 > - The SRS front passenger airbag also deploys with considerable force, and can cause death or serious injury especially if the front passenger is very close to the airbag. The front passenger seat should be as far from the airbag as possible with the seatback adjusted, so the front passenger sits upright.
-> - Improperly seated and/or restrained infants and children can be killed or seriously injured by a deploying airbag. An infant or child who is too small to use a seat belt should be properly secured using a child restraint system. Toyota strongly recommends that all infants and children be placed in the rear seats of the vehicle and properly restrained. The rear seats are safer for infants and children than the front passenger seat. (→[P.48](../1-2-child-safety/riding-with-children.md#page-48))
+> - Improperly seated and/or restrained infants and children can be killed or seriously injured by a deploying airbag. An infant or child who is too small to use a seat belt should be properly secured using a child restraint system. Toyota strongly recommends that all infants and children be placed in the rear seats of the vehicle and properly restrained. The rear seats are safer for infants and children than the front passenger seat. (→[P.48](../1-2-child-safety/child-restraint-systems.md#page-48))
 > - Do not sit on the edge of the seat or lean against the dashboard.
 >
 > ![Figure, page 42](figures/p042-1.webp)

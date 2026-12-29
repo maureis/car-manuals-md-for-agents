@@ -135,7 +135,7 @@ Follow the following correction methods.
   - Check the voltage of the 12-volt battery
   - Check the sensors that the Toyota Safety Sense uses for foreign matter covering them. Remove them if any. (→[P.235](../../4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense.md#page-235))
   - Check the sensors that the BSM (Blind Spot Monitor), RCTA (Rear Cross Traffic Alert) and SEA (Safe Exit Assist) uses for foreign matter covering them. Remove them if any. (→[P.291](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-291), [320](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-320))
-  - Check the sensors that the Toyota parking assist-sensor and PKSB (Parking Support Brake) uses for foreign matter covering them. Remove them if any. (→[P.295](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-295))
+  - Check the sensors that the Toyota parking assist-sensor and PKSB (Parking Support Brake) uses for foreign matter covering them. Remove them if any. (→[P.295](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-295))
 
 Indicates the sensors may not be operating properly. (→[P.238](../../4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense.md#page-238), [294](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-294), [298](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-298), [305](../../4-driving/4-5-using-the-driving-support-systems/rcta-rear-crossing-traffic-alert-function.md#page-305), [322](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-322))
 

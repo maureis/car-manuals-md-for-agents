@@ -78,7 +78,7 @@ pages: [33, 36]
 
 The seat belts of your vehicle were principally designed for persons of adult size.
 
-- Use a child restraint system appropriate for the child, until the child becomes large enough to properly wear the vehicle’s seat belt. (→[P.48](../1-2-child-safety/riding-with-children.md#page-48))
+- Use a child restraint system appropriate for the child, until the child becomes large enough to properly wear the vehicle’s seat belt. (→[P.48](../1-2-child-safety/child-restraint-systems.md#page-48))
 - When the child becomes large enough to properly wear the vehicle’s seat belt, follow the instructions regarding seat belt usage. (→[P.33](seat-belts.md#page-33))
 
 ### Seat belt regulations

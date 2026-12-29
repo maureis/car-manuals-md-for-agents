@@ -87,7 +87,7 @@ pages: [444, 453]
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Inappropriate pedal operation warning light](figures/p446-3-inappropriate-pedal-operation-warning-light.webp) | When a buzzer sounds:<br>● Brake Override System is malfunctioning<br>● Drive-Start Control is malfunctioning<br>● Drive-Start Control is operating<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))<br>When a buzzer does not sound:<br>Brake Override System is operating.<br>→Release the accelerator pedal and depress the brake pedal. |
+| ![Inappropriate pedal operation warning light](figures/p446-3-inappropriate-pedal-operation-warning-light.webp) | When a buzzer sounds:<br>● Brake Override System is malfunctioning<br>● Drive-Start Control is malfunctioning<br>● Drive-Start Control is operating<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453))<br>When a buzzer does not sound:<br>Brake Override System is operating.<br>→Release the accelerator pedal and depress the brake pedal. |
 
 \*: This light illuminates on the multi-information display.
 
@@ -145,31 +145,31 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![PCS warning light](figures/p449-1-pcs-warning-light.webp)<br>(Flashes or illuminates) | Indicates a malfunction in the PCS (Pre-Collision System).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))<br>If the PCS (Pre-Collision System) or VSC (Vehicle Stability Control) system is disabled, the PCS warning light will illuminate.<br>→[P.240](../../4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-240) |
+| ![PCS warning light](figures/p449-1-pcs-warning-light.webp)<br>(Flashes or illuminates) | Indicates a malfunction in the PCS (Pre-Collision System).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453))<br>If the PCS (Pre-Collision System) or VSC (Vehicle Stability Control) system is disabled, the PCS warning light will illuminate.<br>→[P.240](../../4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-240) |
 
 ### LTA indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![LTA indicator](figures/p449-2-lta-indicator.webp)<br>(Yellow) | Indicates a malfunction in the LTA (Lane Tracing Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![LTA indicator](figures/p449-2-lta-indicator.webp)<br>(Yellow) | Indicates a malfunction in the LTA (Lane Tracing Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 ### LDA indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![LDA indicator](figures/p449-3-lda-indicator.webp)<br>(Yellow) | Indicates a malfunction in the LDA (Lane Departure Alert).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![LDA indicator](figures/p449-3-lda-indicator.webp)<br>(Yellow) | Indicates a malfunction in the LDA (Lane Departure Alert).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 ### PDA indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![PDA indicator](figures/p449-4-pda-indicator.webp)<br>(Yellow) | Indicates a malfunction in the PDA (Proactive Driving Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![PDA indicator](figures/p449-4-pda-indicator.webp)<br>(Yellow) | Indicates a malfunction in the PDA (Proactive Driving Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 ### Dynamic radar cruise control indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Dynamic radar cruise control indicator](figures/p449-5-dynamic-radar-cruise-control-indicator.webp)<br>(Yellow) | Indicates a malfunction in the dynamic radar cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![Dynamic radar cruise control indicator](figures/p449-5-dynamic-radar-cruise-control-indicator.webp)<br>(Yellow) | Indicates a malfunction in the dynamic radar cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 <a id="page-450"></a>
 
@@ -177,19 +177,19 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Cruise control indicator](figures/p450-1-cruise-control-indicator.webp)<br>(Yellow) | Indicates a malfunction in the cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![Cruise control indicator](figures/p450-1-cruise-control-indicator.webp)<br>(Yellow) | Indicates a malfunction in the cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 ### Speed Limiter indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Speed limiter indicator](figures/p450-2-speed-limiter-indicator.webp)<br>(Yellow) | Indicates a malfunction in the speed limiter.<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![Speed limiter indicator](figures/p450-2-speed-limiter-indicator.webp)<br>(Yellow) | Indicates a malfunction in the speed limiter.<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 ### Driving assist information indicator
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Driving assist information indicator](figures/p450-3-driving-assist-information-indicator.webp) | Indicates either of the following systems may be malfunctioning.<br>● PCS (Pre-Collision System)<br>● LDA (Lane Departure Alert)<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))<br>Indicates one of the following systems is malfunctioning or disabled.<br>● PKSB (Parking Support Brake)\*<br>● BSM (Blind Spot Monitor)\*<br>● RCTA(Rear cross traffic alert)\*<br>● SEA (Safe Exit Assist)\*<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453)) |
+| ![Driving assist information indicator](figures/p450-3-driving-assist-information-indicator.webp) | Indicates either of the following systems may be malfunctioning.<br>● PCS (Pre-Collision System)<br>● LDA (Lane Departure Alert)<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453))<br>Indicates one of the following systems is malfunctioning or disabled.<br>● PKSB (Parking Support Brake)\*<br>● BSM (Blind Spot Monitor)\*<br>● RCTA(Rear cross traffic alert)\*<br>● SEA (Safe Exit Assist)\*<br>→Follow the instructions displayed on the multi-information display. (→[P.453](if-a-warning-message-is-displayed.md#page-453)) |
 
 \*: If equipped
 

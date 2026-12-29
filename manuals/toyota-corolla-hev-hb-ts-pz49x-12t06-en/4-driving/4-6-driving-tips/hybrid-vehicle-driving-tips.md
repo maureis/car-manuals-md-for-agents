@@ -19,7 +19,7 @@ pages: [331, 332]
 
 ## Using Eco drive mode
 
-When using Eco drive mode, the torque corresponding to the accelerator pedal depression amount can be generated more smoothly than it is in normal conditions. In addition, the operation of the air conditioning system (heating/cooling) will be minimized, improving the fuel economy. (→[P.323](../4-5-using-the-driving-support-systems/safe-exit-assist.md#page-323))
+When using Eco drive mode, the torque corresponding to the accelerator pedal depression amount can be generated more smoothly than it is in normal conditions. In addition, the operation of the air conditioning system (heating/cooling) will be minimized, improving the fuel economy. (→[P.323](../4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
 
 ## Use of Hybrid System Indicator
 

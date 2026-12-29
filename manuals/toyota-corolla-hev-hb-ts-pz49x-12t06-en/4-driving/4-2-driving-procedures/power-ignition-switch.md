@@ -71,7 +71,7 @@ According to the situation, the power switch illumination operates as follows:
 
 ### If the 12-volt battery is discharged
 
-The hybrid system cannot be started using the smart entry & start system. Refer to [P.490](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-electronic-key-does-not-operate-properly.md#page-490) to restart the hybrid system.
+The hybrid system cannot be started using the smart entry & start system. Refer to [P.490](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-12-volt-battery-is-discharged.md#page-490) to restart the hybrid system.
 
 ### Electronic key battery depletion
 

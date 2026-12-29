@@ -85,7 +85,7 @@ Press the ![Figure, page 116](figures/p116-7.webp) or ![Figure, page 116](figure
 - Driving support system information display (→[P.117](multi-information-display-12-3-inch-display.md#page-117))
 - Navigation system-linked display (if equipped) (→[P.117](multi-information-display-12-3-inch-display.md#page-117))
 - Settings (→[P.117](multi-information-display-12-3-inch-display.md#page-117))
-- Warning message (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))
+- Warning message (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-message-is-displayed.md#page-453))
 - Blank (No items) (→[P.118](multi-information-display-12-3-inch-display.md#page-118))
 
 ### Changing contents in a page
@@ -184,7 +184,7 @@ Select to reset the meter display settings to the default setting.
 - Audio system-linked display (→[P.120](multi-information-display-12-3-inch-display.md#page-120))
 - Drive information (→[P.120](multi-information-display-12-3-inch-display.md#page-120))
 - Drive information of Trip A/B (→[P.121](multi-information-display-12-3-inch-display.md#page-121))
-- Energy monitor (→[P.126](head-up-display.md#page-126))
+- Energy monitor (→[P.126](energy-monitor-consumption-screen.md#page-126))
 - Tire Pressure (→[P.402](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/tires.md#page-402))
 - Blank (No items) (→[P.118](multi-information-display-12-3-inch-display.md#page-118))
 

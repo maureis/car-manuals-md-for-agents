@@ -55,11 +55,11 @@ pages: [31, 32]
 ## Correct use of the seat belts
 
 Make sure that all occupants are wearing their seat belts before driving the vehicle. (→[P.33](seat-belts.md#page-33))\
-Use a child restraint system appropriate for the child until the child becomes large enough to properly wear the vehicle’s seat belt. (→[P.48](../1-2-child-safety/riding-with-children.md#page-48))
+Use a child restraint system appropriate for the child until the child becomes large enough to properly wear the vehicle’s seat belt. (→[P.48](../1-2-child-safety/child-restraint-systems.md#page-48))
 
 ## Adjusting the mirrors
 
-Make sure that you can see backward clearly by adjusting the inside and outside rear view mirrors properly. (→[P.165](../../3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/inside-rear-view-mirror.md#page-165), [166](../../3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/inside-rear-view-mirror.md#page-166))
+Make sure that you can see backward clearly by adjusting the inside and outside rear view mirrors properly. (→[P.165](../../3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/inside-rear-view-mirror.md#page-165), [166](../../3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/outside-rear-view-mirrors.md#page-166))
 
 ---
 

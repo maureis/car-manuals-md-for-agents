@@ -135,7 +135,7 @@ A buzzer will sound if the vehicle is driven with the parking brake engaged. “
 
 Turn auto mode off (→[P.208](parking-brake.md#page-208)) and turn the hybrid system off. (→[P.194](power-ignition-switch.md#page-194))
 
-Shift the shift lever from P to N. (→[P.200](ev-drive-mode.md#page-200), [203](hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-203))
+Shift the shift lever from P to N. (→[P.200](hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-200), [203](hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-203))
 
 > [!CAUTION]
 > **WARNING**
@@ -171,7 +171,7 @@ Shift the shift lever from P to N. (→[P.200](ev-drive-mode.md#page-200), [203]
 >
 > #### When the vehicle 12-volt battery is discharged
 >
-> The parking brake system cannot be activated. (→[P.490](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-electronic-key-does-not-operate-properly.md#page-490))
+> The parking brake system cannot be activated. (→[P.490](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-12-volt-battery-is-discharged.md#page-490))
 >
 > #### When the parking brake cannot be released due to a malfunction
 >

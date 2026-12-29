@@ -31,7 +31,7 @@ pages: [384, 386]
 |---|---|
 | Fuses (→[P.426](checking-and-replacing-fuses.md#page-426)) | • Fuse with same amperage rating as original |
 | Hybrid battery (traction battery) air intake vent (→[P.421](cleaning-the-hybrid-battery-traction-battery-air-intake-vents.md#page-421)) | • Vacuum cleaner, etc. |
-| Light bulbs (→[P.429](checking-and-replacing-fuses.md#page-429)) | • Bulb with same number and wattage rating as original<br>• Flathead screwdriver<br>• Wrench |
+| Light bulbs (→[P.429](light-bulbs.md#page-429)) | • Bulb with same number and wattage rating as original<br>• Flathead screwdriver<br>• Wrench |
 | Radiator and condenser (→[P.395](engine-compartment.md#page-395)) | — |
 | Tire inflation pressure (→[P.416](tire-inflation-pressure.md#page-416)) | • Tire pressure gauge<br>• Compressed air source |
 | Washer fluid (→[P.397](engine-compartment.md#page-397)) | • Water or washer fluid containing antifreeze (for winter use)<br>• Funnel (used only for adding water or washer fluid) |

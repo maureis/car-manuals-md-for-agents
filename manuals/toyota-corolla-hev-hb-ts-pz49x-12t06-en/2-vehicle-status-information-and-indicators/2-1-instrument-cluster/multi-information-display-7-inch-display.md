@@ -52,7 +52,7 @@ The menu icons will be displayed by pressing the ![Figure, page 109](figures/p10
 
 ![Settings display menu icon](figures/p110-5-settings-display-icon.webp) Settings display (→[P.114](multi-information-display-7-inch-display.md#page-114))
 
-![Warning message display menu icon](figures/p110-6-warning-message-display-icon.webp) Warning message display (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-453))
+![Warning message display menu icon](figures/p110-6-warning-message-display-icon.webp) Warning message display (→[P.453](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-message-is-displayed.md#page-453))
 
 ### Liquid crystal display
 
@@ -236,7 +236,7 @@ This menu icon can be set to be displayed/not displayed in ![Figure, page 113](f
 
 - Drive information
 - Drive information of TRIP A/B
-- Energy monitor (→[P.126](head-up-display.md#page-126))
+- Energy monitor (→[P.126](energy-monitor-consumption-screen.md#page-126))
 
 ### Drive information
 
@@ -313,7 +313,7 @@ Select to change the displayed content of the following:
 
   - Display contents
 
-Select to display/not display the energy monitor. (→[P.126](head-up-display.md#page-126))
+Select to display/not display the energy monitor. (→[P.126](energy-monitor-consumption-screen.md#page-126))
 
   - Drive information type
 
@@ -343,7 +343,7 @@ Select to reset the meter display settings to the default setting.
 
 ### Vehicle functions and settings that can be changed
 
-→[P.126](head-up-display.md#page-126)
+→[P.126](energy-monitor-consumption-screen.md#page-126)
 
 ### Suspension of the settings display
 

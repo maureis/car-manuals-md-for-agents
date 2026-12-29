@@ -31,8 +31,8 @@ When connecting the jumper (or booster) cables, depending on the situation, the 
 
 ![Figure, page 491](figures/p491-1.webp)
 
-2. 2ZR-FXE engine: Open the hood. (→[P.386](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/do-it-yourself-service-precautions.md#page-386))\
-   M20A-FXS engine: Open the hood (→[P.386](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/do-it-yourself-service-precautions.md#page-386)) and fuse box cover.
+2. 2ZR-FXE engine: Open the hood. (→[P.386](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/hood.md#page-386))\
+   M20A-FXS engine: Open the hood (→[P.386](../../6-maintenance-and-care/6-3-do-it-yourself-maintenance/hood.md#page-386)) and fuse box cover.
 
 ![Figure, page 491](figures/p491-2.webp)
 
