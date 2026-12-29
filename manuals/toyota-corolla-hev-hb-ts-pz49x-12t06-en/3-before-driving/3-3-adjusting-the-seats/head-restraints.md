@@ -22,8 +22,7 @@ pages: [162, 163]
 >
 > #### Head restraint precautions
 >
-> Observe the following precautions regarding the head restraints.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions regarding the head restraints. Failure to do so may result in death or serious injury.
 >
 > - Use the head restraints designed for each respective seat.
 > - Adjust the head restraints to the correct position at all times.

@@ -68,6 +68,8 @@ When the power switch is turned to ON, the red indicator light will illuminate f
 - If the red indicator light illuminates and a buzzer sounds 5 times (on some models) at any time other than immediately after the power switch is turned to ON, the system may be malfunctioning or the backup battery may be depleted.
 - If the red indicator light blinks for approximately 30 seconds during an Emergency Call, the call has been disconnected or the cellular network signal is weak.
 
+<a id="page-74"></a>
+
 > [!CAUTION]
 > **WARNING**
 >
@@ -75,12 +77,6 @@ When the power switch is turned to ON, the red indicator light will illuminate f
 >
 > - It may not be possible to make Emergency Calls in any of the following situations. In such cases, report to emergency services provider (112 system etc.) by other means such as nearby public phones.
 >   - Even when the vehicle is in the cellular phone service area, it may be difficult to connect to the eCall control center if the reception is poor or the line is busy. In such cases, even though the system attempts to connect to the eCall control center, you may not be able to connect to the eCall control center to make Emergency Calls and contact emergency services.
-
-<a id="page-74"></a>
-
-> [!CAUTION]
-> **WARNING**
->
 >   - When the vehicle is out of the cellular phone service area, the Emergency Calls cannot be made.
 >   - When any related equipment (such as the “SOS” button panel, indicator lights, microphone, speaker, DCM, antenna, or any wires connecting the equipment) is malfunctioning, damaged or broken, the Emergency Call cannot be made.
 >   - During an Emergency Call, the system makes repeated attempts to connect to the eCall control center. However, if it cannot connect to the eCall control center due to poor radio wave reception, the system may not be able to connect to the cellular network and the call may finish without connecting. The red indicator light will blink for approximately 30 seconds to indicate this disconnection.

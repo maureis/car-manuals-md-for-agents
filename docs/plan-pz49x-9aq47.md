@@ -52,12 +52,6 @@ page checks: `docs/chapter-workflow.md`, step 2.
 - [ ] Iteration 2: the same
 - [ ] Iteration 3: the same
 
-## Open decisions of the owner
-
-- [ ] A WARNING box that runs over a page turn in the middle of a list (pp. 73-74): one box or two?
-- [ ] Old edition, `head-restraints.md` p. 162: false line break before "Failure to do so"; fix it there too?
-- [ ] Old edition, `child-restraint-systems.md` p. 59: false line break before "SecureGuard"; fix it there too?
-
 ## At the end: do not forget
 
 - [ ] **Links between pages and files:** `build.py relink`, no `pending` left, check links into pages

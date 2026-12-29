@@ -202,7 +202,10 @@ anchors and are listed as `omitted_text: "410–413"`.
 - Printed DANGER → `[!CAUTION]`, like WARNING.
 - Printed INFORMATION (a framed box, multimedia manual p. 14) → `[!NOTE]`.
 - A box whose head is printed again on the next page in mid-sentence is one box: the repeated
-  label is left out (multimedia manual, p. 261).
+  label is left out (multimedia manual, p. 261). The same holds when the page turns in the middle of
+  a list, between sub-items of one item (Corolla PZ49X-9AQ47-EN, pp. 73–74), so the sub-items keep
+  their level (owner's decision, 2026-12-29). A box that starts a new `■` title or a new main item
+  on the next page stays a box of its own.
 - Printed WARNING (death or injury) → `[!CAUTION]`; printed NOTICE (damage) → `[!WARNING]`.
 - The printed label stays as the first bold line, so the original wording survives.
 

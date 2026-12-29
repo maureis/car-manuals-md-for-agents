@@ -315,8 +315,7 @@ If your child restraint system has no kind of “fixture” (or if you cannot fi
 
 The child restraint systems mentioned in the table may not be available outside the EU countries and United Kingdom.
 
-- When using the child restraint system with SecureGuard, be sure to guide the lap belt into\
-  SecureGuard `A` as shown in the illustration.
+- When using the child restraint system with SecureGuard, be sure to guide the lap belt into SecureGuard `A` as shown in the illustration.
 
 ![Figure, page 59](figures/p059-1.webp)
 
