@@ -937,109 +937,14 @@
         },
         {
           "title": "Air conditioning",
-          "slug": "air-conditioning",
+          "slug": null,
           "page": 276,
-          "split": true,
+          "split": false,
           "topics": [
             {
-              "title": "Vehicle equipment",
-              "slug": "vehicle-equipment",
+              "title": "Air conditioning",
+              "slug": "air-conditioning",
               "page": 276
-            },
-            {
-              "title": "Air conditioning control",
-              "slug": "air-conditioning-control",
-              "page": 276
-            },
-            {
-              "title": "Automatic programme",
-              "slug": "automatic-programme",
-              "page": 278
-            },
-            {
-              "title": "Temperature",
-              "slug": "temperature",
-              "page": 279
-            },
-            {
-              "title": "Amount of air",
-              "slug": "amount-of-air",
-              "page": 280
-            },
-            {
-              "title": "Air distribution",
-              "slug": "air-distribution",
-              "page": 281
-            },
-            {
-              "title": "Air conditioning function",
-              "slug": "air-conditioning-function",
-              "page": 281
-            },
-            {
-              "title": "Maximum cooling",
-              "slug": "maximum-cooling",
-              "page": 282
-            },
-            {
-              "title": "Air recirculation function",
-              "slug": "air-recirculation-function",
-              "page": 282
-            },
-            {
-              "title": "SYNC programme",
-              "slug": "sync-programme",
-              "page": 282
-            },
-            {
-              "title": "Defrost function",
-              "slug": "defrost-function",
-              "page": 283
-            },
-            {
-              "title": "Rear window heating",
-              "slug": "rear-window-heating",
-              "page": 283
-            },
-            {
-              "title": "Seat heating",
-              "slug": "seat-heating",
-              "page": 284
-            },
-            {
-              "title": "Active seat ventilation",
-              "slug": "active-seat-ventilation",
-              "page": 284
-            },
-            {
-              "title": "Steering wheel heating",
-              "slug": "steering-wheel-heating",
-              "page": 285
-            },
-            {
-              "title": "Ventilation",
-              "slug": "ventilation",
-              "page": 285
-            },
-            {
-              "title": "Air quality",
-              "slug": "air-quality",
-              "page": 286
-            },
-            {
-              "title": "Pre-cooling/pre-heating",
-              "slug": "pre-cooling-pre-heating",
-              "page": 286
-            },
-            {
-              "title": "Pre-conditioning via Remote Engine Start",
-              "slug": "pre-conditioning-via-remote-engine-start",
-              "page": 289
-            },
-            {
-              "title": "Refrigerant",
-              "slug": "refrigerant",
-              "page": 291
             }
           ]
         },

@@ -107,7 +107,7 @@ Personal data saved in the vehicle can be deleted at any time. This data is tran
 
 For further information:
 
-Resetting vehicle data, see [page 69](../3-controls/personal-settings.md#page-69 "pending").
+Resetting vehicle data, see [page 69](../3-controls/personal-settings.md#page-69).
 
 ### Sensor data
 
@@ -145,7 +145,7 @@ The vehicle settings stored in a BMW ID or a driver profile can be changed or de
 
 For further information:
 
-Resetting vehicle data, see [page 69](../3-controls/personal-settings.md#page-69 "pending").
+Resetting vehicle data, see [page 69](../3-controls/personal-settings.md#page-69).
 
 ### Multimedia and navigation
 
@@ -282,8 +282,8 @@ For further information:
 
 <a id="page-17"></a>
 
-- Emergency call, see [page 380](../5-mobility/help-in-case-of-a-breakdown.md#page-380 "pending").
-- Malfunction, see [page 381](../5-mobility/help-in-case-of-a-breakdown.md#page-381 "pending").
+- Emergency call, see [page 380](../5-mobility/help-in-case-of-a-breakdown.md#page-380).
+- Malfunction, see [page 381](../5-mobility/help-in-case-of-a-breakdown.md#page-381).
 
 ### Information on data processing
 
@@ -353,7 +353,7 @@ The system can be configured so that emergency calls are always made by the lega
 
 For further information:
 
-Emergency call, see [page 380](../5-mobility/help-in-case-of-a-breakdown.md#page-380 "pending").
+Emergency call, see [page 380](../5-mobility/help-in-case-of-a-breakdown.md#page-380).
 
 ### Legal basis
 
