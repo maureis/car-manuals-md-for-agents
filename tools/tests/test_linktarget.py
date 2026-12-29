@@ -127,3 +127,11 @@ def test_a_tie_on_a_shared_page_goes_to_the_topic_starting_there():
     digital = ("digital.md", ["Digital Key", "Free/open source software information", "Digital key usage conditions"], True)
     line = "- **Electronic key** [132](keys.md#page-132), [134](digital.md#page-134)"
     assert choose(context(line, line.index("[134]")), [keys, digital], "keys.md") == "digital.md"
+
+
+def test_one_general_word_does_not_name_a_topic_that_only_ends_on_the_page():
+    # PZ49X-9AQ47-EN, p. 511: "engine" also stands in a heading of the topic ending there
+    battery = ("battery.md", ["To prevent damaging the vehicle (M20A-FXS engine)"], False)
+    overheats = ("overheats.md", ["If your vehicle overheats", "Correction procedures"], True)
+    line = "- Red zone: the engine may be overheating. Stop the vehicle immediately and check the engine coolant. (→[P.511](x.md#page-511))"
+    assert pick(line, [battery, overheats]) == "overheats.md"

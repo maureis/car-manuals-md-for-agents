@@ -212,7 +212,8 @@ anchors and are listed as `omitted_text: "410–413"`.
 ## Figures
 
 - Format: lossless WebP rendered at 200 dpi, with the smallest palette (16, 32 or 64 colours)
-  whose mean error stays within the cap; full colour only when no palette passes. No SVG.
+  whose mean error stays within the cap and that keeps small coloured parts (arrows, callouts)
+  in colour; full colour only when no palette passes. No SVG.
 - Name: `p<page>-<n>` with a 3-digit page and the figure's order on the page, e.g.
   `p034-1.webp`. Append a short description only when the context is certain:
   `p046-1-airbag-manual-on-off-switch.webp`. When in doubt the bare prefix is the name; the

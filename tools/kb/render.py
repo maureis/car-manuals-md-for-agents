@@ -84,9 +84,9 @@ def _hard_break(prev, line):
         return False
     if not (_ends_sentence(line_markdown(prev)) or line_markdown(line)[:1].isupper()):
         return False
-    if line.text.startswith("Failure to do so") and _ends_sentence(line_markdown(prev)):
-        # the print sets the consequence on its own line after a lead-in ("Observe the following
-        # precautions." / "Failure to do so …", pp. 140-173, 180), also after a full line
+    if prev.ends and _ends_sentence(line_markdown(prev)) and line_markdown(line)[:1].isupper():
+        # a full line hides the break in print; the PDF text shows it: a wrapped line keeps the
+        # space after its last word
         return True
     text = line.text
     word = text.split()[0] if text.split() else ""

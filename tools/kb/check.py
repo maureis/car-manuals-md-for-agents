@@ -158,11 +158,11 @@ def run(manual, doc, root):
     for f, t in topics.items():
         m = re.search(r"^pages: \[(\d+), (\d+)\]", t, re.M)
         rng[f] = (int(m[1]), int(m[2]))
-    ids = {}
-    for f, t in text.items():
+    def fragments(t):
         s = set(re.findall(r'<a id="([^"]+)"></a>', t))
-        s |= {_heading_id(h) for h in re.findall(r"^>?\s*#{1,6} (.*)$", t, re.M)}
-        ids[f] = s
+        return s | {_heading_id(h) for h in re.findall(r"^>?\s*#{1,6} (.*)$", t, re.M)}
+
+    ids = {f: fragments(t) for f, t in text.items()}
     words_on = {}
 
     def page_words(p):
@@ -184,6 +184,8 @@ def run(manual, doc, root):
         stats["links"] += 1
         if not frag:
             return
+        if dest.suffix == ".md" and dest not in ids:  # a file of another manual (another edition)
+            ids[dest] = fragments(dest.read_text())
         if dest.suffix == ".md" and frag not in ids.get(dest, set()):
             issues["link fragment missing"].append((rel(f), href))
         m = re.fullmatch(r"page-(\d+)", frag)
@@ -242,8 +244,8 @@ def run(manual, doc, root):
             if len(page_words(page).split()) <= (5 if manual.get("reader") == "single-column" else 3):
                 continue  # no text layer beyond the page number, running header and chapter tab (certification pages)
             while j < len(lines) and (not lines[j].strip(" >") or ANCHOR_LINE.fullmatch(lines[j])
-                                      or re.fullmatch(r">?\s*(!\[.*\)|\[!\w+\])\s*", lines[j])):
-                j += 1
+                                      or re.fullmatch(r">?\s*(!\[.*\)|\[!\w+\]|\*[^*]+, p\. \d+\.\*)\s*", lines[j])):
+                j += 1  # also past an editor's note on text left out ("*… in Hebrew only, p. 673.*")
             if j >= len(lines) or lines[j].startswith("---"):
                 continue
             snippet = _norm(lines[j])[:25]
@@ -256,6 +258,8 @@ def run(manual, doc, root):
                     if q not in norm_page:
                         norm_page[q] = _norm(page_words(q))
                     found = found or snippet in norm_page[q]
+            # an item cut by the page turn: only its first words stand at the end of the page before
+            found = found or (page > 1 and snippet[:15] in norm_page[page - 1])
             if not found:
                 issues["text after a page anchor not on that page"].append((rel(f), page, lines[j][:80]))
 

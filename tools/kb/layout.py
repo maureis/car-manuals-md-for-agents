@@ -36,6 +36,7 @@ class Line:
     col_top: bool = False  # first item of its column / band (paragraphs may continue here)
     room: float = 0.0  # free space up to the column's right margin
     full: bool = False  # sits on a grey heading bar that spans both columns
+    ends: bool = False  # no space after the last word: the typesetting ends the line here, it does not wrap
     brk: bool = False  # in a table cell: the print starts a new line here (see _cell_breaks)
 
     @property
@@ -464,7 +465,8 @@ def read_page(doc, pno):
                         r = body[0]
                         for br in body[1:]:
                             r |= br
-                    lines.append(Line(r, spans, pno))
+                    last = next(s["text"] for s in reversed(raw) if s["text"])
+                    lines.append(Line(r, spans, pno, ends=not last[-1].isspace()))
 
     # a heading on a grey bar across both columns cuts the page like any full-width item
     # (its text alone is short, e.g. "Engine", p. 506)

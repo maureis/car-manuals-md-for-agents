@@ -14,7 +14,7 @@ STOP = set(
     "about vehicle vehicles system systems equipped display page see its your you "
     "operation operating operate".split()  # index sub-entry "Operation" names no heading (p. 535)
 )
-IRREGULAR = {"children": "child"}  # plurals the "drop the s" rule misses
+IRREGULAR = {"children": "child", "overheating": "overheat"}  # forms the "drop the s" rule misses
 _LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
 _TAG = re.compile(r"<[^>]+>")
 _IMAGE = re.compile(r"!\[[^\]]*\]\([^)]*\)\s*")
@@ -82,7 +82,9 @@ def choose(ctx, candidates, default, parent=""):
     The topic whose heading shares the most words with the context wins; on equal counts, the
     topic whose headings on the page together share more words ("lose your electronic keys":
     "If you lose your keys" + "When an electronic key is lost" over "If the electronic key does
-    not operate properly"). With no such word, or a full tie between topics, the (last) topic
+    not operate properly"). A topic that only ends on the page must share half of a heading's
+    words, or half of the context's: one general word ("engine" in "To prevent damaging the vehicle (M20A-FXS
+    engine)") does not outvote the topic that starts there. With no such word, or a full tie between topics, the (last) topic
     starting on the page, else default.
     """
     if parent:
@@ -92,7 +94,10 @@ def choose(ctx, candidates, default, parent=""):
             return named[0]
     cw = words(ctx)
     scores = {}
-    for path, labels, _ in candidates:
+    starting = any(starts for _, _, starts in candidates)
+    for path, labels, starts in candidates:
+        if starting and not starts:
+            labels = [h for h in labels if 2 * len(words(h) & cw) >= min(len(words(h)), len(cw))]
         best_one = max((len(words(h) & cw) for h in labels), default=0)
         together = len(set().union(*(words(h) for h in labels)) & cw) if labels else 0
         scores[path] = (best_one, together)

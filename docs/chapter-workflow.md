@@ -77,9 +77,11 @@ its image and the noted hand fixes are applied.
 
 Known blind spots of the reader, found in chapter 1. Look for each of them on every page:
 
-- **Hard line break on a full line.** The print breaks after a line that reaches the margin
-  (`UN(ECE) R44 approval mark*3` / `The weight range…`, a lone `(Part No. …)` line). The
-  reader only sees breaks where the next word would have fitted; add the `\` by hand.
+- **Hard line break on a full line.** The page image does not show it, the PDF text does: a line
+  that wraps keeps the space after its last word, a line before a printed break has none
+  (checked on 10,500 wraps of PZ49X-9AQ47-EN). The reader uses this after a full stop before a
+  capital (`Line.ends`, `_hard_break`); other cases (`UN(ECE) R44 approval mark*3` / `The weight
+  range…`, a lone `(Part No. …)` line, table cells) are still added by hand, with the same test.
 - **Sentence running into the next column or page with a capital letter** (`…weights for an` /
   `UN(ECE) R129…`). Run-ons are joined only before a lower-case word; join by hand.
 - **Line breaks inside the bold lead box** under a topic title: not detected, add by hand.
@@ -106,9 +108,8 @@ opened by a lower-case brand name (`iPhone`, p. 370) is not a lint finding.
 Found in chapter 3:
 
 - **"Failure to do so …" after a lead-in in a WARNING/NOTICE box.** The print starts it on a
-  new line ("Observe the following precautions." / "Failure to do so …", pp. 140–173), but the
-  lead-in line is usually too full for the reader to see a break. Add the `\` by hand where the
-  image shows it.
+  new line on some pages and lets it run on on others, both after a full line. The reader decides
+  it by the space at the end of the lead-in line (see chapter 1).
 - **Page shared by two topics** (p. 152, 166): relink picks the topic a cross-reference means
   (`docs/conventions.md`, page anchors); check those links in "After the last chapter".
 - **Paragraph at the column margin under a numbered or bulleted item** (pink callouts `1`/`2`,
@@ -335,6 +336,36 @@ first round (parts 2, 3, 5 and 8):
   or a visual check the agent is unsure of), low (handled routinely, cosmetic). The review file
   holds the high and mid items, each with a recommendation; low items stay in the agents'
   notes. The owner then resolves them one by one.
+
+Found in the second edition of the Corolla manual (PZ49X-9AQ47-EN):
+
+- **Small coloured parts of a figure turned grey** (pink arrows, p. 323): the smallest palette
+  met the mean error although the arrow was gone, in 210 of 1,369 figures. `webp_bytes` now also
+  checks that coloured pixels keep their colour. Figures of the manuals made before were not
+  exported again.
+- **Warning light icon drawn only with rectangles** (battery, pp. 101, 463): was missing. Its dark
+  ground now counts as a drawing (`LAMP` in `tools/kb/figures.py`).
+- **Link to a topic that only ends on the page** because of one general word ("engine", p. 511):
+  such a topic now needs half of its heading, or half of the context, in common.
+- **An icon opening a line** ("… the switch automat-" / "ically returns to [icon]", pp. 217-219)
+  splits the sentence into paragraphs; join by hand.
+- **Header row cut in two, or two rows read as one** in small ruled tables (pp. 283, 465, 540):
+  rebuild by hand.
+
+## A new edition of a manual that is already here
+
+- Compare the two PDFs first (word diff by topic title; section numbers may have shifted). The old
+  edition stays; the new one gets its own folder.
+- Draft the new edition from its own PDF. The hand corrections of the old edition can be carried
+  over by a three-way merge: base = the reader's draft of the old PDF, theirs = the approved old
+  file, ours = the draft of the new PDF. Take a correction only where the text around it is the
+  same, and list the rest for the page check. Do not merge `<br>` changes in tables this way:
+  rows get moved or lost.
+- Match figures by picture to carry over their descriptive names.
+- The page-by-page check is still needed in full: values, units and conditions change silently.
+- Several agents can check page ranges at the same time when each edits only its own topic files
+  and figures, writes its INDEX entries and doubtful cases to `review/`, and leaves links, tools
+  and commits to one main session.
 
 ## Front and back matter
 

@@ -10,12 +10,14 @@ import io
 import math
 
 import pymupdf
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 
 from . import glyphs
 
 DPI = 200
 ERR_MAX = 1.5  # mean abs error (0-255) allowed when reducing the palette
+LAMP = (15, 45)  # smallest height and largest width of the dark ground of a warning light icon
+COLOUR_LOSS_MAX = 0.05  # share of the coloured pixels that may turn grey when reducing the palette
 
 CHROME_TOP = 32  # running header band
 CHROME_RIGHT = 395  # chapter tab band on the outer edge (right pages)
@@ -188,6 +190,8 @@ def detect(page, marks=None):
                 tinted.append(r)
             elif max(dr["fill"]) < 0.3 and r.height <= BAR_MAX_HEIGHT and 2 < r.width < 20:
                 bars.append(r)
+            elif max(dr["fill"]) < 0.3 and LAMP[0] <= r.height and r.width <= LAMP[1] and r.width > r.height and not has_text(r):
+                art.append(r)  # a warning light's dark ground; its symbol may be drawn only with rectangles
             continue
         art.append(r)
     # white table cells are not frames: a row of three or more boxes of one height, each
@@ -331,13 +335,32 @@ def detect(page, marks=None):
     return sorted(out, key=lambda x: (x[0].x0 > pr.width / 2, x[0].y0))
 
 
+def saturation(im):
+    """Per-pixel distance between the strongest and the weakest channel (0: grey)."""
+    r, g, b = im.split()
+    high = ImageChops.lighter(ImageChops.lighter(r, g), b)
+    return ImageChops.subtract(high, ImageChops.darker(ImageChops.darker(r, g), b))
+
+
+def loses_colour(full, reduced):
+    """Whether a small coloured part (a pink arrow on a grey drawing) turned grey in the reduced picture."""
+    before = saturation(full)
+    coloured = before.point([255 if v > 48 else 0 for v in range(256)])
+    after = saturation(reduced)
+    # more than half of the colour is gone
+    faded = ImageChops.subtract(before, ImageChops.add(after, after)).point([255 if v else 0 for v in range(256)])
+    lost = ImageChops.multiply(coloured, faded).histogram()[255]
+    return lost > COLOUR_LOSS_MAX * coloured.histogram()[255] + 15
+
+
 def webp_bytes(im):
     """Lossless WebP with the smallest palette that keeps the picture visually intact."""
     full = im.convert("RGB")
-    for n in (16, 32, 64):
-        q = full.quantize(n, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE).convert("RGB")
-        err = sum(map(abs, (a - b for a, b in zip(full.tobytes(), q.tobytes())))) / (full.width * full.height * 3)
-        if err <= ERR_MAX:
+    # the median cut splits by pixel count and may drop a small coloured part; maximum coverage keeps it
+    for n, method in ((n, m) for n in (16, 32, 64) for m in (Image.Quantize.MEDIANCUT, Image.Quantize.MAXCOVERAGE)):
+        q = full.quantize(n, method=method, dither=Image.Dither.NONE).convert("RGB")
+        err = sum(ImageStat.Stat(ImageChops.difference(full, q)).mean) / 3
+        if err <= ERR_MAX and not loses_colour(full, q):
             full, label = q, f"{n} colors"
             break
     else:
