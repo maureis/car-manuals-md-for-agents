@@ -144,7 +144,7 @@ when relink matches a link to a heading.
 
 Leader-dot lists with callout letters (pictorial index, pp. 11–28) become nested lists: a
 bold main entry with its letter, its sub-entries indented under it, the leader dots dropped:
-`` - `A` **Side doors** [P.136](…) `` / `  - Locking/unlocking [P.136](…)`. A main entry printed
+`` - `A` **Side doors** [P.136](…) `` / ``  - Locking/unlocking [P.136](…) ``. A main entry printed
 without a letter (a second bold line under the same letter) is a list item without one.
 
 **Exception to 1:1 fidelity** (owner's decision, 2026-12-29): certification and regulatory
@@ -240,5 +240,5 @@ document (make, model, document type, number):
 Without an entry, its pages fall back to the site title.
 
 Page links written as HTML (`<a href="ecall.md#page-74">`, inside HTML tables) are not
-rewritten to the generated pages by Jekyll; the layout rewrites every `.md#page-` in a page to
-`.html#page-`. Keep such links pointing at a topic file, not at a `README.md`.
+rewritten to the generated pages by Jekyll; in document folders the layout rewrites every
+`.md#page-` in a page to `.html#page-`. Keep such links pointing at a topic file, not at a `README.md`.

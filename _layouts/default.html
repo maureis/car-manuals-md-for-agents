@@ -29,8 +29,13 @@
       {% endif %}
 
       {% comment %} Raw HTML page links (<a href="x.md#page-N"> in HTML tables) are not rewritten by
-         jekyll-relative-links; Markdown links already point to .html here. {% endcomment %}
+         jekyll-relative-links; Markdown links already point to .html here. Only in document folders,
+         so code examples elsewhere (docs/) keep their text. {% endcomment %}
+      {% if page.title_suffix %}
       {{ content | replace: '.md#page-', '.html#page-' }}
+      {% else %}
+      {{ content }}
+      {% endif %}
 
       {% if site.github.private != true and site.github.license %}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
