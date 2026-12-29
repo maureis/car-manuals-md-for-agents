@@ -9,12 +9,17 @@
     4,
     5
   ],
+  "last_page": 431,
+  "links": "pdf",
+  "body": [
+    30,
+    563
+  ],
   "front": [
     {
       "title": "Welcome to BMW",
       "slug": "welcome-to-bmw",
-      "page": 3,
-      "left": 0
+      "page": 3
     }
   ],
   "parts": [
@@ -1266,7 +1271,5 @@
       ]
     }
   ],
-  "back": [],
-  "layout": "bmw",
-  "last_page": 431
+  "back": []
 }

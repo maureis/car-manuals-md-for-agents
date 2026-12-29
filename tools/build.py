@@ -62,13 +62,24 @@ def all_entries(manual):
     return [(p, s, t) for p in parts for s in p["sections"] for t in s["topics"]]
 
 
+def pdf_links(manual):
+    """manual.json "links": "pdf": the content was made with the PDF's own link destinations, so
+    each page link already names the right file and relink keeps it."""
+    return manual.get("links") == "pdf"
+
+
+def unnumbered(manual):
+    """Chapters have no numbers: a chapter is one file, or a folder with its own README."""
+    return all(s.get("num") is None for p in manual["parts"] for s in p["sections"])
+
+
 def topics_in_order(manual):
     """[(part, section, topic)] in manual order, without omitted entries."""
     return [o for o in all_entries(manual) if not o[2].get("omit")]
 
 
 def topic_path(part, section, topic):
-    if part.get("matter"):
+    if part.get("matter") or not section["slug"]:  # no section level, or a chapter that is one file
         return f'{part["slug"]}/{topic["slug"]}.md'
     return f'{part["slug"]}/{section["slug"]}/{topic["slug"]}.md'
 
@@ -97,6 +108,8 @@ def page_links(manual, doc=None):
         for page in range(t["page"], max(end, t["page"] + 1)):
             links[page] = (topic_path(p, s, t), t["title"])
     order = topics_in_order(manual)
+    if pdf_links(manual):
+        return links
     for i, (p, s, t) in enumerate(order):
         if i and order[i - 1][2]["page"] < t["page"] and doc is not None and not _title_opens_page(doc, t["page"]):
             links[t["page"]] = (topic_path(*order[i - 1]), order[i - 1][2]["title"])
@@ -158,6 +171,8 @@ def matter_pages(manual, kind, doc=None):
     """
     entries = manual.get(kind, [])
     first = entries[0]["page"]
+    if "last_page" in manual:  # no part title pages; an entry gives its last page
+        return first, entries[-1].get("last", entries[-1]["page"])
     if kind == "front":
         last = manual["parts"][0]["sections"][0]["topics"][0]["page"] - 2
         while doc is not None and last > first and is_contents_page(doc, last):
@@ -180,6 +195,9 @@ def part_pages(manual, num, doc=None):
     if num in MATTER:
         return matter_pages(manual, num, doc)
     parts = manual["parts"]
+    if "last_page" in manual:
+        starts = [p["sections"][0]["page"] for p in parts] + [manual["last_page"] + 1]
+        return starts[int(num) - 1], starts[int(num)] - 1
     idx = next(i for i, p in enumerate(parts) if p["num"] == int(num))
     first = parts[idx]["sections"][0]["topics"][0]["page"]
     if idx + 1 < len(parts):
@@ -221,7 +239,12 @@ def nav_blocks(order, idx, pages, top):
     p, s, _ = order[idx]
     prev, nxt = nav(order, idx)
     span = f"page {pages[0]}" if pages[0] == pages[-1] else f"pages {pages[0]}–{pages[-1]}"
-    if p.get("matter"):  # no chapter page: the breadcrumb names the matter without a link
+    if not p.get("matter") and s.get("num") is None:
+        index, part = ("../../INDEX.md", "../README.md") if s["slug"] else ("../INDEX.md", "README.md")
+        crumb = f"📚 [Index]({index}) › [{p['title']}]({part})"
+        if s["slug"]:
+            crumb += f" › [{s['title']}](README.md)"
+    elif p.get("matter"):  # no chapter page: the breadcrumb names the matter without a link
         crumb = f"📚 [Index](../INDEX.md) › {p['title']}"
     else:
         crumb = (
@@ -331,6 +354,8 @@ def render_topic(manual, order, idx, items, figure_name, links):
 def cmd_chapter(args):
     doc = pymupdf.open(args.pdf)
     manual = load_manual(args.manual_id)
+    if pdf_links(manual):
+        sys.exit("the page reader here does not know this manual's layout; edit its files directly")
     root = manual_dir(args.manual_id)
     first, last = part_pages(manual, args.part, doc)
     order = topics_in_order(manual)
@@ -412,6 +437,35 @@ def topic_pages(path):
     return int(m[1]), int(m[2])
 
 
+def write_chapter_readmes(manual, root):
+    """README.md of each part (its chapters) and of each chapter split into topic files (its
+    topics). Topics below a split chapter are listed only there, not in INDEX."""
+    for p in manual["parts"]:
+        rows, whole = [], []
+        for s in p["sections"]:
+            files = [root / topic_path(p, s, t) for t in s["topics"]]
+            if not all(f.exists() for f in files):
+                continue
+            spans = [topic_pages(f) for f in files]
+            links = [(t["title"], f.name, *r) for t, f, r in zip(s["topics"], files, spans)]
+            whole += spans
+            if s["slug"]:
+                write_readme(root / p["slug"] / s["slug"], s["title"], f"[Index](../../INDEX.md) › [{p['title']}](../README.md)", links)
+                rows.append((s["title"], f"{s['slug']}/README.md", spans[0][0], max(b for _, b in spans)))
+            else:
+                rows += links
+        if rows:
+            write_readme(root / p["slug"], p["title"], "[Index](../INDEX.md)", rows)
+
+
+def write_readme(folder, title, crumb, rows):
+    span = lambda a, b: f"p. {a}" if a == b else f"pp. {a}–{b}"
+    a, b = rows[0][2], max(r[3] for r in rows)
+    out = [f"# {title}", "", f"📚 {crumb} · {'page' if a == b else 'pages'} {a if a == b else f'{a}–{b}'}", ""]
+    out += [f"- [{t}]({href}), {span(x, y)}" for t, href, x, y in rows]
+    (folder / "README.md").write_text("\n".join(out) + "\n")
+
+
 def write_part_readme(part, root):
     """Chapter page part/README.md: the part's contents, one list of topics per section.
 
@@ -450,10 +504,13 @@ def relink(manual, doc, root):
     order = topics_in_order(manual)
     links = page_links(manual, doc)
     index = {topic_path(*o): i for i, o in enumerate(order)}
-    for p in manual["parts"]:
+    if unnumbered(manual):
+        write_chapter_readmes(manual, root)
+    for p in [] if unnumbered(manual) else manual["parts"]:
         if all((root / topic_path(p, s, t)).exists() for s in p["sections"] for t in s["topics"]):
             write_part_readme(p, root)
-    link_index_parts(manual, root)
+    if not unnumbered(manual):
+        link_index_parts(manual, root)
     texts = {}
 
     def has_anchor(path, page):
@@ -485,8 +542,10 @@ def relink(manual, doc, root):
         here = os.path.dirname(path)
         line, previous, parent = "", "", ""
 
-        def target(page, pos):
+        def target(page, pos, rel=""):
             page = int(page)
+            if pdf_links(manual):
+                return rel, not has_anchor(os.path.normpath(os.path.join(here, rel)), page)
             dest = links.get(page)
             if dest is None:
                 return None, True
@@ -498,7 +557,7 @@ def relink(manual, doc, root):
             return os.path.relpath(dest, here), not has_anchor(dest, page)
 
         def md_link(m):
-            rel, missing = target(m[3], m.start())
+            rel, missing = target(m[3], m.start(), m[2])
             if rel is None:
                 return m[0]
             if missing:
@@ -506,7 +565,7 @@ def relink(manual, doc, root):
             return f'[{m[1]}]({rel}#page-{m[3]}{" \"pending\"" if missing else ""})'
 
         def html_link(m):
-            rel, missing = target(m[2], m.start())
+            rel, missing = target(m[2], m.start(), m[1])
             if rel is None:
                 return m[0]
             if missing:

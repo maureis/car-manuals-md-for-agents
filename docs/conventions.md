@@ -181,7 +181,8 @@ without a letter (a second bold line under the same letter) is a list item witho
 pages that repeat the same declaration in several languages keep only the unique English
 content. The pages left out are listed in a note at the top of the file and in the front
 matter as `omitted_pages: "551–558, 614"`, so `build.py check` expects no anchor for them and
-still counts them as the topic's pages.
+still counts them as the topic's pages. Pages kept but with some text left out keep their
+anchors and are listed as `omitted_text: "410–413"`.
 
 ## WARNING and NOTICE boxes
 

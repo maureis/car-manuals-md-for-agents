@@ -16,7 +16,7 @@ Brand-agnostic, and not limited to official owner's manuals:
 | Brand / model | Body and powertrain | Region | Publication |
 |---|---|---|---|
 | **BMW** | | | |
-| ↳ [4 Series Gran Coupé (G26), 2026](manuals/bmw-4-series-gran-coupe-01405b8f5c5-en/INDEX.md) | Gran Coupé; petrol and diesel, 48V mild hybrid | EU/AU | 01405B8F5C5, II/26 |
+| ↳ [4 Series Gran Coupé (G26), 2026 edition](manuals/bmw-4-series-gran-coupe-01405b8f5c5-en/INDEX.md) | Gran Coupé; petrol and diesel, 48V mild hybrid | EU/AU | 01405B8F5C5, II/26 |
 | **Toyota** | | | |
 | ↳ [Corolla E210 (E21), after the facelift, 2023+](manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md) | Hatchback and Touring Sports, hybrid (HEV) | EU | PZ49X-12T06-EN, 2024 |
 
