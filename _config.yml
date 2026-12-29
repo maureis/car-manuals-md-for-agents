@@ -5,6 +5,10 @@ title: Car manuals for agents (in Markdown)
 description: Vehicle documents as structured Markdown with the documents' own figures, built for AI agents.
 theme: jekyll-theme-primer
 
+# Google Search Console ownership: jekyll-seo-tag writes <meta name="google-site-verification">.
+webmaster_verifications:
+  google: RudoOD2-qci0EB98Li0afjfADkIjabyZIG8p4zOIXPo
+
 # Generates /sitemap.xml (a GitHub Pages whitelisted plugin).
 plugins:
   - jekyll-sitemap
