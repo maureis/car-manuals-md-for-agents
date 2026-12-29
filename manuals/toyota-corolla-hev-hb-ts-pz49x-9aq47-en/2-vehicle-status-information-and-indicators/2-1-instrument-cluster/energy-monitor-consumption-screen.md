@@ -19,7 +19,7 @@ pages: [131, 134]
 
 ## System components
 
-![Figure, page 131](figures/p131-1.webp)
+![Energy monitor system components](figures/p131-1-energy-monitor-system-components.webp)
 
 `A` Audio system screen
 

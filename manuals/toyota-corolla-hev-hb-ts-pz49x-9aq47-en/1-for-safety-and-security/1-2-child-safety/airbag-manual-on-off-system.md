@@ -15,7 +15,8 @@ pages: [48, 49]
 
 # Airbag manual on-off system
 
-**This system deactivates the front passenger airbag. Only deactivate the airbag when using a child restraint system on the front passenger seat.**
+**This system deactivates the front passenger airbag.\
+Only deactivate the airbag when using a child restraint system on the front passenger seat.**
 
 ## System components
 

@@ -59,7 +59,7 @@ It is possible to set which doors the entry function unlocks using the wireless 
 
 1. Turn the power switch off.
 2. Cancel the intrusion sensor of the alarm system to prevent unintended triggering of the alarm while changing the settings. (if equipped) (→[P.95](../../1-for-safety-and-security/1-5-theft-deterrent-system/alarm.md#page-95))
-3. When the indicator light on the key surface is not on, press and hold ![Figure, page 140](figures/p140-3.webp) or ![Figure, page 140](figures/p140-4.webp) (if equipped) for approximately 5 seconds while pressing and holding ![Figure, page 140](figures/p140-5.webp).
+3. When the indicator light on the key surface is not on, press and hold ![Unlock button](figures/p140-3-unlock-button.webp) or ![Power back door button](figures/p140-4-power-back-door-button.webp) (if equipped) for approximately 5 seconds while pressing and holding ![Lock button](figures/p140-5-lock-button.webp).
 
 <a id="page-141"></a>
 
@@ -80,7 +80,7 @@ The setting changes each time an operation is performed, as shown below. (When c
 
 <a id="page-142"></a>
 
-For vehicles with an alarm: To prevent unintended triggering of the alarm, unlock the doors using the wireless remote control and open and close a door once after the settings have been changed. (If a door is not opened within 30 seconds after ![Figure, page 141](figures/p141-7.webp) is pressed, the doors will be locked again and the alarm will automatically be set.)\
+For vehicles with an alarm: To prevent unintended triggering of the alarm, unlock the doors using the wireless remote control and open and close a door once after the settings have been changed. (If a door is not opened within 30 seconds after ![Unlock button](figures/p141-7-unlock-button.webp) is pressed, the doors will be locked again and the alarm will automatically be set.)\
 In case that the alarm is triggered, immediately stop the alarm. (→[P.94](../../1-for-safety-and-security/1-5-theft-deterrent-system/alarm.md#page-94))
 
 ### Operation signals

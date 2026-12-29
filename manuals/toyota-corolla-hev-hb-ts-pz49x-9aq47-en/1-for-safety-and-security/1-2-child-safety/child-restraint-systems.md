@@ -163,10 +163,9 @@ Check the selected child restraint system together with the following [Before co
 
 Example of the displayed regulation number
 
-`A` UN(ECE) R44 approval mark\*3\
-
 <a id="page-56"></a>
 
+`A` UN(ECE) R44 approval mark\*3\
 The weight range of the child who is applicable for an UN(ECE) R44 approval mark is indicated.
 
 `B` UN(ECE) R129 approval mark\*3\
@@ -199,18 +198,18 @@ The height range of the child who is applicable as well as available weights for
 
 ![Figure, page 57](figures/p057-1.webp)
 
-![Figure, page 57](figures/p057-2.webp) Deactivation of front passenger airbag.
+![Symbol: front passenger airbag deactivated](figures/p057-2-front-passenger-airbag-off-symbol.webp) Deactivation of front passenger airbag.
 
 ![Symbol: front passenger airbag activated](figures/p057-3-front-passenger-airbag-on-symbol.webp) Activation of front passenger airbag.\
 Never use a rearward-facing child restraint system on the front passenger seat when the airbag manual on-off switch is on.
 
-![Figure, page 57](figures/p057-4.webp) Suitable for “universal” category child restraint system fixed with the seat belt.
+![Symbol U: universal category](figures/p057-4-universal-category-symbol.webp) Suitable for “universal” category child restraint system fixed with the seat belt.
 
-![Figure, page 57](figures/p057-5.webp) Suitable for recommended child restraint systems given on recommended child restraint systems information (→[P.61](child-restraint-systems.md#page-61)).
+![Symbol L: recommended child restraint systems](figures/p057-5-recommended-system-symbol.webp) Suitable for recommended child restraint systems given on recommended child restraint systems information (→[P.61](child-restraint-systems.md#page-61)).
 
-![Figure, page 57](figures/p057-6.webp) Suitable for i-Size and ISOFIX child restraint system.
+![Symbol: i-Size and ISOFIX](figures/p057-6-i-size-isofix-symbol.webp) Suitable for i-Size and ISOFIX child restraint system.
 
-![Figure, page 57](figures/p057-7.webp) Includes a top tether anchorage point.
+![Symbol: top tether anchorage point](figures/p057-7-top-tether-symbol.webp) Includes a top tether anchorage point.
 
 \*1: Move the front seat fully rearward. If the passenger seat height can be adjusted, move it to the upper most position.
 
@@ -301,9 +300,9 @@ If your child restraint system has no kind of “fixture” (or if you cannot fi
 <table>
 <tr><td rowspan="2">Recommended child restraint system</td><td rowspan="2">Size range</td><td rowspan="2">Direction of travel</td><td colspan="2">Fixation</td></tr>
 <tr><td>Lower anchorages</td><td>Seat belt</td></tr>
-<tr><td rowspan="2">MAXI COSI PEARL 360 & FAMILYFIX 360 BASE</td><td>40 to 105 cm*3 (15 to 41 in.)<br>Up to 17.5 kg (Up to 38 lb.)</td><td>Rearward-facing</td><td rowspan="2">Yes</td><td rowspan="2">Not applicable</td></tr>
-<tr><td>15 mouth & 76 to 105 cm<br>(30 to 41 in.)<br>Up to 17.5 kg (Up to 38 lb.)</td><td>Forward-facing</td></tr>
-<tr><td>KIDFIX PRO*1, 2</td><td>100 to 150 cm (39 to 59 in.)<br>15 to 36 kg<br>(34 to 79 lb.)</td><td>Forward-facing use only</td><td>Yes</td><td>Yes</td></tr>
+<tr><td rowspan="2">MAXI COSI PEARL 360 & FAMILYFIX 360 BASE</td><td>40 to 105 cm*3<br>(15 to 41 in.)<br>Up to 17.5 kg<br>(Up to 38 lb.)</td><td>Rearward-facing</td><td rowspan="2">Yes</td><td rowspan="2">Not applicable</td></tr>
+<tr><td>15 mouth & 76 to 105 cm<br>(30 to 41 in.)<br>Up to 17.5 kg<br>(Up to 38 lb.)</td><td>Forward-facing</td></tr>
+<tr><td>KIDFIX PRO*1, 2</td><td>100 to 150 cm<br>(39 to 59 in.)<br>15 to 36 kg<br>(34 to 79 lb.)</td><td>Forward-facing use only</td><td>Yes</td><td>Yes</td></tr>
 </table>
 
 \*1: Be sure to attach the seat belt through the SecureGuard.
@@ -314,8 +313,7 @@ If your child restraint system has no kind of “fixture” (or if you cannot fi
 
 The child restraint systems mentioned in the table may not be available outside the EU countries and United Kingdom.
 
-- When using the child restraint system with SecureGuard, be sure to guide the lap belt into\
-  SecureGuard `A` as shown in the illustration.
+- When using the child restraint system with SecureGuard, be sure to guide the lap belt into SecureGuard `A` as shown in the illustration.
 
 ![Figure, page 61](figures/p061-1.webp)
 
@@ -369,21 +367,21 @@ The height range of the child who is applicable as well as available weights for
 ![Figure, page 63](figures/p063-2.webp)
 
 <table>
-<tr><td>① *1, 2, 3</td><td><img src="figures/p063-3.webp" alt="Figure, page 63"> <img src="figures/p063-4.webp" alt="Figure, page 63"><br>*4</td></tr>
+<tr><td>① *1, 2, 3</td><td><img src="figures/p063-3.webp" alt="Figure, page 63"> *4 <img src="figures/p063-4.webp" alt="Figure, page 63"></td></tr>
 <tr><td>② *3</td><td><img src="figures/p063-5.webp" alt="Figure, page 63"></td></tr>
 <tr><td>③ *3</td><td><img src="figures/p063-6.webp" alt="Figure, page 63"></td></tr>
 <tr><td>④ *3</td><td><img src="figures/p063-7.webp" alt="Figure, page 63"></td></tr>
 </table>
 
-![Figure, page 63](figures/p063-8.webp) Suitable for “universal” category child restraint system fixed with the seat belt.
+![Symbol U: universal category](figures/p063-8-universal-category-symbol.webp) Suitable for “universal” category child restraint system fixed with the seat belt.
 
-![Figure, page 63](figures/p063-9.webp) Suitable for child restraint systems given on recommended child restraint systems and compatibility table (→[P.65](child-restraint-systems.md#page-65)).
+![Symbol L: recommended child restraint systems](figures/p063-9-recommended-system-symbol.webp) Suitable for child restraint systems given on recommended child restraint systems and compatibility table (→[P.65](child-restraint-systems.md#page-65)).
 
-![Figure, page 63](figures/p063-10.webp) Suitable for i-Size and ISOFIX child restraint system.
+![Symbol: i-Size and ISOFIX](figures/p063-10-i-size-isofix-symbol.webp) Suitable for i-Size and ISOFIX child restraint system.
 
 ![Symbol: top tether anchorage point](figures/p063-11-top-tether-symbol.webp) Includes a top tether anchorage point.
 
-Never use a rear-facing child ![Symbol: no rear-facing child restraint with the airbag on](figures/p063-12-rear-facing-prohibited-symbol.webp) restraint system on the front passenger seat when the airbag manual on-off switch is on.
+![Symbol: no rear-facing child restraint with the airbag on](figures/p063-12-rear-facing-prohibited-symbol.webp) Never use a rear-facing child restraint system on the front passenger seat when the airbag manual on-off switch is on.
 
 \*1: Move the front seat fully rearward. If the passenger seat height can be adjusted, move it to the upper most position.
 

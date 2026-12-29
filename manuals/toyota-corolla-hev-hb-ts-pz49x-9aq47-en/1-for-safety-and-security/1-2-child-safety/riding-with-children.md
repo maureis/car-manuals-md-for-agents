@@ -15,7 +15,8 @@ pages: [49, 50]
 
 # Riding with children
 
-**Observe the following precautions when children are in the vehicle. Use a child restraint system appropriate for the child, until the child becomes large enough to properly wear the vehicle’s seat belt.**
+**Observe the following precautions when children are in the vehicle.\
+Use a child restraint system appropriate for the child, until the child becomes large enough to properly wear the vehicle’s seat belt.**
 
 - Vehicles with the rear seats: It is recommended that children sit in the rear seats to avoid accidental contact with the shift lever, wiper switch, etc.
 - Use the rear door child-protector lock or the window lock switch to avoid children opening the door while driving or operating the power window accidentally. (→[P.144](../../3-before-driving/3-2-opening-closing-and-locking-the-doors/side-doors.md#page-144), [174](../../3-before-driving/3-5-opening-and-closing-the-windows/power-windows.md#page-174))

@@ -66,7 +66,7 @@ The wheels operate the electric motor (traction motor) as a power generator, and
 
 The EV indicator comes on when the vehicle is driven using only the electric motor (traction motor) or the gasoline engine is stopped.
 
-![Figure, page 83](figures/p083-1.webp)
+![EV indicator](figures/p083-1-ev-indicator.webp)
 
 ### Conditions in which the gasoline engine may not stop
 
@@ -152,11 +152,11 @@ The system is using collected driver’s actions in the past to predict decelera
 
 **7-inch display**
 
-![Figure, page 85](figures/p085-1.webp)
+![ECO Accelerator Guidance reference operation range turning off, 7-inch display](figures/p085-1-eco-accelerator-guidance-7-inch-display.webp)
 
 **12.3-inch display**
 
-![Figure, page 85](figures/p085-2.webp)
+![ECO Accelerator Guidance reference operation range turning off, 12.3-inch display](figures/p085-2-eco-accelerator-guidance-12-3-inch-display.webp)
 
 - When the accelerator is turned off according to the Accelerator Pedal Release Guidance, the engine braking force will be increased according to the driving conditions.
 

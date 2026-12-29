@@ -29,7 +29,7 @@ Use only floor mats designed specifically for vehicles of the same model and mod
 
 ![Figure, page 32](figures/p032-2.webp)
 
-Always align the ![Figure, page 32](figures/p032-3.webp) marks `A`.
+Always align the ![Triangle mark](figures/p032-3-triangle-mark.webp) marks `A`.
 
 The shape of the retaining hooks (clips) may differ from that shown in the illustration.
 

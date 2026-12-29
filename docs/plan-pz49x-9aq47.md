@@ -48,14 +48,24 @@ page checks: `docs/chapter-workflow.md`, step 2.
 
 ## After each iteration (main session)
 
-- [ ] Iteration 1: collect INDEX entries, fix reader faults centrally, spot-check pages
+- [x] Iteration 1: packages A-E checked page by page, INDEX entries and notes in `review/packages/`
 - [ ] Iteration 2: the same
 - [ ] Iteration 3: the same
+
+## Open decisions of the owner
+
+- [ ] A WARNING box that runs over a page turn in the middle of a list (pp. 73-74): one box or two?
+- [ ] Old edition, `head-restraints.md` p. 162: false line break before "Failure to do so"; fix it there too?
+- [ ] Old edition, `child-restraint-systems.md` p. 59: false line break before "SecureGuard"; fix it there too?
 
 ## At the end: do not forget
 
 - [ ] **Links between pages and files:** `build.py relink`, no `pending` left, check links into pages
       shared by topics, then `build.py check` without findings
+      Known wrong targets on shared pages (fix the rule in `tools/kb/linktarget.py`): P.299 on p. 102
+      opens the speed limiter, should open BSM; P.511 on pp. 106, 112, 196 and in "If a warning message
+      is displayed" opens "If the 12-volt battery is discharged", should open "If your vehicle overheats"
+- [ ] Reader: icons drawn only with rectangles are missed (battery icon, pp. 101, 463)
 - [ ] **Old INDEX, Ver. 3 pointer:** next to the Ver. 2 note, link to the exact place in the new edition
       for cars updated to Ver. 3: "Toyota Safety Sense software update" (p. 237) and section 4-5
       (pp. 237–338). Say that the new edition also describes hardware an older car may lack

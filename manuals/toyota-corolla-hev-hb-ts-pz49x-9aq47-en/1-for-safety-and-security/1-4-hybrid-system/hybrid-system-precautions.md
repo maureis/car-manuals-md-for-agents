@@ -15,11 +15,11 @@ pages: [87, 91]
 
 # Hybrid system precautions
 
-**Read the following descriptions carefully before using the hybrid system, and handle the hybrid system correctly. Note that warning labels with a ![Figure, page 87](figures/p087-1.webp) mark are attached to the high voltage components, to remind you of careful handling required.**
+**Read the following descriptions carefully before using the hybrid system, and handle the hybrid system correctly. Note that warning labels with a ![High voltage warning mark](figures/p087-1-high-voltage-warning-mark.webp) mark are attached to the high voltage components, to remind you of careful handling required.**
 
 ## System components
 
-![Figure, page 87](figures/p087-2.webp)
+![Hybrid system high voltage components](figures/p087-2-hybrid-system-high-voltage-components.webp)
 
 The illustration is an example for explanation and may differ from the actual item.
 
@@ -69,7 +69,7 @@ This model conforms to hydrogen emissions according to regulation ECE100 (Batter
 > - Do not touch the high voltage components. They are extremely hot, especially after driving.
 > - Never try to open the service plug access hole located under the right side of the rear seat. The service plug is used only when the vehicle is serviced and is subject to high voltage.
 >
-> ![Figure, page 88](figures/p088-1.webp)
+> ![Service plug access hole under the right side of the rear seat](figures/p088-1-service-plug-access-hole.webp)
 >
 > #### Road accident cautions
 >

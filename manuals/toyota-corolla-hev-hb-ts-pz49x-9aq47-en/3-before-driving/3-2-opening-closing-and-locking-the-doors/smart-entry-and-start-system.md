@@ -153,7 +153,7 @@ The battery-saving function will be activated in order to prevent the electronic
 
 - When battery-saving mode is set, battery depletion is minimized by stopping the electronic key from receiving radio waves.
 
-Press ![Figure, page 159](figures/p159-1.webp) twice while pressing and holding ![Figure, page 159](figures/p159-2.webp). Confirm that the electronic key indicator flashes 4 times.
+Press ![Unlock button](figures/p159-1-unlock-button.webp) twice while pressing and holding ![Lock button](figures/p159-2-lock-button.webp). Confirm that the electronic key indicator flashes 4 times.
 
 ![Figure, page 159](figures/p159-3.webp)
 

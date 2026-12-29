@@ -33,7 +33,7 @@ Using the entry function (if equipped): Touch the sensor area on the outside doo
 
 Using the wireless remote control:
 
-Press ![Figure, page 93](figures/p093-2.webp) twice within 5 seconds.
+Press ![Lock button](figures/p093-2-lock-button.webp) twice within 5 seconds.
 
 ### Canceling
 
@@ -41,7 +41,7 @@ Using the entry function (if equipped): Hold the outside door handle, press the 
 
 Using the wireless remote control:
 
-Press ![Figure, page 93](figures/p093-3.webp).
+Press ![Unlock button](figures/p093-3-unlock-button.webp).
 
 > [!CAUTION]
 > **WARNING**

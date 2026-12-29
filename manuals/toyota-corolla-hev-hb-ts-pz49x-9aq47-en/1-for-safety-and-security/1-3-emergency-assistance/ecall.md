@@ -23,7 +23,7 @@ pages: [72, 81]
 
 **Type A**
 
-![Figure, page 72](figures/p072-1.webp)
+![eCall system components, type A](figures/p072-1-ecall-components-type-a.webp)
 
 **Type B**
 

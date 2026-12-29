@@ -499,7 +499,7 @@ A buzzer will sound 4 times, pause, and then sound 2 more times. The next time t
 
 The open position of the power back door can be adjusted using the multi-information display. (→[P.529](../../8-vehicle-specifications/8-2-customization/customizable-features.md#page-529))
 
-When opened, the power back door will open to the last position set using the ![Figure, page 156](figures/p156-3.webp) switch on the back door or on the multi-information display.
+When opened, the power back door will open to the last position set using the ![Power back door switch](figures/p156-3-power-back-door-switch.webp) switch on the back door or on the multi-information display.
 
 ---
 

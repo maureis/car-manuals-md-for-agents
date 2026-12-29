@@ -60,7 +60,7 @@ Small spots or light spots may appear on the display. This phenomenon is charact
 
 The multi-information display is operated using the meter control switches.
 
-![Figure, page 120](figures/p120-2.webp)
+![Meter control switches](figures/p120-2-meter-control-switches.webp)
 
 `A` ![Figure, page 120](figures/p120-4.webp) / ![Figure, page 120](figures/p120-3.webp): Select menu icons\
 ![Figure, page 120](figures/p120-6.webp) / ![Figure, page 120](figures/p120-5.webp): Change displayed content, scroll up/down the screen and move the cursor up/down
@@ -106,6 +106,8 @@ Select the desired content on the page’s setting mode display.
 
 Select to display the operational status of the following systems:
 
+<a id="page-122"></a>
+
 - PCS (Pre-Collision System) (→[P.248](../../4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-248))
 - LTA (Lane Tracing Assist) (→[P.259](../../4-driving/4-5-using-the-driving-support-systems/lta-lane-tracing-assist.md#page-259))
 - LDA (Lane Departure Alert) (→[P.264](../../4-driving/4-5-using-the-driving-support-systems/lda-lane-departure-alert.md#page-264))
@@ -113,11 +115,7 @@ Select to display the operational status of the following systems:
 - Dynamic radar cruise control (→[P.278](../../4-driving/4-5-using-the-driving-support-systems/dynamic-radar-cruise-control.md#page-278))
 - Cruise control (→[P.290](../../4-driving/4-5-using-the-driving-support-systems/cruise-control.md#page-290))
 - Speed limiter (→[P.296](../../4-driving/4-5-using-the-driving-support-systems/speed-limiter.md#page-296))
-- Safe Exit Assist (if equipped)
-
-<a id="page-122"></a>
-
-(→[P.328](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-328))
+- Safe Exit Assist (if equipped) (→[P.328](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-328))
 
 ### Navigation system-linked display (if equipped)
 
@@ -238,7 +236,7 @@ To reset the average fuel economy display, press and hold the ![Figure, page 123
 
 ### ECO Accelerator Guidance/Eco score
 
-![Figure, page 123](figures/p123-15.webp)
+![ECO Accelerator Guidance and Eco score display](figures/p123-15-eco-accelerator-guidance-and-eco-score.webp)
 
 <a id="page-124"></a>
 
@@ -248,7 +246,7 @@ To reset the average fuel economy display, press and hold the ![Figure, page 123
 
 - ECO Accelerator Guidance
 
-![Figure, page 124](figures/p124-1.webp)
+![ECO Accelerator Guidance display](figures/p124-1-eco-accelerator-guidance.webp)
 
 `A` Eco area
 
@@ -274,7 +272,7 @@ This display changes according to situation, such as when starting off or cruisi
 
 The following 3 Eco driving methods are evaluated in 5 levels: Smooth start-off acceleration, driving without sudden acceleration, and smooth stopping. When the vehicle is stopped, an Eco score out of 100 points will be displayed.
 
-![Figure, page 124](figures/p124-2.webp)
+![Eco score display](figures/p124-2-eco-score.webp)
 
 `A` Score result
 
@@ -301,7 +299,7 @@ How to read the bar display
 
 ### EV Driving Ratio/Elapsed time after starting
 
-![Figure, page 125](figures/p125-1.webp)
+![EV driving ratio and elapsed time display](figures/p125-1-ev-driving-ratio-and-elapsed-time.webp)
 
 `A` EV driving ratio after starting
 
@@ -326,7 +324,7 @@ The operating conditions of the audio system can be displayed on the multi-infor
 
 ### Drive information
 
-![Figure, page 125](figures/p125-2.webp)
+![Drive information display](figures/p125-2-drive-information.webp)
 
 `A` Drive information 1
 
@@ -340,7 +338,7 @@ Displays the following depending on which drive information items were selected 
 
 ### Drive information of TRIP A/B
 
-![Figure, page 125](figures/p125-4.webp)
+![Drive information of TRIP A/B display](figures/p125-4-drive-information-of-trip-a-b.webp)
 
 `A` Drive information of trip A/B 1
 

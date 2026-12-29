@@ -31,6 +31,8 @@ Warning or advice pop-up displays are also displayed in certain situations.
 
 Displays an image when the following systems are operating and a menu icon other than ![Figure, page 113](figures/p113-8.webp) is selected:
 
+<a id="page-114"></a>
+
   - PCS (Pre-Collision System) (→[P.248](../../4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-248))
   - LTA (Lane Tracing Assist) (→[P.259](../../4-driving/4-5-using-the-driving-support-systems/lta-lane-tracing-assist.md#page-259))
   - LDA (Lane Departure Alert) (→[P.264](../../4-driving/4-5-using-the-driving-support-systems/lda-lane-departure-alert.md#page-264))
@@ -38,11 +40,7 @@ Displays an image when the following systems are operating and a menu icon other
   - Dynamic radar cruise control (→[P.278](../../4-driving/4-5-using-the-driving-support-systems/dynamic-radar-cruise-control.md#page-278))
   - Cruise control (→[P.290](../../4-driving/4-5-using-the-driving-support-systems/cruise-control.md#page-290))
   - Speed limiter (→[P.296](../../4-driving/4-5-using-the-driving-support-systems/speed-limiter.md#page-296))
-  - Safe Exit Assist (if equipped)
-
-<a id="page-114"></a>
-
-(→[P.328](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-328))
+  - Safe Exit Assist (if equipped) (→[P.328](../../4-driving/4-5-using-the-driving-support-systems/safe-exit-assist.md#page-328))
 
 ### Menu icons
 
@@ -108,7 +106,7 @@ Linked with the hands-free system, sending or receiving call is displayed. For d
 
 Use the displayed values as a reference only.
 
-![Figure, page 115](figures/p115-1.webp)
+![Fuel economy display](figures/p115-1-fuel-economy-display.webp)
 
 `A` Current fuel consumption
 
@@ -252,7 +250,7 @@ This menu icon can be set to be displayed/not displayed in ![Figure, page 117](f
 
 Displays drive information such as the following:
 
-![Figure, page 117](figures/p117-2.webp)
+![Drive information display](figures/p117-2-drive-information.webp)
 
 `A` Drive information 1
 
@@ -268,7 +266,7 @@ Displays the following depending on which drive information type and drive infor
 
 ### Drive information of TRIP A/B
 
-![Figure, page 118](figures/p118-1.webp)
+![Drive information of TRIP A/B display](figures/p118-1-drive-information-of-trip-a-b.webp)
 
 `A` Drive information of trip A/B 1
 

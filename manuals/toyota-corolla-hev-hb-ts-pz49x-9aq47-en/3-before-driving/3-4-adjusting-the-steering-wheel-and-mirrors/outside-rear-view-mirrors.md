@@ -37,7 +37,7 @@ When it is cold and the outside rear view mirrors are frozen, it may not be poss
 
 1. To select a mirror to adjust, turn the switch.
 
-![Figure, page 170](figures/p170-1.webp)
+![Outside rear view mirror select switch](figures/p170-1-mirror-select-switch.webp)
 
 `A` Left
 
@@ -45,7 +45,7 @@ When it is cold and the outside rear view mirrors are frozen, it may not be poss
 
 2. To adjust the mirror, operate the switch.
 
-![Figure, page 170](figures/p170-2.webp)
+![Outside rear view mirror adjustment switch](figures/p170-2-mirror-adjustment-switch.webp)
 
 `A` Up
 
@@ -82,7 +82,7 @@ Push the mirror back in the direction of the vehicle’s rear.
 
 **Power type**
 
-![Figure, page 171](figures/p171-2.webp)
+![Outside rear view mirror folding switch](figures/p171-2-mirror-folding-switch.webp)
 
 `A` Folds the mirrors
 

@@ -42,7 +42,7 @@ After adjustment, pull the lever up to secure the steering wheel.
 
 ## Horn
 
-To sound the horn, press on or close to the ![Figure, page 168](figures/p168-3.webp) mark.
+To sound the horn, press on or close to the ![Horn mark](figures/p168-3-horn-mark.webp) mark.
 
 ![Figure, page 168](figures/p168-4.webp)
 
