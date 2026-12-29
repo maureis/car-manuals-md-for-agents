@@ -1,0 +1,8 @@
+# Source manual stays outside the repo
+*.pdf
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Throwaway review pages
+review/

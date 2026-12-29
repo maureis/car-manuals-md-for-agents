@@ -1,0 +1,287 @@
+# Chapter workflow
+
+Steps for building one chapter (manual part) of a manual. Content rules live in
+`docs/conventions.md`. You are the **gatekeeper**: the owner reviews only what you flag, so
+every doubtful case in the chapter ends up on the review page.
+
+## Adding a manual
+
+1. Pick the id: make, model, publication number, language, lower case with hyphens
+   (`toyota-c-hr-…-en`).
+2. Run `tools/build.py init <pdf> <manual-id> --toc <first>-<last> --model "…"`, with the
+   printed table of contents pages; `--publication`, `--issue` and `--title` override what it
+   guesses from the cover. Check `manual.json`: every part, section and topic with its page.
+   The tools assume the printed page number equals the PDF page number counted from 1
+   (printed page N is `doc[N - 1]` in PyMuPDF), as in the first manual. Check this on a few
+   pages; a manual with an offset or unnumbered front pages needs the mapping added first.
+3. Build its first chapter with the steps below and expect to adapt the reader. It is tuned to
+   the Toyota layout of the first manual:
+   - `tools/kb/toc.py`: TOC entry, section (`1-1.`) and part patterns;
+   - `tools/kb/layout.py`: WARNING/NOTICE frame colours, running header, column split;
+   - `tools/kb/render.py`: fonts and colours of titles, headings, bullets and step numbers;
+   - `tools/kb/figures.py`: header and chapter-tab bands, figure size limits;
+   - `tools/kb/glyphs.py`: boxed letters and circled numbers.
+   Keep the existing manual working: its pinned tests in `tools/tests/` must stay green, and
+   a layout difference becomes a setting or a detected case, not a replaced rule. Add pinned
+   tests for the new manual's pages the same way.
+
+## Fixing mistakes
+
+Fix a mistake at its source: every artefact the review finds becomes a fix in `tools/kb/`, a
+lint rule or test where it can, and a line in this workflow. Hand fixes are for one-off cases
+only.
+
+## 1. Draft the topics and export figures
+
+Run `tools/build.py chapter <pdf> <manual-id> <part>` (add `--force` to overwrite). It writes
+one Markdown draft per topic with headings, lists, boxes, tables, page anchors,
+cross-reference links and figure placements, and exports the figures it places to each
+section's `figures/` folder as `p<page>-<n>.webp`. It ends with the lint checks
+(`tools/kb/lint.py`: a heading cut in two such as `### When braking (regenerative` +
+`**braking)**`, a paragraph starting in lower case) and a relink of the whole manual.
+The part ends on the page before the next part's title page; a title page whose contents list
+runs over two pages (part 4, pp. 177–178) is recognised by its dot leaders.
+Fix every lint finding in the reader, not by hand, and add the case to the lint and the tests
+when a new kind of joining mistake shows up. Done when every table-of-contents topic of the
+chapter has a draft file and the run reports no unplaced figures and no lint findings.
+
+## 2. Reproduce each page
+
+`tools/build.py show <pdf> <manual-id> <page> [<page> …]` renders each page to
+`review/pages/` and prints its Markdown; look at the image and read the Markdown side by side,
+two pages at a time. For every page, compare: reading order across columns
+and full-width blocks, box boundaries, tables, hyphenation, line breaks, footnotes, figure
+positions. Fix systematic errors in `tools/kb/` and rerun step 1; a regenerated draft loses
+hand edits, so note one-off fixes (with page numbers) and apply them by hand only after the
+last generator run. Record every doubtful case in `review/chapter-<n>/notes.md`, one
+`- p<page>: text` bullet each. Done when every page of the chapter has been checked against
+its image and the noted hand fixes are applied.
+
+Known blind spots of the reader, found in chapter 1. Look for each of them on every page:
+
+- **Hard line break on a full line.** The print breaks after a line that reaches the margin
+  (`UN(ECE) R44 approval mark*3` / `The weight range…`, a lone `(Part No. …)` line). The
+  reader only sees breaks where the next word would have fitted; add the `\` by hand.
+- **Sentence running into the next column or page with a capital letter** (`…weights for an` /
+  `UN(ECE) R129…`). Run-ons are joined only before a lower-case word; join by hand.
+- **Line breaks inside the bold lead box** under a topic title: not detected, add by hand.
+- **Legend item with a second paragraph across a page turn**: becomes a separate paragraph;
+  merge it into the item with `\`; relink puts the page anchor before the list.
+- **Icon beside several lines of text** (centred on them): the icon lands mid-entry; move it
+  to the start of the entry.
+- **Tables built only from icons or with illustrations in cells**: the rule-drawn table
+  fallback finds most; check the grid, and text drawn as vector art (e.g. `④ *3` that came
+  out as a picture) goes back to text.
+- **Doubtful glyph flags** (③/④ reads): check each against the image and say so in the notes.
+- **Typos in the manual** (`itmay`, p. 85): keep them and note them.
+- **Heading under a short right column** (p. 367): a `■` heading in the left column that sits
+  below the end of the right column and opens a full-width table is read before the right
+  column's text; move that text above the heading by hand.
+- **Hard break on a page whose lines are all short** (p. 348, legend entry `B`): the free space
+  is measured against the widest line of the column, so when no line reaches the margin a
+  printed break is missed; add the `\` by hand.
+
+Handled by the reader since chapter 5 (pinned in `tools/tests/test_layout.py`): paragraphs
+inside a table cell are joined with `<br>` (p. 368), and a paragraph
+opened by a lower-case brand name (`iPhone`, p. 370) is not a lint finding.
+
+Found in chapter 3:
+
+- **"Failure to do so …" after a lead-in in a WARNING/NOTICE box.** The print starts it on a
+  new line ("Observe the following precautions." / "Failure to do so …", pp. 140–173), but the
+  lead-in line is usually too full for the reader to see a break. Add the `\` by hand where the
+  image shows it.
+- **Page shared by two topics, the new one opening the right column** (p. 152, 166): a
+  cross-reference to that page links to the earlier topic (the rule: topic at the top of the
+  page). Note it; it is settled in "After the last chapter", since relink rewrites links.
+- **Paragraph at the column margin under a numbered or bulleted item** (pink callouts `1`/`2`,
+  small print under a bullet): stays a separate paragraph, so the list restarts. Faithful; note it.
+
+Found in chapter 8:
+
+- **Table continued across a page turn without a repeated header** (pp. 504–505, 511–512):
+  comes out as two tables. Merge them by hand into one; the page anchor goes before the
+  table (relink moves it there). Tables
+  that repeat their header row on the new page stay separate, as printed.
+- **Rows separated only by cell shading, and one-row tables** (pp. 510, 511): not detected;
+  their text comes out as loose lines, partly in the wrong place. Rebuild the table by hand.
+- **Rows faked inside one cell** (p. 510: "Charging rates" / "Quick charge" / "Slow charge"
+  beside "" / "15 A max." / "5 A max.", without rules between them): the print draws one cell
+  where the content is rows. Rebuild them as real rows, one per printed line pair, with an empty
+  cell where a line has no partner (see conventions). This is best effort: when the lines do
+  not pair off clearly, keep the cell with `<br>` and note it.
+- **Table without a printed header row**: the reader tells a header row by its shading across
+  the column cells (`_has_header_row` in `tools/kb/layout.py`) and writes a table without one
+  as HTML. Check each table against the image: a header row printed without shading, or a
+  shaded label column taken for a header, needs a fix in the reader or by hand.
+- **False hard break before an unbreakable group** (`replaced with` / `SAE 0W-16`, p. 508):
+  the print keeps the group on one line, so the line ends early; remove the `\` by hand.
+- **Label line ending a column** (`0W-20 and 5W-30:` with its text at the top of the next
+  column, p. 508): becomes its own paragraph; join it with `\` like the same pattern inside
+  a column.
+- **Line break inside a table cell before a lower-case word** (`Front wheel` /
+  `kPa (kgf/cm² …)`, p. 511): read as a wrap; add the `<br>` by hand. Breaks before a
+  capital, digit, bracket, bullet or `▶` are found when the word would have fitted.
+
+Found in chapter 2:
+
+- **Space before punctuation in print** (`is on , or`, p. 98): the reader always drops it;
+  put it back by hand.
+- **Icon legend columns** (warning light lists, pp. 97–99): the reader gives each text line to
+  the icon it overlaps most and each caption ("(Red)") to the icon above it. Check every entry,
+  especially one icon serving two texts (p. 98) or a wide icon whose text starts further right.
+- **Links into a page shared by two topics** (pp. 109, 115, 122, 126) open the topic at the top
+  of the page, often not the one meant; note them for the relink check after the last chapter
+  (a hand fix is undone by the next `build.py chapter` run).
+
+Found in chapter 6:
+
+- **Icons stacked in one column at the start of step lines** (p. 414: "… and then press" /
+  "[OK]." three times): were read as an icon legend, so each icon became its own paragraph and
+  the steps broke apart. Handled since chapter 6: a legend entry needs a word beside the icon
+  (`_icon_legends` in `tools/kb/layout.py`, pinned in `tools/tests/test_layout.py`).
+- **Boxed letter or icon in brackets** ("(A)", p. 419): came out as "( `A`)". Handled since
+  chapter 6 (`line_markdown` in `tools/kb/render.py`, pinned). A space printed inside quotes
+  ("“ △ ” mark", p. 400) stays.
+- **Sentence running over a page turn with an opening bracket** ("… out of the claws" /
+  "(B), and remove …", pp. 419–420): not joined (run-ons join only before a lower-case word).
+  Join by hand; the page anchor goes before the list item.
+- **Pink sub-steps followed by a grey step** (p. 432: step 6, figure, pink `1` `2`, step 7): the
+  reader writes both as one ordered list level, and Markdown renumbers "1. 2. 7." as 1–3.
+  Nest the figure and the sub-steps under their grey step by hand (indent three spaces). Keep
+  their printed numbers 1, 2 (not 6.1, 6.2): the same pink numbers mark the spots in the figure
+  (owner's decision, 2026-12-29).
+  Pink callout lists that are not followed by a grey step (pp. 345, 358) stay as they are.
+- **Hard break before a cross-reference arrow or a number** ("Engine oil selection" /
+  "→P.508", "… Refill upper limit mark)" / "1.5 L …", p. 392): the next line does not start
+  with a capital, so the break is not seen; add the `\` by hand.
+- **False break inside a narrow table cell** ("“Toyota Super" / "Long Life Coolant”", p. 384):
+  read as a printed break before a capital; remove the `<br>` by hand.
+
+Found in chapter 7:
+
+- **Step-number font inside a sentence** ("Drive … and then perform step" / bold grey "24" at
+  the top of the next column, p. 468): the number opens a line, so it is read as step 24. Join
+  it into the sentence by hand.
+- **A step going on at the top of the next column with a capital letter** ("Vehicles without
+  deck board: …", p. 463; "M20A-FXS engine: Open the hood …", p. 491): becomes a separate
+  paragraph, like the chapter 1 run-on. Join it into the step with `\`.
+- **Arrow line in a table cell after a line without a full stop** ("SEA (Safe Exit Assist)\*" /
+  "→Follow the instructions …", p. 450): no break is found; add the `<br>` by hand.
+- **Scanned documents** (declarations of conformity for the jack, pp. 483–484): raster
+  pictures; their text exists only in the figure.
+- **Two topics starting on one page** (pp. 436, 488): links to the page open the later topic;
+  see `docs/todo-after-last-chapter.md`.
+
+Handled by the reader since chapter 7 (pinned in `tools/tests/test_layout.py`): the icon cell
+of a "Warning light | Details/Actions" table is not taken as the icon's frame, so its caption
+("(Red)", p. 444) stays text; a framed icon's outline is not a column rule (p. 449); a table
+that `find_tables` runs on into the text below its drawn rules is left to the rule reader
+(p. 451); two framed photos joined by a callout line are not a table (p. 491); pieces of one
+full-width line split by boxed letters join across the page middle (p. 491); a PDF line that
+joins two table cells at different heights is split (p. 478); a bullet item wraps under an icon
+that follows its bullet (p. 455); a boxed letter followed only by its full stop joins its
+sentence (p. 491); an icon drawn only with rectangles on a white key cap (the "on" bar of a
+switch, p. 466) is a figure.
+
+Found in chapter 4:
+
+- Handled by the reader since chapter 4 (pinned in `tools/tests/test_layout.py`):
+  - two boxes of the same colour side by side are two boxes (p. 181);
+  - a step, bullet or legend entry opened by an icon wraps under the icon, and its lines stay
+    in the entry (pp. 201, 204, 213, 225);
+  - an icon that opens a line mid-sentence runs on before `.` or `,` as well (p. 213, `[icon].`);
+  - "Failure to do so …" after a full stop starts a new line (p. 180);
+  - icons drawn only with flat dark bars are figures (p. 228, rear wiper);
+  - cells of an icon table are not figure frames, so a caption under the icon stays text (pp. 254,
+    255, 260, 279, 280, 284). On a rebuild this also changes p. 61 (chapter 1): icon-only
+    crops, `*4` as text, 12 figures instead of 13. The owner kept the committed p. 61 as it is
+    (2026-12-29), so a rebuild of chapter 1 must not take over that page;
+  - a table header line whose words cross a cell border is split between the cells (p. 254);
+  - icons inside a table are not given to an icon legend (p. 265).
+- **Boxed sub-headings** (a dark-grey bar inside a frame, between a `##` bar and a `■`
+  heading: "Setting the vehicle speed", p. 282): come out as bold paragraphs; keep them.
+- **Space before a colon** (`canceled :`, `Starting off :`, pp. 261–272): the general chapter 2
+  rule. Search the PDF text of the chapter for a space before punctuation and put each back.
+- **URL broken across a page turn** (pp. 232–233): two paragraphs; join them, anchor before.
+- **One-row table** (p. 269, "Duplicate display example") and **table continued across a
+  column turn** (p. 269): as chapter 8, rebuild or merge by hand.
+- **Item number hyphenated at a line end** (`ZWE219R-DWX-` / `PBW`, p. 216): the hyphen is
+  kept; check the code printed elsewhere (p. 217 `DWXPBW`) and drop it.
+- **Short lines in a column of footnoted values** (`*1` line ends, pp. 189–190): the
+  short-column blind spot; add the `\` by hand.
+- **Line under a short right column, before a full-width table** (p. 300, "The distance and
+  buzzer"): the chapter 5 blind spot again; move the heading by hand.
+
+Then give descriptive names where the context is certain:
+`tools/build.py rename <manual-id> p046-1 "airbag manual on-off system components" --alt "…"`
+renames the file and updates the Markdown. Pin the fixed behaviour with a regression test in
+`tools/tests/` for every generator fix that came from a page.
+
+## 3. Write INDEX entries
+
+Add the chapter's topics to `INDEX.md` (see conventions). Done when every topic file of the
+chapter has an entry.
+
+## 4. Build the review page
+
+Run `tools/build.py review <pdf> <manual-id> <part>`. It writes `review/chapter-<n>/index.html`:
+a **To check** list at the top (your notes, then the reader's automatic flags), then every page
+with its figure boxes, the figures under their final names and the page's Markdown. Your notes
+flag at least:
+
+- figures without a frame, and crops that look clipped or include stray text;
+- pages where the figure count or placement is doubtful (e.g. a picture drawn only with
+  straight lines, which detection skips);
+- icons in tables and legends, and any icon left out;
+- tables and layouts that did not map cleanly onto Markdown;
+- text you could not reproduce 1:1, with the reason.
+
+Done when every flagged case, automatic flags included, carries its reason and what you did
+about it. Report a summary in the chat and wait for the owner's verdict.
+
+## 5. Clean up
+
+After the owner approves: delete `review/chapter-<n>/` and `review/pages/`, and commit the
+chapter on `main`.
+
+## After the last chapter
+
+Run `tools/build.py relink <pdf> <manual-id>` and resolve what it still reports as pending:
+`grep -rn 'pending' manuals/<manual-id>` lists each link. For a page shared by two topics,
+check that the link points to the topic the cross-reference means. The cases found so far are
+listed in `docs/todo-after-last-chapter.md`; add new ones there while building a chapter.
+Done when no link is pending, every page link opens the right topic and that file is deleted.
+
+## Building several chapters in parallel
+
+The owner may have several chapters built at once, one subagent per part. Lessons from the
+first round (parts 2, 3, 5 and 8):
+
+- **One git worktree per agent.** `build.py chapter` relinks the whole manual and reader fixes
+  go into the shared `tools/kb/`, so agents in one checkout overwrite each other. The venv lives
+  only in the main checkout: an agent runs its interpreter by absolute path.
+- **One scratch folder per agent.** Agents in one session share its scratchpad. Each keeps its
+  helper scripts in its own subfolder (`scratchpad/part-<n>/`); a generic name such as
+  `rebuild.sh` gets overwritten by another agent and run against the wrong worktree.
+- **Agents stop after step 4** and commit on their worktree branch only; nothing reaches
+  `main` before the owner's review.
+- **Expect the same reader problem to be fixed twice, differently.** Round 1 got two fixes each
+  for wrapped titles, switch icons on white key caps, line breaks in table cells, part title
+  pages and page anchors. At merge, keep one version of each fix and all pinned tests.
+  Then rebuild every part of the round in a scratch copy with the merged tools and compare
+  with the committed drafts: the figures must match exactly, and the text may differ only by
+  the hand fixes. Parts built in earlier rounds are compared differently: rebuild them with
+  the tools of `main` and with the merged tools, and compare those two builds, since their
+  committed figures may come from an older reader (round 2: key-cap icons in parts 1, 3, 5
+  and 8 are cropped tighter than any current build).
+- **A reader fix from one part reaches pages of the others.** Round 2: "Failure to do so"
+  after a full stop starts a new line (from p. 180) also split the lines in parts 1, 3 and 5,
+  where most were already split by hand; the rest were made to match. Look at every change
+  outside the agent's own part in that comparison.
+- **One review file for the round, mid and high priority only** (owner's decision,
+  2026-12-29). Agents rate every note: high (content possibly wrong or lost, or a decision
+  that changes conventions or many files), mid (an owner decision on an ambiguous rendering,
+  or a visual check the agent is unsure of), low (handled routinely, cosmetic). The review file
+  holds the high and mid items, each with a recommendation; low items stay in the agents'
+  notes. The owner then resolves them one by one.

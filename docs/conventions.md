@@ -1,0 +1,151 @@
+# Content conventions
+
+How a manual is represented in this repository. Fidelity is the governing rule: the Markdown
+reproduces the printed manual 1:1 (wording, order, conditions, footnotes). Markdown only
+replaces the visual layout; it never rewords, summarises or adds.
+
+## Manual folder
+
+```
+manuals/<manual-id>/
+  manual.json                      title, publication number, issue date, page count
+  INDEX.md                         the agent's entry point (see INDEX below)
+  1-for-safety-and-security/       part: number + slug of the part title
+    README.md                      chapter page: the part's contents (generated, see below)
+    1-1-for-safe-use/              section: number + slug of the section title
+      seat-belts.md                topic: one file per table-of-contents entry
+      figures/                     figures of this section's topics
+```
+
+- One Markdown file per topic listed in the manual's table of contents. A topic that starts
+  mid-page begins at its title; the shared page gets a page anchor in both files.
+- Part title pages (the part's own contents list) are not content and get no file.
+- The chapter page `README.md` lists the part's sections (`## 1-1. For safe use`) with each
+  topic's link and pages, and links back to INDEX. Titles and pages only: descriptions and
+  keywords live in INDEX. `tools/build.py relink` writes it once every topic of the part is
+  built, and links the part's heading in INDEX to it.
+
+## Topic file
+
+Order: YAML front matter, top navigation, body, bottom navigation.
+
+```yaml
+---
+title: Seat belts
+part: 1 For safety and security
+section: 1-1. For safe use
+pages: [33, 36]
+---
+```
+
+Navigation, top (under the front matter): a breadcrumb, then a table, so the links keep their
+place in any viewer.
+
+```
+📚 [Index](../../INDEX.md) › [1 For safety and security](../README.md) › [1-1. For safe use](../README.md#1-1-for-safe-use) · pages 33–36
+
+| ⬅️ Previous | Next ➡️ |
+|:---|---:|
+| [For safe driving](for-safe-driving.md) | [SRS airbags](srs-airbags.md) |
+```
+
+Navigation, bottom, after a `---` rule:
+
+```
+| ⬅️ Previous | ⬆️ Top | Next ➡️ |
+|:---|:---:|---:|
+| [For safe driving](for-safe-driving.md) | [Top](#seat-belts) | [SRS airbags](srs-airbags.md) |
+```
+
+- Previous/next follow manual order across section and part boundaries.
+- At either end of the manual the missing link is written as `—`.
+
+## Body markup
+
+| Printed element | Markdown |
+|---|---|
+| Topic title (pink bar) | `# Title` |
+| Heading in a grey bar | `## Heading` |
+| `■` sub-heading | `### Heading` (symbol dropped) |
+| `■` title inside a WARNING/NOTICE box | `#### Heading` |
+| Bold lead box under the title | bold paragraph |
+| `●` bullet | `- ` list item |
+| Grey step numbers `1`, `2` | ordered list |
+| `▶ Type A` | bold line `**Type A**` |
+| Boxed letter `A` (figure callout, legend) | `` `A` `` |
+| Footnote marks `*1`, `*` | kept literally where printed, escaped as `\*1` |
+| Cross reference `(→P.162)` | text kept, page linked: `(→[P.162](../../3-…/head-restraints.md#page-162))` |
+| Bare page number (`refer to P.50`, contents lists, table cells) | linked the same way: `[P.50](…#page-50)` |
+| Legend entry opened by an icon | one paragraph per entry, icon first: `![…](figures/p055-4.webp) Suitable for …` |
+| Table with a printed header row | Markdown table; icons stay in their cells as images |
+| Table without a header row (label/value tables, p. 510; icon tables, p. 61) | HTML `<table>` with `<td>` cells only, images as `<img>`: a Markdown table always makes its first row a header |
+| Table with merged cells | HTML `<table>` with `rowspan`/`colspan`, images as `<img>` |
+| Rows faked inside one cell (no rule between them; the lines of one cell pair off with the lines of the next, p. 510 "Quick charge" / "15 A max.") | real rows, one per printed line pair (best effort); an empty cell where a line has no partner |
+| Two paragraphs in one table cell | joined with `<br>` |
+| Line-end hyphenation | joined (`posi-` + `tion` → `position`); real hyphens kept |
+| Printed line break (a line ends early, e.g. after a sentence) | Markdown hard break: `\` at line end |
+
+Page anchors: `<a id="page-34"></a>` on its own line where page 34 begins in that file. They
+are kept although some previews (e.g. Zed) show the raw tag: they are the targets of page links
+and the agent's source for page numbers in citations (owner's decision, 2026-12-24).
+**An anchor always stands outside blocks of content** (owner's decision, 2026-12-25). It never
+sits inside a paragraph, a list, a table or a box, where it can break the formatting. When a page
+turns inside a block, the anchor goes on its own line right before that block. A word hyphenated
+across the turn is joined. The position is approximate on purpose: the block stays whole, and a
+link lands at the start of the block where the page begins. Anchors of consecutive pages that
+land at the same point stand on consecutive lines. `tools/build.py relink` applies the rule to
+every built topic (`tools/kb/anchors.py`), and the lint reports an anchor left inside a block.
+Anchor ids are the targets of cross-reference links. A link goes to the topic at the top of the
+target page.
+
+A page link whose target topic is not built yet carries the title `"pending"`:
+`[P.159](../../3-…/front-seats.md#page-159 "pending")` (in HTML tables `title="pending"`).
+`tools/build.py relink` rewrites every page link and the navigation in place and drops the
+mark once the target file and its page anchor exist.
+
+Text the manual prints with a typo stays as printed (e.g. "itmay", p. 85).
+
+## WARNING and NOTICE boxes
+
+```
+> [!CAUTION]
+> **WARNING**
+>
+> #### Wearing a seat belt
+> - Ensure that all passengers wear a seat belt.
+```
+
+- Printed WARNING (death or injury) → `[!CAUTION]`; printed NOTICE (damage) → `[!WARNING]`.
+- The printed label stays as the first bold line, so the original wording survives.
+
+## Figures
+
+- Format: lossless WebP rendered at 200 dpi, with the smallest palette (16, 32 or 64 colours)
+  whose mean error stays within the cap; full colour only when no palette passes. No SVG.
+- Name: `p<page>-<n>` with a 3-digit page and the figure's order on the page, e.g.
+  `p034-1.webp`. Append a short description only when the context is certain:
+  `p046-1-airbag-manual-on-off-switch.webp`. When in doubt the bare prefix is the name; the
+  surrounding text already says what the figure shows.
+- Placement: the image sits in the body at the position the figure has in reading order,
+  next to the text it illustrates: `![Airbag manual on-off switch](figures/p046-1-….webp)`.
+  Alt text follows the same certainty rule; otherwise `Figure, page 46`.
+- Small icons count as figures: legend icons, icons in table cells, icons inside a sentence
+  (`Press ![Lock](figures/p090-2.webp) twice`).
+- Circled numbers (①–④) and the triangle beside WARNING/NOTICE are text, not figures.
+
+## Variants
+
+The manual covers several variants (body type, display size, spare tire vs repair kit,
+market). Body text keeps variant conditions exactly as printed. `INDEX.md` marks a topic's
+variants in general terms; nothing in the repository refers to a specific vehicle.
+
+## INDEX
+
+`manuals/<manual-id>/INDEX.md` is the agent's orientation point. Per topic, in manual order
+grouped by part and section:
+
+- link to the topic file and its page range;
+- one or two sentences on what the topic covers, drawn from the manual;
+- keywords: the manual's own terms plus everyday synonyms a user may type (e.g. "child seat"
+  for "child restraint system"); synonyms appear only in INDEX, never in topic files;
+- variants, when the topic is conditional.
