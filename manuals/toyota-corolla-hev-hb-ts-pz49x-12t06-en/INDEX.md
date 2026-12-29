@@ -13,20 +13,6 @@ edition applies to cars built from 8 January 2024 until the next edition, PZ49X-
 (652 pages; line-off date 3 February 2025 in Toyota's catalogue, although its cover prints
 "L/O 03/02/2024").
 
-- **Cars built from 16 January 2023 to the start of January 2024**: their edition, PZ49X-12Q65-EN
-  (L/O 16/01/2023, 644 pages), is not in this repository; it is in Toyota's
-  [owner's manual catalogue](https://www.toyota.co.uk/customer/manuals) under Corolla, "Corolla Hybrid
-  Hatchback / Touring Sports", line-off date 16 January 2023. It describes Toyota Safety Sense
-  software Ver. 1, this one Ver. 2, so check the version in the car before using section 4-5.
-  Known differences: no Digital Key
-  ([p. 134](3-before-driving/3-1-key-information/digital-key.md#page-134)) and
-  no nanoe X
-  ([p. 342](5-interior-features/5-1-using-the-air-conditioning-system-and-defogger/automatic-air-conditioning-system.md#page-342));
-  the break suggestion works from about 50 km/h instead of 65 km/h
-  ([p. 259](4-driving/4-5-using-the-driving-support-systems/lda-lane-departure-alert.md#page-259));
-  walls are not listed among the objects the PCS detects
-  ([p. 240](4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-240)).
-  This list is not complete.
 - **Cars built from February to December 2025**: their edition, PZ49X-12T95-EN, is not in this
   repository. It is in Toyota's [owner's manual catalogue](https://www.toyota.co.uk/customer/manuals)
   under Corolla, "Corolla Hybrid Hatchback / Touring Sports", line-off date 3 February 2025. This
@@ -41,6 +27,31 @@ edition applies to cars built from 8 January 2024 until the next edition, PZ49X-
   has no on/off setting. This list is not complete.
 - **Cars built from January 2026**: use
   [PZ49X-9AQ47-EN](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/INDEX.md).
+
+### Earlier editions, from this one backwards
+
+None of these is in this repository. They are in Toyota's
+[owner's manual catalogue](https://www.toyota.co.uk/customer/manuals) under Corolla, "Corolla Hybrid
+Hatchback / Touring Sports", by line-off date. Each entry says how that edition differs from this
+one (main differences only, from a comparison of the text without the illustrations).
+
+- **PZ49X-12Q65-EN**, cars built from 16 January 2023 (644 pages): the same car with Toyota Safety
+  Sense software Ver. 1. It has no Digital Key
+  ([p. 134](3-before-driving/3-1-key-information/digital-key.md#page-134)), nanoe X
+  ([p. 342](5-interior-features/5-1-using-the-air-conditioning-system-and-defogger/automatic-air-conditioning-system.md#page-342))
+  or walls among the objects the PCS detects ([p. 240](4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-240)); the
+  break suggestion works from 50 km/h, not 65 km/h
+  ([p. 259](4-driving/4-5-using-the-driving-support-systems/lda-lane-departure-alert.md#page-259)), and the engine oil check has no upper limit
+  warning ([p. 391](6-maintenance-and-care/6-3-do-it-yourself-maintenance/engine-compartment.md#page-391)).
+  Otherwise this edition is a good guide for such a car.
+- **PZ49X-12R89-EN**, cars built from 30 September 2022 (684 pages): a different car in many ways, so
+  do not answer from this edition. Its traction motors are weaker (53 and 80 kW, here 70 and 83 kW,
+  [p. 507](8-vehicle-specifications/8-1-specifications/maintenance-data-fuel-oil-level-etc.md#page-507)),
+  the 2.0 has a nickel-metal hydride traction battery, and fluids and capacities differ. It has S-IPA
+  (parking assist) and audio system chapters, but no 12.3-inch display, PDA, Emergency Driving Stop
+  System or Safe Exit Assist.
+- **Older, not compared**: PZ49X-12Q92-EN (from 3 January 2022), PZ49X-12P55-EN (7 September 2020),
+  PZ49X-12N30-EN (4 November 2019), PZ49X-12L35-EN (1 January 2019).
 
 This edition describes Toyota Safety Sense software Ver. 2 (p. 232). The software can be updated
 after purchase, so check the version in the car before answering questions about the driving support
