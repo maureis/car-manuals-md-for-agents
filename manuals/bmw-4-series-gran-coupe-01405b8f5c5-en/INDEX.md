@@ -31,8 +31,8 @@ How to use this index:
   applies to the vehicle before answering.
 - The Quick reference is a short overview; the full instructions and the safety warnings are in
   the later parts.
-- Navigation, entertainment and communication have their own handbook, which is not part of
-  this one.
+- Navigation, entertainment and communication have their own handbook, shared by BMW models:
+  [Navigation, Entertainment, Communication](../bmw-navigation-entertainment-communication-01405b8fdb5-en/INDEX.md).
 - Answer with the chapter, topic and page number.
 
 ## Front matter

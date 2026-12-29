@@ -1,0 +1,298 @@
+{
+  "id": "bmw-navigation-entertainment-communication-01405b8fdb5-en",
+  "title": "Owner's Handbook: Navigation, Entertainment, Communication",
+  "model": "BMW",
+  "publication": "01405B8FDB5",
+  "issue": "II/26",
+  "page_count": 88,
+  "toc_pages": [
+    4,
+    4
+  ],
+  "last_page": 83,
+  "links": "pdf",
+  "body": [
+    30,
+    563
+  ],
+  "front": [
+    {
+      "title": "Welcome to BMW",
+      "slug": "welcome-to-bmw",
+      "page": 3
+    }
+  ],
+  "parts": [
+    {
+      "num": 1,
+      "title": "Navigation",
+      "slug": "1-navigation",
+      "sections": [
+        {
+          "title": "Navigation system",
+          "slug": null,
+          "page": 6,
+          "split": false,
+          "topics": [
+            {
+              "title": "Navigation system",
+              "slug": "navigation-system",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "title": "Destination entry",
+          "slug": null,
+          "page": 8,
+          "split": false,
+          "topics": [
+            {
+              "title": "Destination entry",
+              "slug": "destination-entry",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "title": "Route",
+          "slug": "route",
+          "page": 14,
+          "split": true,
+          "topics": [
+            {
+              "title": "Vehicle equipment",
+              "slug": "vehicle-equipment",
+              "page": 14
+            },
+            {
+              "title": "Map",
+              "slug": "map",
+              "page": 14
+            },
+            {
+              "title": "Route guidance",
+              "slug": "route-guidance",
+              "page": 14
+            },
+            {
+              "title": "Route",
+              "slug": "route",
+              "page": 15
+            },
+            {
+              "title": "Spoken instructions",
+              "slug": "spoken-instructions",
+              "page": 22
+            },
+            {
+              "title": "Map mode",
+              "slug": "map-mode",
+              "page": 22
+            },
+            {
+              "title": "Functions in the map view",
+              "slug": "functions-in-the-map-view",
+              "page": 23
+            },
+            {
+              "title": "Learning map",
+              "slug": "learning-map",
+              "page": 24
+            },
+            {
+              "title": "Real Time Traffic Information",
+              "slug": "real-time-traffic-information",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "title": "Settings",
+          "slug": null,
+          "page": 26,
+          "split": false,
+          "topics": [
+            {
+              "title": "Settings",
+              "slug": "settings",
+              "page": 26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "title": "Entertainment",
+      "slug": "2-entertainment",
+      "sections": [
+        {
+          "title": "Entertainment system",
+          "slug": null,
+          "page": 28,
+          "split": false,
+          "topics": [
+            {
+              "title": "Entertainment system",
+              "slug": "entertainment-system",
+              "page": 28
+            }
+          ]
+        },
+        {
+          "title": "Sound settings",
+          "slug": null,
+          "page": 30,
+          "split": false,
+          "topics": [
+            {
+              "title": "Sound settings",
+              "slug": "sound-settings",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "title": "Radio",
+          "slug": null,
+          "page": 32,
+          "split": false,
+          "topics": [
+            {
+              "title": "Radio",
+              "slug": "radio",
+              "page": 32
+            }
+          ]
+        },
+        {
+          "title": "Audio",
+          "slug": null,
+          "page": 34,
+          "split": false,
+          "topics": [
+            {
+              "title": "Audio",
+              "slug": "audio",
+              "page": 34
+            }
+          ]
+        },
+        {
+          "title": "BMW Theatre Screen",
+          "slug": null,
+          "page": 38,
+          "split": false,
+          "topics": [
+            {
+              "title": "BMW Theatre Screen",
+              "slug": "bmw-theatre-screen",
+              "page": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "title": "Communication",
+      "slug": "3-communication",
+      "sections": [
+        {
+          "title": "Connection to the vehicle",
+          "slug": null,
+          "page": 44,
+          "split": false,
+          "topics": [
+            {
+              "title": "Connection to the vehicle",
+              "slug": "connection-to-the-vehicle",
+              "page": 44
+            }
+          ]
+        },
+        {
+          "title": "Making a phone call",
+          "slug": "making-a-phone-call",
+          "page": 53,
+          "split": true,
+          "topics": [
+            {
+              "title": "Vehicle equipment",
+              "slug": "vehicle-equipment",
+              "page": 53
+            },
+            {
+              "title": "Overview",
+              "slug": "overview",
+              "page": 53
+            },
+            {
+              "title": "Telephony",
+              "slug": "telephony",
+              "page": 53
+            },
+            {
+              "title": "Additional functions",
+              "slug": "additional-functions",
+              "page": 59
+            },
+            {
+              "title": "Calling via BMW Touch Command",
+              "slug": "calling-via-bmw-touch-command",
+              "page": 61
+            }
+          ]
+        },
+        {
+          "title": "Applications/apps",
+          "slug": null,
+          "page": 65,
+          "split": false,
+          "topics": [
+            {
+              "title": "Applications/apps",
+              "slug": "applications-apps",
+              "page": 65
+            }
+          ]
+        },
+        {
+          "title": "Services",
+          "slug": null,
+          "page": 71,
+          "split": false,
+          "topics": [
+            {
+              "title": "Services",
+              "slug": "services",
+              "page": 71
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "title": "Reference",
+      "slug": "4-reference",
+      "sections": [
+        {
+          "title": "Everything from A to Z",
+          "slug": null,
+          "page": 80,
+          "split": false,
+          "topics": [
+            {
+              "title": "Everything from A to Z",
+              "slug": "everything-from-a-to-z",
+              "page": 80
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "back": []
+}

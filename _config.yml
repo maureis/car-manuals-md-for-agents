@@ -21,6 +21,10 @@ defaults:
     values:
       title_suffix: "BMW 4 Series Gran Coupé Owner's Handbook (01405B8F5C5)"
   - scope:
+      path: manuals/bmw-navigation-entertainment-communication-01405b8fdb5-en
+    values:
+      title_suffix: "BMW Navigation, Entertainment, Communication (01405B8FDB5)"
+  - scope:
       path: manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en
     values:
       title_suffix: "Toyota Corolla HEV HB-TS Owner's Manual (PZ49X-12T06-EN)"
