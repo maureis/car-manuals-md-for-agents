@@ -245,7 +245,8 @@ heading. Per topic, in manual order grouped by part and section:
 
 When the introduction is long (notes on editions, for example), a link right under the `#` heading
 leads to the first `##` heading of the list:
-`**[⬇️ Jump to the table of contents](#front-matter)**`.
+`**[⬇️ Jump to the table of contents](#front-matter)**`, and a
+horizontal rule (`---`) separates the introduction from the list.
 
 INDEX is read by people as well as agents, so its text (the introduction, notes on editions,
 descriptions) states facts about the document and the vehicle and gives no orders on how to reply.

@@ -74,6 +74,8 @@ How to use this index:
 - For the multimedia system (screen, navigation, audio, phone, Apple CarPlay, Android Auto) see also
   the [Multimedia Owner's Manual, PZ49X-9AQ49-EN](../toyota-corolla-hev-hb-ts-multimedia-pz49x-9aq49-en/INDEX.md).
 
+---
+
 ## Front matter
 
 - [For your information](front-matter/for-your-information.md), pp. 6–8\
