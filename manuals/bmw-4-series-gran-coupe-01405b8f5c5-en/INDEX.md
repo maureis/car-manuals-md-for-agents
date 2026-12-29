@@ -9,6 +9,17 @@ no. 01405B8F5C5, English, issue II/26, 436 pages, © 2026 Bayerische Motoren Wer
 Aktiengesellschaft, Munich, Germany. Each file reproduces its pages of the handbook 1:1, with
 the handbook's illustrations in the `figures/` folder beside it.
 
+Vehicles covered:
+
+- BMW 4 Series Gran Coupé, five-door, model code G26, after the facelift: built from July 2024.
+  The handbook itself names no model years or "G26"; both come from BMW's published information
+  and the equipment described.
+- Petrol: 420i, 430i, 430i xDrive, M440i xDrive. Diesel: 420d, 420d xDrive, 430d xDrive. These
+  are the versions in the [technical data](6-reference/technical-data.md), pp. 394–406; some
+  have 48V mild hybrid technology.
+- Not covered: the fully electric BMW i4, which shares the body and the code G26 but has its own
+  handbook, and the 4 Series Coupé and Convertible.
+
 How to use this index:
 
 - Find the chapter by its keywords. They hold the handbook's own terms and the everyday words a
