@@ -12,11 +12,13 @@ folder.
 Vehicles and software covered:
 
 - The manual is written for one model, "COROLLA HEV HB-TS" on its cover. It is not a general manual
-  for Toyota multimedia systems.
+  for Toyota multimedia systems. It states neither the generation (such as E21) nor the production
+  years it covers, so check that it fits a vehicle built before the issue date.
 - It describes system software Ver.2300 and earlier (p. 6). A vehicle with later software can differ;
   p. 6 links to the online manual.
 - Everything outside the multimedia system is in the vehicle's own manual, to which this one refers
-  as the "Owner's manual". In this repository, for the same model:
+  as the "Owner's manual". In this repository, with
+  the same model name on its cover (the print does not link the two editions):
   [Corolla HEV HB-TS Owner's Manual, PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md).
 
 How to use this index:
