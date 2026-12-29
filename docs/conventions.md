@@ -45,6 +45,34 @@ manuals/<manual-id>/
   keywords live in INDEX. `tools/build.py relink` writes it once every topic of the part is
   built, and links the part's heading in INDEX to it.
 
+### Manuals without section numbers
+
+A manual whose table of contents lists parts and chapters without numbers follows the same tree
+with these differences:
+
+```
+manuals/<manual-id>/
+  2-quick-reference/               part: a running number (folder order only) + slug
+    README.md                      the part's chapters
+    getting-in.md                  a chapter: one file
+  3-controls/
+    vehicle-cockpit.md
+    opening-and-closing/           a long chapter that divides well: a folder
+      README.md                    the chapter's topics
+      vehicle-key.md               one file per topic
+```
+
+- A chapter is one file by default. A long chapter becomes a folder when its content divides
+  into sub-chapters that make sense on their own, following the manual's own headings. Length
+  is only a hint to look at it (around 24,000 characters, some 6,000 tokens): when the content
+  does not divide naturally, the chapter stays one file, however long.
+- `INDEX.md` lists what the table of contents lists: parts and chapters. The topics of a
+  chapter split into a folder are listed only in that chapter's `README.md`; its INDEX entry
+  links there and carries the keywords of all its topics.
+- A part whose only chapter has the part's own title holds that chapter's topics directly.
+- Part numbers that are not printed appear in folder names only. Front matter has `part:` and,
+  in a split chapter, `section:` with the chapter title.
+
 ## Topic file
 
 Order: YAML front matter, top navigation, body, bottom navigation.
@@ -96,6 +124,8 @@ and a breadcrumb without a chapter page: `📚 [Index](../INDEX.md) › Front ma
 | `●` bullet | `- ` list item |
 | Grey step numbers `1`, `2` | ordered list |
 | `▶ Type A` | bold line `**Type A**` |
+| Bold callout number of a figure legend (`1` Light switch) | list item `- **1** Light switch`, so the number stays as printed |
+| Page reference printed as `see page 8` or `Memory function 115` | `see [page 8](…#page-8)`, `[115](…#page-115)` |
 | Boxed letter `A` (figure callout, legend) | `` `A` `` |
 | Footnote marks `*1`, `*` | kept literally where printed, escaped as `\*1` |
 | Cross reference `(→P.162)` | text kept, page linked: `(→[P.162](../../3-…/head-restraints.md#page-162))` |
@@ -151,7 +181,8 @@ without a letter (a second bold line under the same letter) is a list item witho
 pages that repeat the same declaration in several languages keep only the unique English
 content. The pages left out are listed in a note at the top of the file and in the front
 matter as `omitted_pages: "551–558, 614"`, so `build.py check` expects no anchor for them and
-still counts them as the topic's pages.
+still counts them as the topic's pages. Pages kept but with some text left out keep their
+anchors and are listed as `omitted_text: "410–413"`.
 
 ## WARNING and NOTICE boxes
 
@@ -163,6 +194,7 @@ still counts them as the topic's pages.
 > - Ensure that all passengers wear a seat belt.
 ```
 
+- Printed DANGER → `[!CAUTION]`, like WARNING.
 - Printed WARNING (death or injury) → `[!CAUTION]`; printed NOTICE (damage) → `[!WARNING]`.
 - The printed label stays as the first bold line, so the original wording survives.
 

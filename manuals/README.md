@@ -6,6 +6,8 @@ Official owner's manuals, one folder per edition. Each one opens at its `INDEX.m
 
 | Brand / model | Body and powertrain | Region | Publication |
 |---|---|---|---|
+| **BMW** | | | |
+| ↳ [4 Series Gran Coupé (G26), after the facelift, 2024+](bmw-4-series-gran-coupe-01405b8f5c5-en/INDEX.md) | Gran Coupé; petrol (420i, 430i, M440i) and diesel (420d, 430d), 48V mild hybrid | EU/AU | 01405B8F5C5, 2026 |
 | **Toyota** | | | |
 | ↳ [Corolla E210 (E21), after the facelift, 2023+](toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md) | Hatchback and Touring Sports, hybrid (HEV) | EU | PZ49X-12T06-EN, 2024 |
 

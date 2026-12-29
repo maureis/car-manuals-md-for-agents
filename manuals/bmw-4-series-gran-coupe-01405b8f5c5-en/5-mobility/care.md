@@ -1,0 +1,332 @@
+---
+title: "Care"
+part: "Mobility"
+pages: [387, 393]
+---
+
+📚 [Index](../INDEX.md) › [Mobility](README.md) · pages 387–393
+
+| ⬅️ Previous | Next ➡️ |
+|:---|---:|
+| [Help in case of a breakdown](help-in-case-of-a-breakdown.md) | [Technical data](../6-reference/technical-data.md) |
+
+<a id="page-387"></a>
+
+# Care
+
+## Vehicle equipment
+
+This chapter describes equipment, systems and functions which are offered or may be offered in future on a model-specific basis, even if they are not included in the vehicle in question.
+
+For further information:
+
+Vehicle equipment, see [page 8](../1-notes/vehicle-equipment.md#page-8).
+
+## Washing the vehicle
+
+### General
+
+Regularly remove by hand any foreign objects, for example, leaves or snow, in the area below the windscreen or from the air inlets in the front of the vehicle.
+
+Wash the vehicle frequently, especially in winter. Heavy soiling and road salt can cause damage to the vehicle.
+
+For further information:
+
+Windscreen wipers fold-out position, see [page 176](../3-controls/light-and-vision.md#page-176).
+
+### Safety information
+
+> [!CAUTION]
+> **WARNING**
+>
+> During vehicle operation, high temperatures may occur under the vehicle body, for example, due to the exhaust system, brakes or cooler. Contact with hot components can lead to burns. There is a danger of injury. Do not touch hot components. Do not work in the vicinity of hot components until they have cooled down.
+
+> [!WARNING]
+> **NOTICE**
+>
+> Damages may occur if the fuel filler flap is open while washing. There is a risk of material damage. Close the fuel filler flap before washing. Remove any dirt behind the fuel filler flap with a cloth.
+
+### High-pressure cleaners
+
+#### Safety information
+
+> [!WARNING]
+> **NOTICE**
+>
+> When cleaning with high-pressure cleaners, excessive pressure, excessive temperatures or an insufficient distance can damage various components. There is a risk of material damage. Pay attention to a sufficient distance. Do not spray continuously on one spot. Comply with the operating instructions for the high-pressure cleaner.
+
+#### Distances and temperature
+
+Pay attention to the specified temperatures and distances when cleaning with a steam-jet cleaner or high-pressure cleaner.
+
+Maximum temperature: 60 °C, 140 °F.
+
+Minimum distance to the glass sunroof: 80 cm, approx. 31.5 in.
+
+Minimum distance of 30 cm, approx. 12 in from the following components:
+
+<a id="page-388"></a>
+
+- Sensors.
+- Cameras.
+- Seals.
+- Lights.
+- Air inlets at the front of the vehicle.
+- Cables.
+- Plug connections.
+
+### Automatic car washes or conveyor car washes
+
+#### Safety information
+
+> [!WARNING]
+> **NOTICE**
+>
+> If high-pressure washers are used, water may penetrate the area around the window glass. There is a risk of material damage. Do not drive through high-pressure washers.
+
+> [!WARNING]
+> **NOTICE**
+>
+> The vehicle can be damaged if automatic car washes are used incorrectly. There is a risk of material damage. Observe the following notes:
+>
+> - Textile car washes or systems using soft brushes are preferable, to avoid damage to the paintwork.
+> - Observe the appropriate vehicle dimensions for the conveyor car wash or car wash.
+> - Do not drive into delete car washes or washing bays with guide rails higher than 10 cm, approx. 4 in, to avoid damage to the body.
+> - Note the maximum tyre width of the guide rail to avoid damage to tyres and rims.
+> - Fold in the exterior mirrors to avoid damaging them.
+> - Deactivate the windscreen wipers and the rain sensor (if fitted) to avoid damage to the wiper system.
+> - Remove any removable add-on parts, for example, aerials.
+
+#### Entering a car wash
+
+> [!WARNING]
+> **NOTICE**
+>
+> The selector lever position P is automatically engaged when standby state is switched off. The wheels are locked. There is a risk of material damage. Do not switch off standby state if the vehicle is to roll, for example in conveyor car washes.
+
+The vehicle must be able to roll freely while in the conveyor car wash.
+
+Some conveyor car washes require you to leave the vehicle. It is not possible to lock the vehicle from the outside in selector lever position N. If an attempt is made to lock the vehicle, a signal sounds.
+
+For further information:
+
+Roll or push the vehicle, see [page 133](../3-controls/driving/automatic-transmission.md#page-133).
+
+#### Exiting from a conveyor car wash
+
+Make sure that the vehicle key is in the vehicle.
+
+Switch on drive-ready state.
+
+For further information:
+
+Drive-ready state, see [page 47](../3-controls/vehicle-operating-condition.md#page-47).
+
+### Lights
+
+Do not rub wet lights dry, and do not use abrasive, alcohol-based, or corrosive cleaning agents.
+
+Soak impurities, for example insect residues, with shampoo and wash off with water.
+
+Remove ice with a de-icer spray; do not use an ice scraper.
+
+### After vehicle wash
+
+After the vehicle wash, apply the brakes to dry them, otherwise the braking effect may be temporarily reduced. The heat generated by braking dries the brake discs and brake pads and protects them against corrosion.
+
+<a id="page-389"></a>
+
+Completely remove residues on the windscreens to avoid affecting visibility due to smearing and to reduce wiping noise and wiper blade wear.
+
+## Vehicle care
+
+### Care products
+
+#### General
+
+The manufacturer recommends using care and cleaning products from BMW. Suitable care products are available from an authorised Service Partner or another qualified Service Partner or a specialist workshop.
+
+#### Safety information
+
+> [!CAUTION]
+> **WARNING**
+>
+> Cleaning agents can contain hazardous substances or pose a health risk. There is a danger of injury and material damage. When cleaning the interior, open the doors or windows. Only use products intended for cleaning the respective component. Observe the notes on the packaging.
+
+### Vehicle paintwork
+
+#### General
+
+Regular care promotes driving safety and preserves your vehicle's value. Environmental effects in areas with high air pollution or natural contaminants, for example tree resin or pollen, may affect the vehicle paintwork. Take such factors into consideration when deciding on the frequency and scope of vehicle care measures.
+
+Immediately remove aggressive substances, for example spilled fuel, oil, grease, or bird droppings, to prevent the paintwork from being damaged and discoloured.
+
+#### Matt paintwork
+
+Only use cleaning and care products that are suitable for vehicles with matt paintwork.
+
+#### Film wraps
+
+Only use cleaning and care products that are suitable for vehicles with film wraps.
+
+### Leather care
+
+Remove dust from the leather at regular intervals with a cloth or vacuum cleaner.
+
+Dust and road dirt will otherwise become worked into pores and folds, resulting in considerable abrasion and causing the leather surface to become prematurely brittle.
+
+To protect against discolouration, for example from clothing, clean and care for the leather approx. every two months.
+
+Clean light-coloured leather more frequently as it has the tendency to soil faster.
+
+Use leather cleaner, otherwise dirt and grease will attack the protective coating of the leather.
+
+Immediately remove aggressive substances, such as sunscreen, to prevent the leather from being altered or discoloured.
+
+### Synthetic leather care
+
+Clean the synthetic leather regularly with a damp microfibre cloth or vacuum cleaner.
+
+Dust and road dirt will otherwise become worked into pores and folds, resulting in considerable abrasion and causing the surface to become prematurely brittle.
+
+In case of major contaminations, use a moist soft sponge or microfibre cloth with suitable interior cleaners.
+
+Immediately remove aggressive substances, for example sunscreen, to prevent the synthetic leather from being altered or discoloured.
+
+<a id="page-390"></a>
+
+### Fabric care
+
+#### General
+
+In case of major contaminations, such as beverage stains, use a moist soft sponge or microfibre cloth with suitable interior cleaners.
+
+Immediately remove aggressive substances, such as sunscreen, to prevent the fabric from being altered or discoloured.
+
+#### Safety information
+
+> [!WARNING]
+> **NOTICE**
+>
+> Open hook and loop fasteners, zip fasteners or applications, for example, rivets, on clothing can damage the seat covers and other fabric and leather covers in the vehicle. There is a risk of material damage. Make sure that fasteners are closed.
+
+#### Care of upholstery fabrics
+
+Vacuum regularly with a vacuum cleaner.
+
+Clean extensively down to the seams. Avoid rubbing vigorously.
+
+#### Textile care
+
+Use a microfibre cloth for cleaning minor contamination.
+
+Dampen the cloth with water.
+
+#### Alcantara
+
+Use a microfibre cloth moistened with water for cleaning minor contamination. Avoid rubbing vigorously.
+
+### Care of special parts
+
+#### Displays, operating elements and protective glass of the Head-up Display
+
+> [!WARNING]
+> **NOTICE**
+>
+> The surfaces can be damaged by improper cleaning, e.g. with chemical cleaners, moisture or liquids of all kinds. There is a risk of material damage.
+>
+> - Avoid applying excessive pressure, and do not use abrasive materials.
+> - Use a dry, clean anti-static microfibre cloth for cleaning displays.
+> - Clean the operating elements and, depending on the equipment, clean the protective glass of the Head-up Display using a damp microfibre cloth and commercially available dish-washing soap.
+
+#### Light alloy wheels
+
+When cleaning the wheels while they are installed on the vehicle, only use neutral rim cleaner with a pH value between 5 and 9.\
+Do not use abrasive cleaners or high-pressure cleaners above 60 °C, 140 °F. Observe the manufacturer's instructions.
+
+Aggressive, acidic or alkaline cleaning agents can damage the surface of the wheel rims and the protective layer of adjacent components, for example, the brakes.
+
+After cleaning, apply the brakes to dry them. The heat generated by braking dries the brake discs and brake pads and protects them against corrosion.
+
+#### Chrome-like surfaces
+
+Carefully clean chrome-like surfaces with plenty of water and a shampoo additive if necessary, for example, after exposure to road salt.
+
+<a id="page-391"></a>
+
+#### Rubber parts
+
+The surfaces of rubber parts can be contaminated or lose their shine due to environmental influences. Only use water and suitable care products for cleaning.
+
+Rubber parts subjected to high wear and tear should be treated regularly with rubber care products. Do not use silicone-based care products for treating rubber seals, otherwise these could be damaged and become a source of noise.
+
+#### Wiper blades
+
+The wiper blades are cleaned by using the window washer system.
+
+Avoid additional manual cleaning of the wiper blades to prevent a reduction in wipe quality.
+
+#### Side windows
+
+If noises occur when opening and closing the side windows, for example, squeaking, clean the side windows on the inside and outside once with a damp cloth and commercially available washing-up liquid. Then open and close the slightly coated side windows once.
+
+#### Fine wood parts
+
+Clean fine wood trim and fine wood parts with a damp cloth. Then dry with a soft cloth.
+
+#### Plastic parts
+
+> [!WARNING]
+> **NOTICE**
+>
+> Cleaning agents containing alcohol or solvents, for example nitro thinners, cold cleaners, fuel or similar, can damage plastic parts. There is a risk of material damage. Clean with a microfibre cloth. Lightly moisten the cloth with water if necessary.
+
+When cleaning plastic parts, ensure that textile components, for example, the headliner, are not soaked.
+
+#### Carbon parts
+
+For easy cleaning of carbon parts, remove everyday soiling with a microfibre cloth, water and silicone-free cleaner.
+
+Harsh, acidic or alkaline cleaning agents can alter the surface.
+
+If necessary, have the carbon parts disassembled by an authorised Service Partner or another qualified Service Partner or a specialist workshop.
+
+#### Seat belts
+
+> [!CAUTION]
+> **WARNING**
+>
+> Chemical cleaners can destroy the fabric of the seat belts, causing the seat belts to become ineffective and unable to protect occupants. There is a danger of injury and danger to life. Only use a mild soap and water solution for cleaning the seat belts.
+
+Dirt on the seat belt straps can interfere with the action of the reel and is a safety hazard.
+
+Only clean the seat belt straps with a mild soap solution while still fitted to the vehicle.
+
+Do not allow seat belts to retract until they are dry.
+
+#### Carpets and floor mats
+
+<a id="page-392"></a>
+
+> [!CAUTION]
+> **WARNING**
+>
+> Objects in the driver's footwell can restrict the pedal travel or block a pedal that has been pressed. There is a risk of accident, danger of injury and danger of material damage.
+>
+> - Ensure that items in the vehicle are stowed securely and cannot get into the driver's footwell.
+> - Use floor mats and carpets that are suitable for the vehicle and can be securely fastened to the floor.
+> - Do not use loose floor mats and carpets, and do not place several floor mats and carpets on top of one another.
+> - Make sure that there is sufficient space for the pedals.
+> - Ensure that floor mats and carpets are securely reattached after removal, for example, for cleaning.
+
+Floor mats can be removed from the vehicle to enable the interior to be cleaned more thoroughly.
+
+In the event of heavy soiling, clean floor carpets using a microfibre cloth and water or textile cleaner. Rub back and forth in the direction of travel to prevent matting.
+
+<a id="page-393"></a>
+
+---
+
+| ⬅️ Previous | ⬆️ Top | Next ➡️ |
+|:---|:---:|---:|
+| [Help in case of a breakdown](help-in-case-of-a-breakdown.md) | [Top](#care) | [Technical data](../6-reference/technical-data.md) |

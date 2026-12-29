@@ -30,6 +30,12 @@ chapter ends up on the review page.
      as the optional second, e.g. `"page (\\d{1,4})((?:\\s*,\\s*\\d{1,4})*)"`. Without it the
      Toyota form "→P.200" is assumed. The reader turns references into links with its own
      patterns (`BARE_XREF` and the arrow form in `tools/kb/render.py`): adapt both together.
+   - optional `manual.json` settings: `"links": "pdf"` when every page reference is a link in
+     the PDF and the Markdown was made with those destinations (`relink` keeps each link's file,
+     `check` counts links); `"body": [top, bottom]`, the height range of the text between
+     running header and footer, makes `check` compare every printed line with the Markdown (for
+     manuals whose chapters start on a page of their own); `"last_page"` for a manual without
+     part title pages. Sections without a `num` are chapters without numbers (see conventions).
    Keep the existing manual working: its pinned tests in `tools/tests/` must stay green, and
    a layout difference becomes a setting or a detected case, not a replaced rule. Add pinned
    tests for the new manual's pages the same way.

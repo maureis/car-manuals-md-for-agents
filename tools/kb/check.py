@@ -39,9 +39,9 @@ def _norm(s):
     return re.sub(r"[^a-z0-9]+", "", s.lower())
 
 
-def omitted_pages(text):
+def omitted_pages(text, key="omitted_pages"):
     """Pages listed in a topic's front matter as left out: omitted_pages: "551–558, 614"."""
-    m = re.search(r'^omitted_pages: "([^"]*)"', text, re.M)
+    m = re.search(rf'^{key}: "([^"]*)"', text, re.M)
     out = set()
     for a, b in re.findall(r"(\d+)(?:\s*[–-]\s*(\d+))?", m[1] if m else ""):
         out |= set(range(int(a), int(b or a) + 1))
@@ -64,6 +64,51 @@ def _counted_links(line, xref=re.compile(TOYOTA_XREF)):
             n += 1
         prev_end = m.end()
     return n
+
+
+def _printed_lines(manual, doc, root, topics, issues, stats):
+    """Every printed line of a built chapter is in its files, and nothing else is.
+
+    Compared as letters and digits only, so wrapping, hyphens and markup do not count. Needs
+    chapters that start on a page of their own, and manual.json "body": the height range of the
+    text between running header and footer. Pages under "omitted_text" are not compared."""
+    top, bottom = manual["body"]
+    letters = lambda s: re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s))
+    chapters = [(p, s) for p in manual["parts"] for s in p["sections"]]
+    for i, (p, s) in enumerate(chapters):
+        folder = root / p["slug"] / (s["slug"] or "")
+        files = [folder / f'{t["slug"]}.md' for t in s["topics"]]
+        if not all(f in topics for f in files) or any(omitted_pages(topics[f]) for f in files):
+            continue
+        last = chapters[i + 1][1]["page"] - 1 if i + 1 < len(chapters) else manual["last_page"]
+        md = ""
+        for f in files:
+            body = topics[f]
+            body = body[re.search(r'^<a id="page-', body, re.M).start(): body.rindex("\n---\n")]
+            body = re.sub(r"!\[[^\]]*\]\([^)]*\)|^> \[!\w+\]$", "", body, flags=re.M)
+            body = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", body)
+            md += re.sub(r"<[^>]+>", "", body)
+        printed = sum(len(doc[p - 1].get_links()) for p in range(s["page"], last + 1))
+        linked = sum(len(re.findall(r"#page-\d+", topics[f])) for f in files)
+        if printed != linked:
+            issues["chapter with other links than printed"].append((s["title"], printed, linked))
+        partly = set().union(*(omitted_pages(topics[f], "omitted_text") for f in files))
+        md, size, title = letters(md), 0, letters(s["title"])
+        for page in range(s["page"], last + 1):
+            for b in doc[page - 1].get_text("dict")["blocks"]:
+                for ln in b.get("lines", []):
+                    if not top < ln["bbox"][1] < bottom:
+                        continue
+                    line = letters("".join(x["text"] for x in ln["spans"]))
+                    if s.get("split") and page == s["page"] and line and title.startswith(line):
+                        title = title[len(line):]  # the title of a split chapter heads its README
+                        continue
+                    size += len(line)
+                    stats["printed lines compared"] += 1
+                    if line not in md and page not in partly:
+                        issues["printed line not in the Markdown"].append((s["title"], page, "".join(x["text"] for x in ln["spans"])))
+        if size != len(md) and not partly:
+            issues["chapter text longer or shorter than printed"].append((s["title"], f"{len(md) - size:+d} characters"))
 
 
 def run(manual, doc, root):
@@ -196,14 +241,25 @@ def run(manual, doc, root):
     def needs_link(x):
         return int(x[1]) not in unlinkable
 
+    # every page reference is a PDF link: those are counted instead of a printed pattern
+    exact = manual.get("links") == "pdf"
     xref = re.compile(manual.get("xref", TOYOTA_XREF))
     printed, linked = Counter(), Counter()
+    # anchors on consecutive lines: a block running over several pages stands after all of them
+    run_of = {}
+    for t in topics.values():
+        for m in re.finditer(r'(?:^<a id="page-\d+"></a>\n){2,}', t, re.M):
+            ps = [int(x) for x in re.findall(r"page-(\d+)", m[0])]
+            run_of |= {p: run_of.get(ps[0], ps[0]) for p in ps}
     for f, t in topics.items():
         cur = rng[f][0]
         for ln in t.splitlines():
             m = ANCHOR_LINE.fullmatch(ln)
             if m:
                 cur = int(m[1])
+                continue
+            if exact:
+                linked[run_of.get(cur, cur)] += len(re.findall(r"#page-\d+", ln))
                 continue
             linked[cur] += _counted_links(ln, xref)
             bare = re.sub(r"\[[^\]]*\]\([^)]*\)|<a [^>]*>[^<]*</a>", "", ln)
@@ -212,11 +268,16 @@ def run(manual, doc, root):
                     issues["printed cross-reference without a link"].append((rel(f), cur, x[0]))
     if rng:
         for p in range(first, last + 1):
+            if exact:
+                printed[run_of.get(p, p)] += len(doc[p - 1].get_links()) if p in covered else 0
+                continue
             for x in xref.finditer(page_words(p)):
                 if needs_link(x):
                     printed[p] += 1 + len(re.findall(r"\d+", x[2] or ""))
         carry = 0
         for p in range(first, last + 1):
+            if exact:
+                break  # compared per chapter (_printed_lines): lists run over several pages
             before, carry = carry, carry + printed[p] - linked[p]
             if carry and before and abs(carry) >= abs(before):
                 issues["pages where printed cross-references and links differ"].append(((p - 1, p), carry))
@@ -224,6 +285,9 @@ def run(manual, doc, root):
         if carry:
             issues["pages where printed cross-references and links differ"].append((last, carry))
         stats["printed cross-references"] = sum(printed.values())
+
+    if "body" in manual:
+        _printed_lines(manual, doc, root, topics, issues, stats)
 
     # figures: each file used, under its page's anchor
     used = Counter()
@@ -240,7 +304,7 @@ def run(manual, doc, root):
                     issues["figure file missing"].append((rel(f), im[1]))
                 used[dest] += 1
                 pm = re.search(r"(?:^|/)p(\d+)-\d+", str(dest))
-                if pm and (cur is None or not cur - 1 <= int(pm[1]) <= cur):
+                if pm and (cur is None or not run_of.get(cur, cur) - 1 <= int(pm[1]) <= cur):
                     issues["figure not under its page anchor"].append((rel(f), cur, dest.name))
     for fig in sorted(root.rglob("figures/*.webp")):
         if fig not in used:
@@ -250,7 +314,25 @@ def run(manual, doc, root):
     # INDEX and part README page ranges
     span = lambda a, b: f"p. {a}" if a == b else f"pp. {a}–{b}"
     index = text.get(root / "INDEX.md", "")
+    # topics of a chapter split into files are listed in the chapter's README, and the chapter in INDEX
+    listed = {}
+    for p in manual["parts"]:
+        for s in p["sections"]:
+            if s.get("split"):
+                folder = root / p["slug"] / (s["slug"] or "")
+                files = [folder / f'{t["slug"]}.md' for t in s["topics"]]
+                if not any(f in rng for f in files):
+                    continue
+                listed |= {f: folder / "README.md" for f in files}
+                a, b = min(rng[f][0] for f in files if f in rng), max(rng[f][1] for f in files if f in rng)
+                m = re.search(re.escape(rel(folder / "README.md")) + r"\), (pp?\. [\d–]+)", index)
+                if not m or m[1] != span(a, b):
+                    issues["chapter missing from INDEX or with other pages"].append((rel(folder), span(a, b)))
     for f in topics:
+        if f in listed:
+            if f"({f.name})" not in text.get(listed[f], ""):
+                issues["topic missing from its chapter's README"].append(rel(f))
+            continue
         m = re.search(re.escape(rel(f)) + r"\), (pp?\. [\d–]+)", index)
         if not m:
             issues["topic missing from INDEX"].append(rel(f))
@@ -265,7 +347,7 @@ def run(manual, doc, root):
                 issues["README page range"].append((rel(f), m[1], m[2], span(*rng[d])))
 
     # topics against manual.json (front and back matter entries sit directly in their folder)
-    expected = [(root / p["slug"] / s["slug"] / f'{t["slug"]}.md', t)
+    expected = [(root / p["slug"] / (s["slug"] or "") / f'{t["slug"]}.md', t)
                 for p in manual["parts"] for s in p["sections"] for t in s["topics"]]
     for kind in ("front", "back"):
         expected += [(root / f"{kind}-matter" / f'{t["slug"]}.md', t) for t in manual.get(kind, [])]
