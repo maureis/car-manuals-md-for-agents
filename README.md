@@ -8,9 +8,10 @@ Brand-agnostic, and not limited to official owner's manuals:
 - `supplements/`: other documents about a vehicle, such as repair guides, manufacturer service
   bulletins and recall notices, one folder per document.
 
-| Manual | Status |
-|---|---|
-| [Toyota Corolla HEV HB-TS, PZ49X-12T06-EN](manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md) | parts 1–8 complete (front and back matter not built) |
+| Brand / model | Body and powertrain | Publication |
+|---|---|---|
+| **Toyota** | | |
+| ↳ [Corolla E210 (E21), after the facelift, 2023+](manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md) | Hatchback and Touring Sports, hybrid (HEV) | PZ49X-12T06-EN, 2024 |
 
 ## Contributing
 

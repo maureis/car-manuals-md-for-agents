@@ -1,7 +1,7 @@
 """Car manuals for agents (in Markdown): builder.
 
   build.py init    <pdf> <manual-id> --toc 2-5 [--model ...]         write manual.json from the TOC
-  build.py chapter <pdf> <manual-id> <part>  [--force]                draft one part (chapter)
+  build.py chapter <pdf> <manual-id> <part>  [--force]                draft one part (or front / back)
   build.py rename  <manual-id> <figure> <description> [--alt TEXT]    give a figure a descriptive name
   build.py relink  <pdf> <manual-id>                                  rewrite navigation and page links in place
   build.py show    <pdf> <manual-id> <page> [<page> ...]                render pages, print their Markdown
@@ -40,13 +40,44 @@ def load_manual(manual_id):
     return json.loads((manual_dir(manual_id) / "manual.json").read_text())
 
 
+MATTER = {"front": "Front matter", "back": "Back matter"}
+
+
+def matter_part(manual, kind):
+    """The front or back matter as a part without sections: its entries live directly in
+    front-matter/ or back-matter/ (docs/conventions.md, "Manual folder")."""
+    return {
+        "num": kind,
+        "title": MATTER[kind],
+        "slug": f"{kind}-matter",
+        "matter": True,
+        "sections": [{"num": None, "title": None, "slug": None, "topics": manual.get(kind, [])}],
+    }
+
+
+def all_entries(manual):
+    """[(part, section, topic)] in manual order: front matter, parts, back matter, including
+    entries marked "omit" (left out of the repository on purpose, e.g. the alphabetical index)."""
+    parts = [matter_part(manual, "front")] + manual["parts"] + [matter_part(manual, "back")]
+    return [(p, s, t) for p in parts for s in p["sections"] for t in s["topics"]]
+
+
 def topics_in_order(manual):
-    """[(part, section, topic)] in manual order."""
-    return [(p, s, t) for p in manual["parts"] for s in p["sections"] for t in s["topics"]]
+    """[(part, section, topic)] in manual order, without omitted entries."""
+    return [o for o in all_entries(manual) if not o[2].get("omit")]
 
 
 def topic_path(part, section, topic):
+    if part.get("matter"):
+        return f'{part["slug"]}/{topic["slug"]}.md'
     return f'{part["slug"]}/{section["slug"]}/{topic["slug"]}.md'
+
+
+def find_part(manual, num):
+    """A part by its number, or the front/back matter by "front"/"back"."""
+    if num in MATTER:
+        return matter_part(manual, num)
+    return next(p for p in manual["parts"] if p["num"] == int(num))
 
 
 def page_links(manual, doc=None):
@@ -54,14 +85,18 @@ def page_links(manual, doc=None):
     relink picks among the topics sharing a page with kb.linktarget).
 
     A page where one topic ends and the next begins links to the ending topic, unless the
-    new topic's title opens the page (checked in the PDF when doc is given).
+    new topic's title opens the page (checked in the PDF when doc is given). Pages of an
+    omitted entry get no target.
     """
-    order = topics_in_order(manual)
+    entries = all_entries(manual)
     links = {}
-    for i, (p, s, t) in enumerate(order):
-        end = order[i + 1][2]["page"] if i + 1 < len(order) else manual["page_count"] + 1
+    for i, (p, s, t) in enumerate(entries):
+        if t.get("omit"):
+            continue
+        end = entries[i + 1][2]["page"] if i + 1 < len(entries) else manual["page_count"] + 1
         for page in range(t["page"], max(end, t["page"] + 1)):
             links[page] = (topic_path(p, s, t), t["title"])
+    order = topics_in_order(manual)
     for i, (p, s, t) in enumerate(order):
         if i and order[i - 1][2]["page"] < t["page"] and doc is not None and not _title_opens_page(doc, t["page"]):
             links[t["page"]] = (topic_path(*order[i - 1]), order[i - 1][2]["title"])
@@ -115,6 +150,24 @@ def is_contents_page(doc, pno):
     return len(re.findall(r"\.{4,}\s*\d{1,3}\s*$", doc[pno - 1].get_text(), re.M)) >= 3
 
 
+def matter_pages(manual, kind, doc=None):
+    """Content pages of the front or back matter.
+
+    Front: its first entry .. the page before part 1's title page. Back: its first entry ..
+    the page before the first omitted entry (or the last page).
+    """
+    entries = manual.get(kind, [])
+    first = entries[0]["page"]
+    if kind == "front":
+        last = manual["parts"][0]["sections"][0]["topics"][0]["page"] - 2
+        while doc is not None and last > first and is_contents_page(doc, last):
+            last -= 1
+    else:
+        omitted = [e["page"] for e in entries if e.get("omit")]
+        last = omitted[0] - 1 if omitted else manual["page_count"]
+    return first, last
+
+
 def part_pages(manual, num, doc=None):
     """Content pages of a part: first topic page .. the page before the next part's title page.
 
@@ -124,8 +177,10 @@ def part_pages(manual, num, doc=None):
     After the last part, the back matter may open with its own title page listing its entries
     (p. 531 "Index"); given the document, that page is left out too.
     """
+    if num in MATTER:
+        return matter_pages(manual, num, doc)
     parts = manual["parts"]
-    idx = next(i for i, p in enumerate(parts) if p["num"] == num)
+    idx = next(i for i, p in enumerate(parts) if p["num"] == int(num))
     first = parts[idx]["sections"][0]["topics"][0]["page"]
     if idx + 1 < len(parts):
         last = parts[idx + 1]["sections"][0]["topics"][0]["page"] - 2
@@ -139,9 +194,13 @@ def part_pages(manual, num, doc=None):
 
 
 def is_back_title_page(page, back):
-    """True when the page lists the back matter entries with their page numbers."""
-    text = re.sub(r"\s+", " ", page.get_text())
-    return all(str(b["page"]) in text and b["title"].split()[0] in text for b in back)
+    """True when the page is a contents list (dot leaders) that names the first back matter entry
+    with its page. Entries the table of contents does not list (certification pages added to
+    manual.json by hand) are not on it."""
+    raw = page.get_text()
+    text = re.sub(r"\s+", " ", raw)
+    first = back[0]
+    return bool(re.search(r"\.{4,}", raw)) and str(first["page"]) in text and first["title"].split()[0] in text
 
 
 def nav(order, i):
@@ -162,11 +221,14 @@ def nav_blocks(order, idx, pages, top):
     p, s, _ = order[idx]
     prev, nxt = nav(order, idx)
     span = f"page {pages[0]}" if pages[0] == pages[-1] else f"pages {pages[0]}–{pages[-1]}"
-    head = (
-        f"📚 [Index](../../INDEX.md) › [{p['num']} {p['title']}](../README.md) › "
-        f"[{s['num']}. {s['title']}](../README.md#{s['slug']}) · {span}\n\n"
-        f"| ⬅️ Previous | Next ➡️ |\n|:---|---:|\n| {prev} | {nxt} |"
-    )
+    if p.get("matter"):  # no chapter page: the breadcrumb names the matter without a link
+        crumb = f"📚 [Index](../INDEX.md) › {p['title']}"
+    else:
+        crumb = (
+            f"📚 [Index](../../INDEX.md) › [{p['num']} {p['title']}](../README.md) › "
+            f"[{s['num']}. {s['title']}](../README.md#{s['slug']})"
+        )
+    head = f"{crumb} · {span}\n\n| ⬅️ Previous | Next ➡️ |\n|:---|---:|\n| {prev} | {nxt} |"
     foot = f"---\n\n| ⬅️ Previous | ⬆️ Top | Next ➡️ |\n|:---|:---:|---:|\n| {prev} | [Top](#{top}) | {nxt} |\n"
     return head, foot
 
@@ -253,14 +315,15 @@ def render_topic(manual, order, idx, items, figure_name, links):
     top = render.heading_anchor(title_line[2:].replace("\\", ""))
     head, foot = nav_blocks(order, idx, pages, top)
     figs = list(dict.fromkeys(r.used_figures))
-    front = [
-        "---",
-        f"title: {json.dumps(t['title'], ensure_ascii=False)}",
-        f"part: {json.dumps(str(p['num']) + ' ' + p['title'], ensure_ascii=False)}",
-        f"section: {json.dumps(s['num'] + '. ' + s['title'], ensure_ascii=False)}",
-        f"pages: [{pages[0]}, {pages[-1]}]",
-        "---",
-    ]
+    front = ["---", f"title: {json.dumps(t['title'], ensure_ascii=False)}"]
+    if p.get("matter"):
+        front.append(f"part: {json.dumps(p['title'])}")
+    else:
+        front += [
+            f"part: {json.dumps(str(p['num']) + ' ' + p['title'], ensure_ascii=False)}",
+            f"section: {json.dumps(s['num'] + '. ' + s['title'], ensure_ascii=False)}",
+        ]
+    front += [f"pages: [{pages[0]}, {pages[-1]}]", "---"]
     doc = "\n".join(front) + "\n\n" + head + "\n\n" + body + "\n\n" + foot
     return path, doc, figs
 
@@ -271,7 +334,8 @@ def cmd_chapter(args):
     root = manual_dir(args.manual_id)
     first, last = part_pages(manual, args.part, doc)
     order = topics_in_order(manual)
-    mine = [(i, o) for i, o in enumerate(order) if o[0]["num"] == args.part]
+    slug = find_part(manual, args.part)["slug"]
+    mine = [(i, o) for i, o in enumerate(order) if o[0]["slug"] == slug]
     flow, infos = build_flow(doc, first, last)
     split = split_topics(flow, [o for _, o in mine])
 
@@ -419,7 +483,7 @@ def relink(manual, doc, root):
             continue
         text = f.read_text()
         here = os.path.dirname(path)
-        line, previous = "", ""
+        line, previous, parent = "", "", ""
 
         def target(page, pos):
             page = int(page)
@@ -429,7 +493,8 @@ def relink(manual, doc, root):
             dest = dest[0]
             cands = topics_on(page)
             if len(cands) > 1:  # a page shared by topics: the one the words before the link mean
-                dest = linktarget.choose(linktarget.context(line, pos, previous), cands, dest)
+                nested = parent if re.match(r"(> ?)*\s+[-*] ", line) else ""
+                dest = linktarget.choose(linktarget.context(line, pos, previous), cands, dest, nested)
             return os.path.relpath(dest, here), not has_anchor(dest, page)
 
         def md_link(m):
@@ -462,6 +527,10 @@ def relink(manual, doc, root):
             out.append(HTML_PAGE_LINK.sub(html_link, line))
             if out[-1].strip(" >"):
                 previous = out[-1]
+            if re.match(r"(> ?)*[-*] ", out[-1]):
+                parent = out[-1]  # the item that indented items below belong to
+            elif out[-1].strip(" >") and not out[-1].startswith((" ", "\t")):
+                parent = ""
         body = "\n".join(out)
         pages = [int(x) for x in re.search(r"^pages: \[(\d+), (\d+)\]", text, re.M).groups()]
         top = re.search(r"\[Top\]\(#([^)]+)\)", text[foot_start:])[1]
@@ -529,7 +598,7 @@ def main():
     c = sub.add_parser("chapter")
     c.add_argument("pdf")
     c.add_argument("manual_id")
-    c.add_argument("part", type=int)
+    c.add_argument("part", help="part number, or front / back for the front or back matter")
     c.add_argument("--force", action="store_true")
     c.set_defaults(fn=cmd_chapter)
     r = sub.add_parser("rename")
@@ -554,7 +623,7 @@ def main():
     v = sub.add_parser("review")
     v.add_argument("pdf")
     v.add_argument("manual_id")
-    v.add_argument("part", type=int)
+    v.add_argument("part", help="part number, or front / back")
     v.set_defaults(fn=lambda a: __import__("kb.review", fromlist=["x"]).build(a, sys.modules[__name__]))
     args = ap.parse_args()
     args.fn(args)

@@ -24,8 +24,9 @@ IMG = re.compile(r'(?:!\[[^\]]*\]\(|<img src=")([^)"]+\.webp)')
 
 
 def _heading_id(text):
-    """GitHub-style id of a heading."""
-    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    """GitHub-style id of a heading (an icon at its start adds nothing: GitHub drops images)."""
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
     return re.sub(r"[^\w\- ]", "", text.lower().strip()).replace(" ", "-")
 
 
@@ -36,6 +37,33 @@ def _norm(s):
     s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
     s = re.sub(r"<[^>]+>|[`*\\>#|]", " ", s)
     return re.sub(r"[^a-z0-9]+", "", s.lower())
+
+
+def omitted_pages(text):
+    """Pages listed in a topic's front matter as left out: omitted_pages: "551–558, 614"."""
+    m = re.search(r'^omitted_pages: "([^"]*)"', text, re.M)
+    out = set()
+    for a, b in re.findall(r"(\d+)(?:\s*[–-]\s*(\d+))?", m[1] if m else ""):
+        out |= set(range(int(a), int(b or a) + 1))
+    return out
+
+
+def _counted_links(line, xref=re.compile(TOYOTA_XREF)):
+    """Links that stand for printed cross-references: a link whose text is the printed form
+    ("[P.53](…)", "[page 12](…)") and the further pages right after it ("[P.53](…), [59](…)").
+    Bare page numbers printed without that form (alphabetical index, contents lists) are links
+    too, but the printed form cannot be counted against them."""
+    n, prev_end, counting = 0, None, False
+    for m in re.finditer(r'\[([^\]]*)\]\([^)]*#page-\d+[^)]*\)|<a href="[^"]*#page-\d+"[^>]*>([^<]*)</a>', line):
+        label = (m[1] if m[1] is not None else m[2]).strip()
+        if xref.fullmatch(label) or xref.match(label):
+            counting = True
+        elif not (counting and label.isdigit() and re.fullmatch(r",\s*", line[prev_end:m.start()])):
+            counting = False
+        if counting:
+            n += 1
+        prev_end = m.end()
+    return n
 
 
 def run(manual, doc, root):
@@ -98,16 +126,21 @@ def run(manual, doc, root):
             check_link(f, m[1], m[2] if "#page-" in m[1] else None, False)
 
     # page anchors: one per page of the topic, in order (a trailing blank page may have one)
+    # pages a topic leaves out on purpose (front matter "omitted_pages", docs/conventions.md)
+    # have no anchor and still belong to it
     covered = set()
     for f, t in topics.items():
         a, b = rng[f]
+        left_out = omitted_pages(t)
+        want = [p for p in range(a, b + 1) if p not in left_out]
         seq = [int(x) for x in re.findall(r'<a id="page-(\d+)"></a>', t)]
-        extra = seq[b - a + 1:]
-        if seq[: b - a + 1] != list(range(a, b + 1)) or any(not blank(p) for p in extra) or extra != list(range(b + 1, b + 1 + len(extra))):
+        extra = seq[len(want):]
+        if seq[: len(want)] != want or any(not blank(p) for p in extra) or extra != list(range(b + 1, b + 1 + len(extra))):
             issues["page anchors not one per page in order"].append((rel(f), (a, b), seq))
-        covered |= set(seq)
-    # inside a part every page belongs to a topic; pages between parts are part title pages
-    for part in manual["parts"]:
+        covered |= set(seq) | left_out
+    # inside a part (or the front or back matter) every page belongs to a topic; pages between
+    # parts are part title pages
+    for part in manual["parts"] + [{"slug": "front-matter"}, {"slug": "back-matter"}]:
         mine = [r for f, r in rng.items() if rel(f).startswith(part["slug"] + "/")]
         if mine:
             for p in range(min(a for a, _ in mine), max(b for _, b in mine) + 1):
@@ -127,6 +160,8 @@ def run(manual, doc, root):
             if not m:
                 continue
             page, j = int(m[1]), i + 1
+            if len(page_words(page).split()) <= 3:
+                continue  # no text layer beyond the page number and running header (certification pages)
             while j < len(lines) and (not lines[j].strip(" >") or ANCHOR_LINE.fullmatch(lines[j])
                                       or re.fullmatch(r">?\s*(!\[.*\)|\[!\w+\])\s*", lines[j])):
                 j += 1
@@ -146,7 +181,21 @@ def run(manual, doc, root):
                 issues["text after a page anchor not on that page"].append((rel(f), page, lines[j][:80]))
 
     # every printed cross-reference has a link (counted page by page; a difference that the
-    # next page makes up is an anchor standing before a block that turns the page)
+    # next page makes up is an anchor standing before a block that turns the page). A reference
+    # to a page with no content file needs none: the table of contents before the first entry,
+    # and entries marked "omit" in manual.json (left out on purpose, e.g. the alphabetical index)
+    entries = [t for t in manual.get("front", [])]
+    entries += [t for p in manual["parts"] for s in p["sections"] for t in s["topics"]]
+    entries += manual.get("back", [])
+    unlinkable = set(range(1, entries[0]["page"])) if entries else set()
+    for k, t in enumerate(entries):
+        if t.get("omit"):
+            end = entries[k + 1]["page"] if k + 1 < len(entries) else manual.get("page_count", t["page"]) + 1
+            unlinkable |= set(range(t["page"], max(end, t["page"] + 1)))
+
+    def needs_link(x):
+        return int(x[1]) not in unlinkable
+
     xref = re.compile(manual.get("xref", TOYOTA_XREF))
     printed, linked = Counter(), Counter()
     for f, t in topics.items():
@@ -156,14 +205,16 @@ def run(manual, doc, root):
             if m:
                 cur = int(m[1])
                 continue
-            linked[cur] += len(re.findall(r"#page-\d+", ln))
+            linked[cur] += _counted_links(ln, xref)
             bare = re.sub(r"\[[^\]]*\]\([^)]*\)|<a [^>]*>[^<]*</a>", "", ln)
             for x in xref.finditer(bare):
-                issues["printed cross-reference without a link"].append((rel(f), cur, x[0]))
+                if needs_link(x):
+                    issues["printed cross-reference without a link"].append((rel(f), cur, x[0]))
     if rng:
         for p in range(first, last + 1):
             for x in xref.finditer(page_words(p)):
-                printed[p] += 1 + len(re.findall(r"\d+", x[2] or ""))
+                if needs_link(x):
+                    printed[p] += 1 + len(re.findall(r"\d+", x[2] or ""))
         carry = 0
         for p in range(first, last + 1):
             before, carry = carry, carry + printed[p] - linked[p]
@@ -213,12 +264,15 @@ def run(manual, doc, root):
             if d in rng and m[2] != span(*rng[d]):
                 issues["README page range"].append((rel(f), m[1], m[2], span(*rng[d])))
 
-    # topics against manual.json
-    for p in manual["parts"]:
-        for s in p["sections"]:
-            for t in s["topics"]:
-                f = root / p["slug"] / s["slug"] / f'{t["slug"]}.md'
-                if f in rng and rng[f][0] != t["page"]:
-                    issues["topic start page differs from manual.json"].append((rel(f), rng[f][0], t["page"]))
+    # topics against manual.json (front and back matter entries sit directly in their folder)
+    expected = [(root / p["slug"] / s["slug"] / f'{t["slug"]}.md', t)
+                for p in manual["parts"] for s in p["sections"] for t in s["topics"]]
+    for kind in ("front", "back"):
+        expected += [(root / f"{kind}-matter" / f'{t["slug"]}.md', t) for t in manual.get(kind, [])]
+    for f, t in expected:
+        if f in rng and rng[f][0] != t["page"]:
+            issues["topic start page differs from manual.json"].append((rel(f), rng[f][0], t["page"]))
+        if t.get("omit") and f.exists():
+            issues["omitted entry has a file"].append(rel(f))
     stats["topics"] = len(topics)
     return stats, issues

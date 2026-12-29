@@ -9,7 +9,7 @@ pages: [529, 529]
 
 | ⬅️ Previous | Next ➡️ |
 |:---|---:|
-| [Customizable features](../8-2-customization/customizable-features.md) | — |
+| [Customizable features](../8-2-customization/customizable-features.md) | [What to do if... (Troubleshooting)](../../back-matter/what-to-do-if-troubleshooting.md) |
 
 <a id="page-529"></a>
 
@@ -32,4 +32,4 @@ pages: [529, 529]
 
 | ⬅️ Previous | ⬆️ Top | Next ➡️ |
 |:---|:---:|---:|
-| [Customizable features](../8-2-customization/customizable-features.md) | [Top](#items-to-initialize) | — |
+| [Customizable features](../8-2-customization/customizable-features.md) | [Top](#items-to-initialize) | [What to do if... (Troubleshooting)](../../back-matter/what-to-do-if-troubleshooting.md) |

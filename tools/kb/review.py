@@ -68,7 +68,7 @@ def _notes(path):
 def build(args, build_mod):
     manual = build_mod.load_manual(args.manual_id)
     root = build_mod.manual_dir(args.manual_id)
-    part = next(p for p in manual["parts"] if p["num"] == args.part)
+    part = build_mod.find_part(manual, args.part)
     part_dir = root / part["slug"]
     out = build_mod.ROOT / "review" / f"chapter-{args.part}"
     (out / "pages").mkdir(parents=True, exist_ok=True)

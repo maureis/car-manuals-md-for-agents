@@ -11,11 +11,13 @@ import re
 
 STOP = set(
     "the and for with when from that this into are can will may not use using used refer details "
-    "about vehicle vehicles system systems equipped display page see its your you".split()
+    "about vehicle vehicles system systems equipped display page see its your you "
+    "operation operating operate".split()  # index sub-entry "Operation" names no heading (p. 535)
 )
 IRREGULAR = {"children": "child"}  # plurals the "drop the s" rule misses
 _LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
 _TAG = re.compile(r"<[^>]+>")
+_IMAGE = re.compile(r"!\[[^\]]*\]\([^)]*\)\s*")
 _SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z])|<br>|\s\|\s")
 
 
@@ -32,12 +34,25 @@ def words(text):
     return out
 
 
+_CLOSING = re.compile(r"[.!?]\s*\(→\s*$")
+
+
 def context(line, start, previous=""):
     """The words before a link: the sentence (or table cell) that holds it.
 
-    A link standing alone ("→P.488" under a heading) takes the line before it.
+    A reference that closes an item after its last sentence ("… immediately. (→P.488)") stands
+    for the whole item, so it takes the item's text (up to the link). A link standing alone
+    ("→P.488" under a heading) takes the line before it.
     """
-    before = _SENTENCE.split(line[:start])[-1]
+    head = line[:start]
+    if _CLOSING.search(head):
+        before = re.split(r"<br>|\s\|\s", head)[-1].lstrip(" >#-")
+    else:
+        before = _SENTENCE.split(head)[-1]
+    if before == head and previous.rstrip().endswith("\\"):
+        # a hard line break: the line before is the same paragraph ("**Light bulbs …**\" +
+        # "(Replacing method: P.429 …)", p. 12)
+        before = previous.rstrip()[:-1].lstrip(" >#-") + " " + before
     if not words(before):
         before = previous.lstrip(" >#-") + " " + before
     return before
@@ -50,23 +65,40 @@ def labels_on_page(text, page, starts_here, title):
         return None
     b = text.find(f'<a id="page-{page + 1}"></a>', a)
     part = text[a: b if b > 0 else len(text)]
-    heads = [re.sub(r"^>?\s*#+\s*", "", h) for h in re.findall(r"^>?\s*#{1,6} .*$", part, re.M)]
+    # an icon printed in front of a heading (troubleshooting, p. 532) is no word of it
+    heads = [re.sub(r"^>?\s*#+\s*", "", _IMAGE.sub("", h)).strip() for h in re.findall(r"^>?\s*#{1,6} .*$", part, re.M)]
     return heads + ([title] if starts_here else [])
 
 
-def choose(ctx, candidates, default):
+def choose(ctx, candidates, default, parent=""):
     """Topic a link means. candidates: [(path, labels, starts_here)] in manual order.
 
-    The topic whose heading shares the most words with the context wins; with no such word, or
-    a tie between topics, the (last) topic starting on the page, else default.
+    parent: the item an indented list item belongs to (alphabetical index: "Light bulbs" ›
+    "Replacing 429", p. 540). When the parent names the whole title of one topic starting on the
+    page, that topic is meant. The parent's words are not mixed into the context otherwise: a
+    group entry such as "Emergency, in case of" or "Multi-information display" would outvote
+    the sub-entry's own words ("If you lose your keys", "Clock").
+
+    The topic whose heading shares the most words with the context wins; on equal counts, the
+    topic whose headings on the page together share more words ("lose your electronic keys":
+    "If you lose your keys" + "When an electronic key is lost" over "If the electronic key does
+    not operate properly"). With no such word, or a full tie between topics, the (last) topic
+    starting on the page, else default.
     """
+    if parent:
+        pw = words(parent)
+        named = [p for p, labels, starts in candidates if starts and labels and words(labels[-1]) and words(labels[-1]) <= pw]
+        if len(named) == 1:
+            return named[0]
     cw = words(ctx)
     scores = {}
     for path, labels, _ in candidates:
-        scores[path] = max((len(words(h) & cw) for h in labels), default=0)
-    best = max(scores.values(), default=0)
+        best_one = max((len(words(h) & cw) for h in labels), default=0)
+        together = len(set().union(*(words(h) for h in labels)) & cw) if labels else 0
+        scores[path] = (best_one, together)
+    best = max(scores.values(), default=(0, 0))
     winners = [p for p, s in scores.items() if s == best]
-    if best and len(winners) == 1:
+    if best[0] and len(winners) == 1:
         return winners[0]
     starters = [p for p, _, starts in candidates if starts]
     return starters[-1] if starters else default

@@ -13,8 +13,44 @@ How to use this index:
   The manual covers several vehicles, so check that the passage applies before answering.
 - Answer with the topic, section and page number.
 
-The front matter and the back matter are not built yet. Their pages are listed at the end so
-that you know where the manual covers a subject.
+## Front matter
+
+- [For your information](front-matter/for-your-information.md), pp. 6–8\
+  General notes: the manual covers all models and equipment, genuine and non-genuine parts and
+  accessories, cyber attack risk, installing an RF transmitter, vehicle data recording and use,
+  scrapping the vehicle, the “QR Code” trademark, and general warnings on driving and on
+  children's safety.\
+  Keywords: about this manual, all models, options, specifications, accessories, spare parts,
+  genuine parts, non-genuine parts, modification, warranty, cyber attack, hacking, RF
+  transmitter, radio transmitter, CB radio, electromagnetic waves, vehicle data recording, event
+  data recorder, data privacy, recorded images, cameras, Toyota Safety Sense data, scrapping,
+  disposal, airbag disposal, drunk driving, defensive driving, distraction, children left in
+  car, Toyota Motor Europe address
+- [Reading this manual](front-matter/reading-this-manual.md), p. 9\
+  The symbols used in the manual and its illustrations: WARNING, NOTICE, procedure step
+  numbers, action and outcome arrows, the pointer to the component explained, and the "Do not"
+  sign.\
+  Keywords: symbols, legend, WARNING, NOTICE, caution, steps, arrows, illustration symbols, do
+  not sign, prohibited, how to read the manual
+- [How to search](front-matter/how-to-search.md), p. 10\
+  Ways to find information in the manual: by name (alphabetical index), by installation
+  position (pictorial index), by symptom or sound (troubleshooting) and by title (table of
+  contents).\
+  Keywords: how to search, find, alphabetical index, pictorial index, troubleshooting, table of
+  contents, search by symptom, search by sound
+- [Pictorial index](front-matter/pictorial-index.md), pp. 11–28\
+  Illustrations of the exterior (hatchback and wagon), the instrument panel, switches, the
+  interior and the ceiling (left- and right-hand drive vehicles), with each part's lettered
+  callout and the pages that cover it.\
+  Keywords: pictorial index, where is, location, find a part, picture, diagram, exterior,
+  instrument panel, dashboard, switches, buttons, interior, ceiling, roof, left-hand drive,
+  right-hand drive, LHD, RHD, hatchback, wagon, Touring Sports, side doors, back door, mirrors,
+  wipers, fuel filler door, tires, hood, lights, bulbs, power switch, shift lever, meters,
+  multi-information display, steering wheel switches, cruise control switch, LTA switch, seat
+  heater, wireless charger, brake hold, parking brake, EV mode, drive mode, airbags, floor mats,
+  seats, seat belts, cup holders, sun visors, vanity mirror, interior lights, moon roof, SOS
+  button, assist grips\
+  Variants: hatchback or wagon; left-hand or right-hand drive
 
 ## [1 For safety and security](1-for-safety-and-security/README.md)
 
@@ -1076,8 +1112,46 @@ that you know where the manual covers a subject.
   change, registered wheel sets, winter wheels, wheel change\
   Variants: PKSB (if equipped)
 
-## Parts not built yet
+## Back matter
 
-- Front matter: For your information (p. 6), Reading this manual (p. 9), How to search
-  (p. 10), Pictorial index (p. 11)
-- Back matter: What to do if... (Troubleshooting) (p. 532), Alphabetical Index (p. 535)
+- [What to do if... (Troubleshooting)](back-matter/what-to-do-if-troubleshooting.md), pp. 532–534\
+  Checks to make before contacting a repairer, by symptom, each with the page that covers it:
+  lost keys, doors that cannot be locked, unlocked or opened, the hybrid system does not start,
+  the shift lever cannot be shifted from P, the steering wheel cannot be turned, the windows do
+  not operate, the power switch turns off automatically, warning buzzers, the alarm, warning
+  lights and messages, a flat tire, and the vehicle stuck.\
+  Keywords: troubleshooting, what to do if, problem, symptom, quick help, lost key, lose keys,
+  car won't lock, doors won't unlock, rear door won't open, child-protector lock, child lock,
+  car won't start, hybrid system does not start, dead key fob battery, 12-volt battery
+  discharged, flat battery, shift lever stuck in P, steering wheel locked, windows don't work,
+  window lock switch, power switch turns off, auto power off, warning buzzer, beeping, seat
+  belt reminder, parking brake indicator, alarm going off, horn sounds, stop the alarm, key
+  left inside, warning light, warning message, flat tire, puncture, car stuck, stuck in snow,
+  stuck in mud\
+  Variants: steering lock function (if equipped); alarm (if equipped); emergency tire puncture
+  repair kit or spare tire
+
+- [Alphabetical Index](back-matter/alphabetical-index.md), pp. 535–546\
+  The manual's own index: subjects A to Z, each with the pages that cover it, linked to the
+  topics.\
+  Keywords: alphabetical index, index, A to Z, look up, find a subject
+
+- [Certifications](back-matter/certifications.md), pp. 547–647\
+  Radio equipment declarations of conformity (EU and UK) with manufacturer, model, frequency
+  band and maximum power, and the CE, UKCA and other conformity marks, for the eCall unit,
+  immobilizer system, smart entry & start system and its key, Digital Key, millimeter wave
+  radar sensor, BSM, wireless charger and tire pressure warning system; the coin cell battery
+  warning of the key. English text only.\
+  Keywords: certifications, declaration of conformity, DoC, CE mark, UKCA, radio equipment
+  directive, 2014/53/EU, Radio Equipment Regulations 2017, frequency band, radio frequency
+  power, transmitter, manufacturer address, type approval, eCall module, Continental,
+  TOKAI RIKA, DENSO, AISIN, ADC, Panasonic, PACIFIC INDUSTRIAL, key fob battery warning,
+  button cell, coin cell battery
+
+- [GAS STATION INFORMATION](back-matter/gas-station-information.md), p. 648\
+  Quick reference on the back cover: where the auxiliary catch lever, hood lock release lever,
+  fuel filler door and its opener are, and the fuel tank capacity, fuel type, cold tire
+  inflation pressure and engine oil capacity and type, with their pages.\
+  Keywords: gas station, petrol station, refueling, fuel filler door, fuel door opener, hood
+  release, open hood, fuel tank capacity, tank size, fuel type, tire pressure, engine oil
+  capacity, oil type, back cover

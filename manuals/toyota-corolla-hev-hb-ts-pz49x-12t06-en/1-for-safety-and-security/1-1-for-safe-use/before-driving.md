@@ -9,7 +9,7 @@ pages: [30, 31]
 
 | ⬅️ Previous | Next ➡️ |
 |:---|---:|
-| — | [For safe driving](for-safe-driving.md) |
+| [Pictorial index](../../front-matter/pictorial-index.md) | [For safe driving](for-safe-driving.md) |
 
 <a id="page-30"></a>
 
@@ -64,4 +64,4 @@ The shape of the retaining hooks (clips) may differ from that shown in the illus
 
 | ⬅️ Previous | ⬆️ Top | Next ➡️ |
 |:---|:---:|---:|
-| — | [Top](#before-driving) | [For safe driving](for-safe-driving.md) |
+| [Pictorial index](../../front-matter/pictorial-index.md) | [Top](#before-driving) | [For safe driving](for-safe-driving.md) |

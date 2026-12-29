@@ -20,6 +20,17 @@ manuals/<manual-id>/
       figures/                     figures of this section's topics
 ```
 
+- Front and back matter (the pages before part 1 and after the last part, listed in
+  `manual.json` under `"front"` and `"back"`) sit directly in `front-matter/` and
+  `back-matter/`, one file per entry (`front-matter/pictorial-index.md`), with their figures in
+  that folder's `figures/`. They have no section level and no `README.md`. The back matter,
+  the alphabetical index included, is built as topic files like any other.
+- An entry marked `"omit": true` in `manual.json` is left out on purpose: it gets no file, its
+  pages get no link target, a printed reference to it needs no link, and navigation skips it.
+  Printed references to the table of contents (pages before the first entry) have no page to
+  link to: they link to `INDEX.md`, which stands in for the table of contents
+  (`→[P.2](../INDEX.md)`, p. 10; owner's decision, 2026-12-29). The check does not require
+  them.
 - One Markdown file per topic listed in the manual's table of contents. A topic that starts
   mid-page begins at its title; the shared page gets a page anchor in both files.
 - Part title pages (the part's own contents list) are not content and get no file.
@@ -60,7 +71,11 @@ Navigation, bottom, after a `---` rule:
 | [For safe driving](for-safe-driving.md) | [Top](#seat-belts) | [SRS airbags](srs-airbags.md) |
 ```
 
-- Previous/next follow manual order across section and part boundaries.
+Front and back matter files use `part: "Front matter"` (or `"Back matter"`), no `section`,
+and a breadcrumb without a chapter page: `📚 [Index](../INDEX.md) › Front matter · pages 6–8`.
+
+- Previous/next follow manual order across section and part boundaries: front matter, parts,
+  back matter.
 - At either end of the manual the missing link is written as `—`.
 
 ## Body markup
@@ -113,6 +128,24 @@ A page link whose target topic is not built yet carries the title `"pending"`:
 mark once the target file and its page anchor exist.
 
 Text the manual prints with a typo stays as printed (e.g. "itmay", p. 85).
+
+An icon printed in front of a heading goes inline at the start of the heading, and a
+horizontal rule `---` stands before each icon-led entry except right after a `##` heading
+(owner's decision, 2026-12-29; troubleshooting, p. 532):
+`### ![Figure, page 532](figures/p532-2.webp) The doors cannot be locked or unlocked`.
+The icon is no part of the heading's words: it adds nothing to the heading id and is ignored
+when relink matches a link to a heading.
+
+Leader-dot lists with callout letters (pictorial index, pp. 11–28) become nested lists: a
+bold main entry with its letter, its sub-entries indented under it, the leader dots dropped:
+`` - `A` **Side doors** [P.136](…) `` / `  - Locking/unlocking [P.136](…)`. A main entry printed
+without a letter (a second bold line under the same letter) is a list item without one.
+
+**Exception to 1:1 fidelity** (owner's decision, 2026-12-29): certification and regulatory
+pages that repeat the same declaration in several languages keep only the unique English
+content. The pages left out are listed in a note at the top of the file and in the front
+matter as `omitted_pages: "551–558, 614"`, so `build.py check` expects no anchor for them and
+still counts them as the topic's pages.
 
 ## WARNING and NOTICE boxes
 
