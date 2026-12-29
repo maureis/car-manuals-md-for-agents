@@ -48,8 +48,7 @@ Each seatback may be folded separately.
 > [!CAUTION]
 > **WARNING**
 >
-> Observe the following precautions.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions. Failure to do so may result in death or serious injury.
 >
 > #### When folding the rear seatbacks down
 >

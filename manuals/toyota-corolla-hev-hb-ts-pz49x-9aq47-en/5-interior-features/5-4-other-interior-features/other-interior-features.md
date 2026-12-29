@@ -326,12 +326,12 @@ iPhone is a trademark of Apple Inc., registered in the U.S. and other countries.
 >
 > #### Caution regarding interference with electronic devices
 >
-> People with implantable cardiac pacemakers, cardiac resynchronization therapy pacemakers or implantable cardioverter defibrillators, as well as any other electrical medical device, should consult their physician about the usage of the wireless charger. Operations of the wireless charger may have an affect on medical devices.
+> People with implantable cardiac pacemakers, cardiac resynchronization therapy pacemakers or implantable cardioverter defibrillators, as well as any other electrical medical device, should consult their physician about the usage of the wireless charger.\
+> Operations of the wireless charger may have an affect on medical devices.
 >
 > #### To prevent damage or burns
 >
-> Observe the following precautions.\
-> Failure to do so may result in the possibility of fire, equipment failure or damage, or burns due to heat.
+> Observe the following precautions. Failure to do so may result in the possibility of fire, equipment failure or damage, or burns due to heat.
 >
 > - Do not put any metallic objects between the charging area and the portable device while charging.
 > - Do not attach metallic objects, such as aluminum stickers, to the charging area.
@@ -355,7 +355,8 @@ iPhone is a trademark of Apple Inc., registered in the U.S. and other countries.
 >
 > #### To prevent failure or damage to data
 >
-> - Do not place magnetic cards, such as a credit card, or magnetic recording media, close to the wireless charger while charging. Otherwise, data may be erased due to the influence of magnetism. Additionally, do not bring precision instruments such as wrist watches, close to the wireless charger, as such objects may malfunction.
+> - Do not place magnetic cards, such as a credit card, or magnetic recording media, close to the wireless charger while charging. Otherwise, data may be erased due to the influence of magnetism.\
+>   Additionally, do not bring precision instruments such as wrist watches, close to the wireless charger, as such objects may malfunction.
 > - Do not perform charging with a contactless smart card, such as a credit card, or a transportation system IC card, between the charging surface of a portable device and the charging area. The IC chip in the card may become extremely hot, possibly damaging the portable device or smart card.\
 >   Be extra careful to not charge a portable device with a case or cover which a contactless smart card can be inserted.
 > - Do not leave portable devices in the cabin. The temperature inside the cabin may become high when parked in the sun, and cause damage to the device.
@@ -374,7 +375,7 @@ Some audio features (audio volume control, radio, CD player etc.) can be control
 
 Operation may differ depending on the type of audio system or navigation system. For details, refer to the manual provided with the audio system or navigation system.
 
-![Figure, page 379](figures/p379-1.webp)
+![Steering wheel audio switches](figures/p379-1-steering-wheel-audio-switches.webp)
 
 <a id="page-380"></a>
 
@@ -398,7 +399,7 @@ Slide the cover to open.
 
 The vanity light turns on. (if equipped)
 
-![Figure, page 380](figures/p380-2.webp)
+![Vanity mirror](figures/p380-2-vanity-mirror.webp)
 
 ### To prevent 12-volt battery discharge
 
@@ -428,7 +429,7 @@ Fold down the armrest for use.
 
 An assist grip installed on the ceiling can be used to support your body while sitting on the seat.
 
-![Figure, page 380](figures/p380-4.webp)
+![Assist grips](figures/p380-4-assist-grips.webp)
 
 <a id="page-381"></a>
 

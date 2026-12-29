@@ -70,7 +70,8 @@ Remove the wheel ornament using the wheel cap clip\*.
 > #### Replacing tire pressure warning valves and transmitters
 >
 > - Because tire repair or replacement may affect the tire pressure warning valves and transmitters, make sure to have tires serviced by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. In addition, make sure to purchase your tire pressure warning valves and transmitters at any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
-> - Ensure that only genuine Toyota wheels are used on your vehicle. Tire pressure warning valves and transmitters may not work properly with non-genuine wheels.
+> - Ensure that only genuine Toyota wheels are used on your vehicle.\
+>   Tire pressure warning valves and transmitters may not work properly with non-genuine wheels.
 
 ## Aluminum wheel precautions (if equipped)
 

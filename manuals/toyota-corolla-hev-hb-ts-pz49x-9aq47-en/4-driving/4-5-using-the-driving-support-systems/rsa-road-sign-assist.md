@@ -125,20 +125,17 @@ However, non-standard or recently introduced traffic signs may not be displayed.
 <tr><td><img src="figures/p276-2.webp" alt="Figure, page 276"></td><td>Speed limit ends/Maximum speed zone ends</td></tr>
 </table>
 
-\*: No speed limit information ◯ is displayed when neither speed limit road sign nor speed limit related information is available.
+\*: No speed limit information ![No speed limit information](figures/p276-7-no-speed-limit-information.webp) is displayed when neither speed limit road sign nor speed limit related information is available.
 
 **Speed limit related information\*1, 2**
+
+<a id="page-277"></a>
 
 <table>
 <tr><td><img src="figures/p276-3.webp" alt="Figure, page 276"></td><td>Motorway</td></tr>
 <tr><td><img src="figures/p276-4.webp" alt="Figure, page 276"></td><td>Motorway exit</td></tr>
 <tr><td><img src="figures/p276-5.webp" alt="Figure, page 276"></td><td>Expressway</td></tr>
 <tr><td><img src="figures/p276-6.webp" alt="Figure, page 276"></td><td>Expressway exit</td></tr>
-</table>
-
-<a id="page-277"></a>
-
-<table>
 <tr><td><img src="figures/p277-1.webp" alt="Figure, page 277"></td><td>Urban area beginning</td></tr>
 <tr><td><img src="figures/p277-2.webp" alt="Figure, page 277"></td><td>Urban area ending</td></tr>
 <tr><td><img src="figures/p277-3.webp" alt="Figure, page 277"></td><td>Residential area beginning</td></tr>

@@ -29,7 +29,7 @@ pages: [390, 394]
 
 - Cross section
 
-![Figure, page 390](figures/p390-1.webp)
+![Normal clear coat, cross section](figures/p390-1-normal-clear-coat-cross-section.webp)
 
 `A` Light
 
@@ -39,13 +39,13 @@ pages: [390, 394]
 
 - Enlarged surface
 
-![Figure, page 390](figures/p390-2.webp)
+![Normal clear coat, enlarged surface](figures/p390-2-normal-clear-coat-enlarged-surface.webp)
 
 **Matte clear coat**
 
 - Cross section
 
-![Figure, page 390](figures/p390-3.webp)
+![Matte clear coat, cross section](figures/p390-3-matte-clear-coat-cross-section.webp)
 
 `A` Light
 
@@ -57,7 +57,7 @@ pages: [390, 394]
 
 - Enlarged surface
 
-![Figure, page 390](figures/p390-4.webp)
+![Matte clear coat, enlarged surface](figures/p390-4-matte-clear-coat-enlarged-surface.webp)
 
 <a id="page-391"></a>
 
@@ -77,7 +77,7 @@ If the painted surfaces of the vehicle are dirty, wash the vehicle immediately. 
 
 <a id="page-392"></a>
 
-![Figure, page 392](figures/p392-1.webp)
+![Dirt settling into the matte clear coat](figures/p392-1-dirt-on-matte-clear-coat.webp)
 
 `A` Dirt
 
@@ -104,7 +104,7 @@ Materials such as the following are likely to settle into the vehicle body and s
 
 ### Do not wax or apply a coating to the vehicle
 
-![Figure, page 392](figures/p392-2.webp)
+![Do not wax or apply a coating to the vehicle](figures/p392-2-do-not-wax.webp)
 
 <a id="page-393"></a>
 
@@ -126,13 +126,13 @@ In order to maintain the matte finish when repairing damage, it will be necessar
 
 - Vehicle paint can be deteriorated by ultraviolet rays, rain, and other natural factors. In order to ensure the life of the paint, it is recommended that the vehicle be stored in a paved garage which blocks the paint from direct sunlight, rain, wind, and ground moisture.
 
-![Figure, page 393](figures/p393-2.webp)
+![Vehicle stored in a garage](figures/p393-2-garage-storage.webp)
 
 <a id="page-394"></a>
 
 - If a vehicle cover is to be used, use one with an inner side which is fleece, non-woven, etc. as it is less likely to damage the paint. Even when using a vehicle cover, storing the vehicle in a paved garage is recommended.
 
-![Figure, page 394](figures/p394-1.webp)
+![Vehicle cover](figures/p394-1-vehicle-cover.webp)
 
 ### Using a vehicle cover
 

@@ -63,7 +63,7 @@ Question: What should I do if any of the following have attached to the vehicle?
 <tr><td>Can I use a general household neutral detergent?</td><td>Only use a neutral detergent which is approved for car wash use and water. Make sure to rinse the vehicle with plenty of water after using detergent.</td></tr>
 <tr><td>What should I use to wipe off dirt?</td><td rowspan="2">Use a soft chamois cloth.</td></tr>
 <tr><td>What should I use to dry the vehicle?</td></tr>
-<tr><td>Can I use a water stain remover?</td><td>Toyota does not recommend the use of water stain removers, as they may damage the matte clear coat. Do not use alkaline detergents or products containing abrasives.</td></tr>
+<tr><td>Can I use a water stain remover?</td><td>Toyota does not recommend the use of water stain removers, as they may damage the matte clear coat.<br>Do not use alkaline detergents or products containing abrasives.</td></tr>
 <tr><td>Can the vehicle be waxed?</td><td rowspan="2">No. Do not wax the vehicle or apply a coating to the vehicle body, as they may cause the matte clear coat to lose its matte texture.</td></tr>
 <tr><td>Can a coating be applied to the vehicle body?</td></tr>
 <tr><td>Can I use an iron remover?</td><td>No, as it may cause the matte clear coat to lose its matte texture</td></tr>

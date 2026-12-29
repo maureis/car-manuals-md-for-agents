@@ -263,7 +263,8 @@ The spare tire is not equipped with a tire pressure warning valve and transmitte
 >
 > #### If both the ABS and the brake system warning lights remain on
 >
-> Stop your vehicle in a safe place immediately and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. The vehicle will become extremely unstable during braking, and the ABS system may fail, which could cause an accident resulting in death or serious injury.
+> Stop your vehicle in a safe place immediately and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.\
+> The vehicle will become extremely unstable during braking, and the ABS system may fail, which could cause an accident resulting in death or serious injury.
 >
 > #### When the electric power steering system warning light comes on
 >

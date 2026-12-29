@@ -276,7 +276,8 @@ For more details about coolant, contact any authorized Toyota retailer or Toyota
 
 ### If the coolant level drops within a short time of replenishing
 
-Visually check the radiator, hoses, engine/power control unit coolant reservoir caps, drain cock and water pump. If you cannot find a leak, have any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer, test the cap and check for leaks in the cooling system.
+Visually check the radiator, hoses, engine/power control unit coolant reservoir caps, drain cock and water pump.\
+If you cannot find a leak, have any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer, test the cap and check for leaks in the cooling system.
 
 > [!CAUTION]
 > **WARNING**
@@ -416,7 +417,8 @@ Add washer fluid in the following situations:
 >
 > #### Do not use any fluid other than washer fluid
 >
-> Do not use soapy water or engine antifreeze instead of washer fluid. Doing so may cause streaking on the vehicle’s painted surfaces, as well as damaging the pump leading to problems of the washer fluid not spraying.
+> Do not use soapy water or engine antifreeze instead of washer fluid.\
+> Doing so may cause streaking on the vehicle’s painted surfaces, as well as damaging the pump leading to problems of the washer fluid not spraying.
 >
 > #### Diluting washer fluid
 >

@@ -61,7 +61,8 @@ pages: [35, 38]
 > **WARNING**
 >
 > - Inspect the seat belt system periodically. Check for cuts, fraying, and loose parts. Do not use a damaged seat belt until it is replaced. Damaged seat belts cannot protect an occupant from death or serious injury.
-> - Ensure that the belt and plate are locked and the belt is not twisted. If the seat belt does not function correctly, immediately contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
+> - Ensure that the belt and plate are locked and the belt is not twisted.\
+>   If the seat belt does not function correctly, immediately contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 > - Replace the seat assembly, including the belts, if your vehicle has been involved in a serious accident, even if there is no obvious damage.
 > - Do not attempt to install, remove, modify, disassemble or dispose of the seat belts. Have any necessary repairs carried out by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. Inappropriate handling may lead to incorrect operation.
 

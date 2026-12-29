@@ -49,7 +49,7 @@ page checks: `docs/chapter-workflow.md`, step 2.
 ## After each iteration (main session)
 
 - [x] Iteration 1: packages A-E checked page by page, INDEX entries and notes in `review/packages/`
-- [ ] Iteration 2: the same
+- [x] Iteration 2: packages F-J the same; printed line breaks of pp. 30-546 corrected from the PDF text
 - [ ] Iteration 3: the same
 
 ## At the end: do not forget
@@ -59,7 +59,12 @@ page checks: `docs/chapter-workflow.md`, step 2.
       Known wrong targets on shared pages (fix the rule in `tools/kb/linktarget.py`): P.299 on p. 102
       opens the speed limiter, should open BSM; P.511 on pp. 106, 112, 196 and in "If a warning message
       is displayed" opens "If the 12-volt battery is discharged", should open "If your vehicle overheats"
+- [ ] Old edition, `pcs-pre-collision-system.md` p. 244: join the WARNING box across the page turn (new rule)
 - [ ] Reader: icons drawn only with rectangles are missed (battery icon, pp. 101, 463)
+- [ ] Exporter (`webp_bytes`): the small palette drops small coloured parts (pink arrow, p323-1, p324-1, p324-2, faintly
+      p332-1, p390-1). Fix, then find and re-export every figure of the new edition that lost colour
+- [ ] Reader: use the space at the end of a PDF text line (wrap) or its absence (printed break) instead of the free width; test;
+      write it into `docs/chapter-workflow.md`. The old edition was not checked this way
 - [ ] **Old INDEX, Ver. 3 pointer:** next to the Ver. 2 note, link to the exact place in the new edition
       for cars updated to Ver. 3: "Toyota Safety Sense software update" (p. 237) and section 4-5
       (pp. 237–338). Say that the new edition also describes hardware an older car may lack
@@ -68,3 +73,17 @@ page checks: `docs/chapter-workflow.md`, step 2.
 - [ ] Multimedia manual PZ49X-9AQ49-EN: link both INDEX files; review the old INDEX's link to it
 - [ ] Rows in `README.md` and `manuals/README.md` ("built from October 2026"); `_config.yml` entry
 - [ ] Lessons into `docs/chapter-workflow.md`; delete this file and `review/edition-diff/`
+
+## State (2026-12-29), for picking the work up again
+
+- Branch `corolla-pz49x-9aq47`; one commit per iteration, no push, `main` only after the owner approves the whole.
+- Owner's go: iterations 2 and 3 run without a stop between them. Iteration 1 is done and committed.
+- Iteration 2 is done and committed. Iteration 3 (K-O) was started right after; each agent hands back a report and
+  leaves `review/packages/<letter>-index.md` and `-notes.md`. A package without these two files is not finished.
+- Then: check that only the packages' own files changed (`git status`), lint
+  (`review/lint.py <manual-id> 419 546`), spot-check pages against the image, commit, do the list above.
+- Every agent gets `review/packages/BRIEF.md`, its worksheet `review/packages/<letter>.md` and a scratch
+  folder of its own; name the difficult pages of its package in the prompt.
+- Package O: raw drafts come from `build.py chapter … front|back --no-relink` (logs in `review/draft-logs/`).
+  The pictorial index needs a script (see `docs/chapter-workflow.md`, "Front and back matter");
+  certifications keep only the English text, with `omitted_pages`, as in the old edition.

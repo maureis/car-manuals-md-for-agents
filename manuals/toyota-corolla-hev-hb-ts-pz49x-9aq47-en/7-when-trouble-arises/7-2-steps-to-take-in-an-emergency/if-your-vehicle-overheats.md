@@ -150,8 +150,7 @@ However, if the message appears again frequently, contact any authorized Toyota 
 >
 > #### When inspecting under the hood of your vehicle
 >
-> Observe the following precautions.\
-> Failure to do so may result in serious injury such as burns.
+> Observe the following precautions. Failure to do so may result in serious injury such as burns.
 >
 > - If steam is seen coming from under the hood, do not open the hood until the steam has subsided. The engine compartment may be very hot.
 > - After the hybrid system has been turned off, check that the “READY” indicator is off. When the hybrid system is operating, the gasoline engine may automatically start, or the cooling fans may suddenly operate even if the gasoline engine stops. Do not touch or approach rotating parts such as the fan, which may lead to fingers or clothing (especially a tie, a scarf or a muffler) getting caught, resulting in serious injury.

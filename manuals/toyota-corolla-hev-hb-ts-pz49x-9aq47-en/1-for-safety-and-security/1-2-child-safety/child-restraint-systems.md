@@ -42,15 +42,15 @@ Child restraint system installation method: [P.66](child-restraint-systems.md#pa
 - Prioritize and observe the warnings, as well as the laws and regulations for child restraint systems.
 - Use a child restraint system until the child becomes large enough to properly wear the vehicle’s seat belt.
 - Choose a child restraint system appropriate to the age and size of the child.
-- Note that not all child restraint systems can fit in all vehicles. Before using or purchasing a child restraint system, check the compatibility of the child restraint system with seat positions. (→[P.55](child-restraint-systems.md#page-55), [61](child-restraint-systems.md#page-61))
+- Note that not all child restraint systems can fit in all vehicles.\
+  Before using or purchasing a child restraint system, check the compatibility of the child restraint system with seat positions. (→[P.55](child-restraint-systems.md#page-55), [61](child-restraint-systems.md#page-61))
 
 > [!CAUTION]
 > **WARNING**
 >
 > #### When a child is riding
 >
-> Observe the following precautions.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions. Failure to do so may result in death or serious injury.
 >
 > - For effective protection in automobile accidents and sudden stops, a child must be properly restrained, using a seat belt or child restraint system which is correctly installed. For installation details, refer to the operation manual enclosed with the child restraint system. General installation instruction is provided in this manual.
 > - Toyota strongly urges the use of a proper child restraint system that conforms to the weight and size of the child, installed on the rear seat. According to accident statistics, the child is safer when properly restrained in the rear seat than in the front seat.
@@ -157,7 +157,8 @@ Check the selected child restraint system together with the following [Before co
 
 1. Checking the child restraint system standards.\
    Use a child restraint system that conforms to UN(ECE) R44\*1 or UN(ECE) R129\*1, 2.\
-   The following approval mark is displayed on child restraint systems which are conformed. Check for an approval mark attached to the child restraint system.
+   The following approval mark is displayed on child restraint systems which are conformed.\
+   Check for an approval mark attached to the child restraint system.
 
 ![Figure, page 55](figures/p055-2.webp)
 
@@ -172,7 +173,8 @@ The weight range of the child who is applicable for an UN(ECE) R44 approval mark
 The height range of the child who is applicable as well as available weights for an UN(ECE) R129 approval mark is indicated.
 
 2. Checking the category of the child restraint system.\
-   Check the approval mark of the child restraint system for which of the following categories the child restraint system is suitable. Also, if there are any uncertainties, check the user’s guide included with the child restraint system or contact the retailer of the child restraint system.
+   Check the approval mark of the child restraint system for which of the following categories the child restraint system is suitable.\
+   Also, if there are any uncertainties, check the user’s guide included with the child restraint system or contact the retailer of the child restraint system.
    - “universal”
    - “semi-universal”
    - “restricted”
@@ -217,7 +219,8 @@ Never use a rearward-facing child restraint system on the front passenger seat w
 
 ![Figure, page 57](figures/p057-8.webp)
 
-\*3: If the head restraint interferes with your child restraint system, and the head restraint can be removed, remove the head restraint. Otherwise, put the head restraint in the upper most position.
+\*3: If the head restraint interferes with your child restraint system, and the head restraint can be removed, remove the head restraint.\
+Otherwise, put the head restraint in the upper most position.
 
 \*4: Not suitable for child restraint systems with support leg.
 
@@ -284,13 +287,13 @@ If your child restraint system has no kind of “fixture” (or if you cannot fi
 <tr><td>D</td><td>R2</td><td>Reduced-size, rearward-facing child restraint systems</td></tr>
 <tr><td>—</td><td>R2X</td><td>Reduced-size, rearward-facing child restraint systems</td></tr>
 <tr><td>E</td><td>R1</td><td>Rearward-facing infant seat</td></tr>
-<tr><td rowspan="5">I</td><td rowspan="5">9 to 18 kg (20 to 39 lb.)</td><td>A</td><td>F3</td><td>Full-height, forward-facing child restraint systems</td></tr>
+<tr><td rowspan="5">I</td><td rowspan="5">9 to 18 kg<br>(20 to 39 lb.)</td><td>A</td><td>F3</td><td>Full-height, forward-facing child restraint systems</td></tr>
 <tr><td>B</td><td>F2</td><td>Reduced-height, forward-facing child restraint systems</td></tr>
 <tr><td>B1</td><td>F2X</td><td>Reduced-height, forward-facing child restraint systems</td></tr>
 <tr><td>C</td><td>R3</td><td>Full-size, rearward-facing child restraint systems</td></tr>
 <tr><td>D</td><td>R2</td><td>Reduced-size, rearward-facing child restraint systems</td></tr>
-<tr><td>II</td><td>15 to 25 kg (34 to 55 lb.)</td><td rowspan="2">—</td><td rowspan="2">B2, B3</td><td rowspan="2">Junior seat</td></tr>
-<tr><td>III</td><td>22 to 36 kg (48 to 79 lb.)</td></tr>
+<tr><td>II</td><td>15 to 25 kg<br>(34 to 55 lb.)</td><td rowspan="2">—</td><td rowspan="2">B2, B3</td><td rowspan="2">Junior seat</td></tr>
+<tr><td>III</td><td>22 to 36 kg<br>(48 to 79 lb.)</td></tr>
 </table>
 
 <a id="page-61"></a>
@@ -333,7 +336,8 @@ Check the selected child restraint system together with the following [Before co
 
 1. Checking the child restraint system standards.\
    Use a child restraint system that conforms to UN(ECE) R44\*1 or UN(ECE) R129\*1, 2.\
-   The following approval mark is displayed on child restraint systems which are conformed. Check for an approval mark attached to the child restraint system.
+   The following approval mark is displayed on child restraint systems which are conformed.\
+   Check for an approval mark attached to the child restraint system.
 
 ![Figure, page 62](figures/p062-1.webp)
 
@@ -348,7 +352,8 @@ The height range of the child who is applicable as well as available weights for
 <a id="page-63"></a>
 
 2. Checking the category of the child restraint system.\
-   Check the approval mark of the child restraint system for which of the following categories the child restraint system is suitable. Also, if there are any uncertainties, check the user’s guide included with the child restraint system or contact the retailer of the child restraint system.
+   Check the approval mark of the child restraint system for which of the following categories the child restraint system is suitable.\
+   Also, if there are any uncertainties, check the user’s guide included with the child restraint system or contact the retailer of the child restraint system.
    - “universal”
    - “semi-universal”
    - “restricted”
@@ -391,7 +396,8 @@ The height range of the child who is applicable as well as available weights for
 
 ![Figure, page 64](figures/p064-1.webp)
 
-\*3: If the head restraint interferes with your child restraint system, and the head restraint can be removed, remove the head restraint. Otherwise, put the head restraint in the upper most position.
+\*3: If the head restraint interferes with your child restraint system, and the head restraint can be removed, remove the head restraint.\
+Otherwise, put the head restraint in the upper most position.
 
 \*4: Use only a front-facing child restraint system when the airbag manual on-off switch is on.
 
@@ -511,8 +517,7 @@ You may need a locking clip to install the child restraint system. Follow the in
 >
 > #### When installing a child restraint system
 >
-> Observe the following precautions.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions. Failure to do so may result in death or serious injury.
 >
 > - Do not allow children to play with the seat belt. If the seat belt becomes twisted around a child’s neck, it may lead to choking or other serious injuries that could result in death. If this occurs and the buckle cannot be unfastened, scissors should be used to cut the belt.
 > - Ensure that the belt and plate are securely locked and the seat belt is not twisted.
@@ -568,8 +573,7 @@ Adjust the support leg and ISOFIX connectors as follows:
 >
 > #### When installing a child restraint system
 >
-> Observe the following precautions.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions. Failure to do so may result in death or serious injury.
 >
 > - After securing a child restraint system, never adjust the seat.
 > - When using the lower anchorages, be sure that there are no foreign objects around the anchorages and that the seat belt is not caught behind the child restraint system.
@@ -615,8 +619,7 @@ When installing the child restraint system with the head restraint being raised,
 >
 > #### When installing a child restraint system
 >
-> Observe the following precautions.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions. Failure to do so may result in death or serious injury.
 >
 > - Firmly attach the top strap and make sure that the belt is not twisted.
 > - Do not attach the top strap to anything other than the top tether anchorages.

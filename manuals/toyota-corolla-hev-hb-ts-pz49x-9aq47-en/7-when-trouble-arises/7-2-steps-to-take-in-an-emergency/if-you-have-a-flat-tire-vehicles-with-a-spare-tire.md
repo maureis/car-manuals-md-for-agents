@@ -137,7 +137,8 @@ pages: [488, 500]
 
 2. Secure the deck board.
 
-When the luggage cover is installed: Hook the deck board handle onto the underside of the luggage cover as shown in the illustration, to secure the deck board.
+When the luggage cover is installed:\
+Hook the deck board handle onto the underside of the luggage cover as shown in the illustration, to secure the deck board.
 
 ![Figure, page 493](figures/p493-2.webp)
 

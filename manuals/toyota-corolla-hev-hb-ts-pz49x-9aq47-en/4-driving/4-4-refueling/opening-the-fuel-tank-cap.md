@@ -35,8 +35,7 @@ To help prevent incorrect fueling, your vehicle has a fuel tank opening that onl
 >
 > #### When refueling the vehicle
 >
-> Observe the following precautions while refueling the vehicle.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions while refueling the vehicle. Failure to do so may result in death or serious injury.
 >
 > - After exiting the vehicle and before opening the fuel door, touch an unpainted metal surface to discharge any static electricity. It is important to discharge static electricity before refueling because sparks resulting from static electricity can cause fuel vapors to ignite while refueling.
 > - Always hold the grips on the fuel tank cap and turn it slowly to remove it.\
@@ -64,7 +63,8 @@ To help prevent incorrect fueling, your vehicle has a fuel tank opening that onl
 >
 > #### Refueling
 >
-> Do not spill fuel during refueling. Doing so may damage the vehicle, such as causing the emission control system to operate abnormally or damaging fuel system components or the vehicle’s painted surface.
+> Do not spill fuel during refueling.\
+> Doing so may damage the vehicle, such as causing the emission control system to operate abnormally or damaging fuel system components or the vehicle’s painted surface.
 
 ## Opening the fuel tank cap
 

@@ -59,8 +59,7 @@ If the volume setting of the audio system is high or the surrounding area is lou
 
 ### Customization
 
-Some functions can be customized.\
-(→[P.529](../../8-vehicle-specifications/8-2-customization/customizable-features.md#page-529))
+Some functions can be customized. (→[P.529](../../8-vehicle-specifications/8-2-customization/customizable-features.md#page-529))
 
 > [!CAUTION]
 > **WARNING**
@@ -165,7 +164,6 @@ The safe exit assist will detect a vehicle present in the detection area in the 
   - When towing with the vehicle
   - When stopped on a steep slope
   - When stopped on a curve or at the exit of a curve
-
   - When a vehicle or bicycle approaches from behind a vehicle stopped in an adjacent lane
 
 ---

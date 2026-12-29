@@ -88,7 +88,8 @@ Push the mirror back in the direction of the vehicle’s rear.
 
 `B` Extends the mirrors
 
-Putting the outside rear view mirror folding switch in the neutral position sets the mirrors to automatic mode. Automatic mode allows the folding or extending of the mirrors to be linked to locking/unlocking of the doors.
+Putting the outside rear view mirror folding switch in the neutral position sets the mirrors to automatic mode.\
+Automatic mode allows the folding or extending of the mirrors to be linked to locking/unlocking of the doors.
 
 ### Using automatic mode in cold weather (vehicles with automatic mode)
 

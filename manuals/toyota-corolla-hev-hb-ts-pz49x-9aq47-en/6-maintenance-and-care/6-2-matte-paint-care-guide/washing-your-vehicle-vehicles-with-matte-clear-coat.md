@@ -25,7 +25,7 @@ If the tires or chassis parts are excessively dirty, make sure to wash them firs
 
 If dirt is not easily washed off, bring the hose or sprayer nozzle closer to the vehicle body to slightly increase the water pressure.
 
-![Figure, page 394](figures/p394-2.webp)
+![Applying water to the vehicle body](figures/p394-2-applying-water-to-the-vehicle-body.webp)
 
 <a id="page-395"></a>
 
@@ -34,7 +34,7 @@ If dirt is not easily washed off, bring the hose or sprayer nozzle closer to the
 
 If dirt persists (→[P.395](washing-your-vehicle-vehicles-with-matte-clear-coat.md#page-395))
 
-![Figure, page 395](figures/p395-1.webp)
+![Wiping the vehicle body with a chamois cloth while applying water](figures/p395-1-wiping-with-chamois-cloth-and-water.webp)
 
 3. Using another soft chamois cloth, dry the vehicle while taking care to not rub the vehicle body.
 
@@ -42,7 +42,7 @@ Make sure to remove any standing water before it evaporates.
 
 Do not use the same chamois cloth that was used to wash the vehicle (step 2).
 
-![Figure, page 395](figures/p395-2.webp)
+![Drying the vehicle with a chamois cloth](figures/p395-2-drying-with-chamois-cloth.webp)
 
 ### If dirt cannot be washed off with water alone
 
@@ -50,7 +50,7 @@ Do not use the same chamois cloth that was used to wash the vehicle (step 2).
 
 If liquid, such as rain water or tap water, evaporates on a painted surface, dirt or minerals in the liquid may be left behind. If not cleaned off, the contaminants may settle into the textured surface of the matte clear coat, making it difficult to clean off with water alone.
 
-![Figure, page 395](figures/p395-3.webp)
+![Removing contaminants with citric acid](figures/p395-3-removing-contaminants-with-citric-acid.webp)
 
 `A` Contaminant
 
@@ -71,7 +71,7 @@ If these materials are not cleaned off, contaminants, such as proteins and oil, 
 
 <a id="page-396"></a>
 
-![Figure, page 396](figures/p396-1.webp)
+![Removing contaminants with neutral detergent](figures/p396-1-removing-contaminants-with-neutral-detergent.webp)
 
 `A` Contaminant
 
@@ -86,15 +86,16 @@ Thoroughly soak a soft chamois cloth in the neutral detergent solution, covering
 >
 > #### Avoiding damage to the painted surfaces
 >
-> Observe the following precautions. Otherwise, the painted surfaces of your vehicle may be damaged and permanently lose their matte properties.
+> Observe the following precautions.\
+> Otherwise, the painted surfaces of your vehicle may be damaged and permanently lose their matte properties.
 >
 > - When washing the vehicle, do not use a highpressure pressure washer.
 >
-> ![Figure, page 396](figures/p396-2.webp)
+> ![Do not use a pressure washer](figures/p396-2-do-not-use-a-pressure-washer.webp)
 >
 > - When washing the vehicle, do not use a brush.
 >
-> ![Figure, page 396](figures/p396-3.webp)
+> ![Do not use a brush](figures/p396-3-do-not-use-a-brush.webp)
 >
 > - Do not use rubbing or polishing compounds (ex. scratch remover).
 > - Do not rub the vehicle body.

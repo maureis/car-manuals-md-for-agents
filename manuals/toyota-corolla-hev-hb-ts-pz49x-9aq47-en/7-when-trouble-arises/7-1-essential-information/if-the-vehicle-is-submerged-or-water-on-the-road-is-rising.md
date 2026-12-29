@@ -32,7 +32,8 @@ When the water level exceeds the floor and time has passed, the electrical equip
 
 ### Using an emergency escape hammer\*1
 
-Laminated glass\*2 is used in the windshield and the windows on this vehicle. Laminated glass cannot be shattered with an emergency hammer\*1.
+Laminated glass\*2 is used in the windshield and the windows on this vehicle.\
+Laminated glass cannot be shattered with an emergency hammer\*1.
 
 \*1: Contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer or aftermarket accessory manufacturer for further information about an emergency hammer.
 

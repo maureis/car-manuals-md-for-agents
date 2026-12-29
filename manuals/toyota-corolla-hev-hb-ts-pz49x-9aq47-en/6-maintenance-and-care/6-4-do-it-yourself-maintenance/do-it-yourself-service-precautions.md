@@ -22,7 +22,7 @@ pages: [403, 405]
 | Items | Parts and tools |
 |---|---|
 | 12-volt battery condition (→[P.414](engine-compartment.md#page-414), [417](12-volt-battery-m20a-fxs-engine.md#page-417)) | ▶ 2ZR-FXE engine<br>• Warm water<br>• Baking soda<br>• Grease<br>• Conventional wrench (for terminal clamp bolts)<br>▶ M20A-FXS engine<br>• Grease<br>• Conventional wrench (for terminal clamp bolts) |
-| Engine/power control unit coolant level (→[P.413](engine-compartment.md#page-413)) | • “Toyota Super Long Life Coolant” or a similar high quality ethylene glycol-based non-silicate, non-amine, non-nitrite and non-borate coolant with long-life hybrid organic acid technology.<br>“Toyota Super<br>Long Life Coolant” is pre-mixed with 50% coolant and 50% deionized water.<br>• Funnel (used only for adding coolant) |
+| Engine/power control unit coolant level (→[P.413](engine-compartment.md#page-413)) | • “Toyota Super Long Life Coolant” or a similar high quality ethylene glycol-based non-silicate, non-amine, non-nitrite and non-borate coolant with long-life hybrid organic acid technology.<br>“Toyota Super Long Life Coolant” is pre-mixed with 50% coolant and 50% deionized water.<br>• Funnel (used only for adding coolant) |
 | Engine oil level (→[P.409](engine-compartment.md#page-409)) | • “Toyota Genuine Motor Oil” or equivalent<br>• Rag or paper towel<br>• Funnel (used only for adding engine oil) |
 
 <a id="page-404"></a>
@@ -54,7 +54,8 @@ pages: [403, 405]
 >
 > #### When working near the electric cooling fans or radiator grille
 >
-> Be sure the power switch is OFF. With the power switch in ON, the electric cooling fans may automatically start to run if the air conditioning is on and/or the coolant temperature is high. (→[P.414](engine-compartment.md#page-414))
+> Be sure the power switch is OFF.\
+> With the power switch in ON, the electric cooling fans may automatically start to run if the air conditioning is on and/or the coolant temperature is high. (→[P.414](engine-compartment.md#page-414))
 >
 > #### Safety glasses
 >

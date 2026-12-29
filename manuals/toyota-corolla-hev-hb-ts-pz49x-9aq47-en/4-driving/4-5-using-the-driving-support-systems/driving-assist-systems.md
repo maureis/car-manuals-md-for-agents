@@ -62,11 +62,9 @@ When the SRS airbag sensor detects a collision and the system operates, the brak
 
 ### When the TRC/VSC systems are operating
 
-The slip indicator light will flash while the
-
 <a id="page-335"></a>
 
-TRC/VSC systems are operating.
+The slip indicator light will flash while the TRC/VSC systems are operating.
 
 ![Figure, page 335](figures/p335-1.webp)
 

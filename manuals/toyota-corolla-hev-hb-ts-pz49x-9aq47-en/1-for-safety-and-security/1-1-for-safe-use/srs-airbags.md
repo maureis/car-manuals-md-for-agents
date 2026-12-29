@@ -205,7 +205,8 @@ In the following cases, the vehicle will require inspection and/or repair. Conta
 > Since the risk zone for the driver’s airbag is the first 50 - 75 mm (2 - 3 in.) of inflation, placing yourself 250 mm (10 in.) from your driver airbag provides you with a clear margin of safety. This distance is measured from the center of the steering wheel to your breastbone. If you sit less than 250 mm (10 in.) away now, you can change your driving position in several ways:
 >
 >   - Move your seat to the rear as far as you can while still reaching the pedals comfortably.
->   - Slightly recline the back of the seat. Although vehicle designs vary, many drivers can achieve the 250 mm (10 in.) distance, even with the driver seat all the way forward, simply by reclining the back of the seat somewhat. If reclining the back of your seat makes it hard to see the road, raise yourself by using a firm, non-slippery cushion, or raise the seat if your vehicle has that feature.
+>   - Slightly recline the back of the seat.\
+>     Although vehicle designs vary, many drivers can achieve the 250 mm (10 in.) distance, even with the driver seat all the way forward, simply by reclining the back of the seat somewhat. If reclining the back of your seat makes it hard to see the road, raise yourself by using a firm, non-slippery cushion, or raise the seat if your vehicle has that feature.
 >   - If your steering wheel is adjustable, tilt it downward. This points the airbag toward your chest instead of your head and neck.
 >
 > The seat should be adjusted as recommended above, while still maintaining control of the foot pedals, steering wheel, and your view of the instrument panel controls.

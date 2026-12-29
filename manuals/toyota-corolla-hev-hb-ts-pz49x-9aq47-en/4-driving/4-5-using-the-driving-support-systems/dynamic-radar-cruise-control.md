@@ -193,12 +193,11 @@ If a preceding vehicle is detected, the preceding vehicle mark will be displayed
 
 ![Figure, page 283](figures/p283-1.webp)
 
-| Illustration Num- | Vehicle-to-vehicle dis- | Approximate Distance (Vehicle Speed: |
-|---|---|---|
-| ber | tance | 100 km/h [60 mph]) |
+| Illustration Number | Vehicle-to-vehicle distance | Approximate Distance (Vehicle Speed: 100 km/h [60 mph]) |
 |---|---|---|
 | 1 | Short | Approximately 25 m (85 ft.) |
-| 2<br>3 | Medium<br>Long | Approximately 30 m (100 ft.)<br>Approximately 45 m (145 ft.) |
+| 2 | Medium | Approximately 30 m (100 ft.) |
+| 3 | Long | Approximately 45 m (145 ft.) |
 | 4 | Extra long | Approximately 60 m (200 ft.) |
 
 The actual vehicle-to-vehicle distance varies in accordance with the vehicle speed. Also, when the vehicle is stopped by system control, it will be stopped at a certain distance from the preceding vehicle, depending on the situation, regardless of the setting.

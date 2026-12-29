@@ -34,7 +34,8 @@ Rear radar sensors are used to detect approaching vehicles in the detection area
 >
 > #### Cautions regarding the use of the system
 >
-> Do not overly rely on the system, as doing so may lead to an accident. Always drive while checking the safety of the surroundings of the vehicle.Depending on the vehicle and road conditions, weather, etc., the system may not operate.\
+> Do not overly rely on the system, as doing so may lead to an accident.\
+> Always drive while checking the safety of the surroundings of the vehicle.Depending on the vehicle and road conditions, weather, etc., the system may not operate.\
 > The detection capabilities of sensorsand radars are limited. Always drive while checking the safety of the surroundings of the vehicle.
 >
 > - The driver is solely responsible for safe driving. Always drive carefully, taking care to observe your surroundings. The Parking Support Brake system is designed to provide support to lessen the severity of collisions. However, it may not operate in some situations.

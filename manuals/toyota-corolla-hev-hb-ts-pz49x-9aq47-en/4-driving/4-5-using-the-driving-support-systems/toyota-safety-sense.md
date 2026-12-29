@@ -142,8 +142,7 @@ Various sensors are used to obtain the necessary information for system operatio
 >
 > #### To prevent malfunction of the radar sensors
 >
-> Observe the following precautions.\
-> Failure to do so may lead to a radar sensor not operating properly, possibly leading to an accident resulting in death or serious injury.
+> Observe the following precautions. Failure to do so may lead to a radar sensor not operating properly, possibly leading to an accident resulting in death or serious injury.
 >
 > - Keep the radar sensors and radar sensor covers clean at all times.
 >
@@ -201,7 +200,8 @@ Various sensors are used to obtain the necessary information for system operatio
 >   If the windshield has been replaced, recalibration of the front camera will be necessary. For details, contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 > - Do not allow liquids to contact the front camera.
 > - Do not allow bright lights to shine into the front camera.
-> - Do not damage the lens of the front camera or allow it to become dirty. When cleaning the inside of the windshield, do not allow glass cleaner to contact the lens of the front camera. Do not touch the lens of the front camera.\
+> - Do not damage the lens of the front camera or allow it to become dirty.\
+>   When cleaning the inside of the windshield, do not allow glass cleaner to contact the lens of the front camera. Do not touch the lens of the front camera.\
 >   If the lens of the front camera is dirty or damaged, contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 > - Do not subject the front camera to a strong impact.
 > - Do not change the position or orientation of the front camera or remove it.

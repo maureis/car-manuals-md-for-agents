@@ -17,7 +17,8 @@ pages: [172, 174]
 
 ## Opening and closing the power windows
 
-The power windows can be opened and closed using the switches. Operating the switch moves the windows as follows:
+The power windows can be opened and closed using the switches.\
+Operating the switch moves the windows as follows:
 
 ![Power window switch](figures/p172-1-power-window-switch.webp)
 
@@ -76,8 +77,7 @@ Some functions can be customized. (→[P.529](../../8-vehicle-specifications/8-2
 > [!CAUTION]
 > **WARNING**
 >
-> Observe the following precautions.\
-> Failure to do so may result in death or serious injury.
+> Observe the following precautions. Failure to do so may result in death or serious injury.
 >
 > #### Closing the windows
 >

@@ -25,9 +25,7 @@ Operating the ![Figure, page 217](figures/p217-1.webp) switch turns on the light
 
 ![Figure, page 217](figures/p217-2.webp)
 
-\*: When the switch is turned to the position 3 ![Figure, page 217](figures/p217-8.webp) and released, the switch automat-
-
-ically returns to the position 2 ![Figure, page 217](figures/p217-3.webp).
+\*: When the switch is turned to the position 3 ![Figure, page 217](figures/p217-8.webp) and released, the switch automatically returns to the position 2 ![Figure, page 217](figures/p217-3.webp).
 
 <table>
 <tr><td></td><td colspan="2">Illumination condition</td></tr>
@@ -37,11 +35,9 @@ ically returns to the position 2 ![Figure, page 217](figures/p217-3.webp).
 <tr><td>3 <img src="figures/p217-6.webp" alt="Figure, page 217"> *1</td><td>The daytime running lights (→<a href="headlight-switch.md#page-219">P.219</a>), front position, tail, license plate and instrument panel lights turn on</td><td>The front position, tail, license plate and instrument panel lights turn on*3</td></tr>
 </table>
 
-\*1: To change the illumination condition to 3 ![Figure, page 217](figures/p217-9.webp), the ![Figure, page 217](figures/p217-10.webp) switch must be held in
-
 <a id="page-218"></a>
 
-the 3 ![Figure, page 217](figures/p217-7.webp) position for approximately 1 second before releasing it. If the switch is not held in the position for approximately 1 second, the lights will continue to operate according to the 2 ![Figure, page 218](figures/p218-1.webp) condition.
+\*1: To change the illumination condition to 3 ![Figure, page 217](figures/p217-9.webp), the ![Figure, page 217](figures/p217-10.webp) switch must be held in the 3 ![Figure, page 217](figures/p217-7.webp) position for approximately 1 second before releasing it. If the switch is not held in the position for approximately 1 second, the lights will continue to operate according to the 2 ![Figure, page 218](figures/p218-1.webp) condition.
 
 \*2: The tail, license plate and instrument panel lights turn on and off automatically according to the brightness of the vehicle surroundings.
 
@@ -55,9 +51,7 @@ When the switch is turned to the position 1 ![Figure, page 218](figures/p218-9.w
 
 ![Figure, page 218](figures/p218-4.webp)
 
-\*: When the switch is turned to the position 3 ![Figure, page 218](figures/p218-10.webp) and released, the switch automat-
-
-ically returns to the position 2 ![Figure, page 218](figures/p218-5.webp).
+\*: When the switch is turned to the position 3 ![Figure, page 218](figures/p218-10.webp) and released, the switch automatically returns to the position 2 ![Figure, page 218](figures/p218-5.webp).
 
 <table>
 <tr><td></td><td colspan="2">Illumination condition</td></tr>
@@ -75,9 +69,7 @@ The power switch is in ON.
 
 ### Daytime running light system
 
-To make your vehicle more visible to other drivers during daytime driving, the daytime running lights turn on automatically whenever the hybrid system is started and the parking brake is released with the headlight switch in the
-
-![Figure, page 219](figures/p219-1.webp) \* position. (Illuminate brighter than the front position lights.) Daytime running lights turn off at night. Daytime running lights are not designed for use at night.
+To make your vehicle more visible to other drivers during daytime driving, the daytime running lights turn on automatically whenever the hybrid system is started and the parking brake is released with the headlight switch in the ![Figure, page 219](figures/p219-1.webp)\* position. (Illuminate brighter than the front position lights.) Daytime running lights turn off at night. Daytime running lights are not designed for use at night.
 
 \*: When the surroundings are bright.
 

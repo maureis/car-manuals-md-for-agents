@@ -26,7 +26,8 @@ pages: [477, 488]
 >
 > #### If you have a flat tire
 >
-> Do not continue driving with a flat tire. Driving even a short distance with a flat tire can damage the tire and the wheel beyond repair, which could result in an accident.
+> Do not continue driving with a flat tire.\
+> Driving even a short distance with a flat tire can damage the tire and the wheel beyond repair, which could result in an accident.
 
 ## Before repairing the tire
 
@@ -291,7 +292,8 @@ Wagon: Place the bottle in the original bag.
 <a id="page-486"></a>
 
 26. Turn the compressor switch to ![Switch on symbol](figures/p485-5-switch-on-symbol.webp) (on) to inflate the tire until the specified air pressure is reached. Drive for about 5 km (3 miles) and then perform step 24.
-27. Hatchback: Store the compressor in the luggage compartment. Wagon: Place the compressor in the original bag and store the repair kit in the luggage compartment.
+27. Hatchback: Store the compressor in the luggage compartment.\
+    Wagon: Place the compressor in the original bag and store the repair kit in the luggage compartment.
 28. Taking precautions to avoid sudden braking, sudden acceleration and sharp turns, drive carefully at under 80 km/h (50 mph) to the nearest any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer for tire repair or replacement.
 
 When having the tire repaired or replaced, make sure to tell any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer that the sealant is injected.
@@ -316,7 +318,8 @@ If the air pressure is under the designated pressure, turn the compressor switch
 >
 > #### Do not drive the vehicle with a flat tire
 >
-> Do not continue driving with a flat tire. Driving even a short distance with a flat tire can damage the tire and the wheel beyond repair.
+> Do not continue driving with a flat tire.\
+> Driving even a short distance with a flat tire can damage the tire and the wheel beyond repair.
 >
 > Driving with a flat tire may cause a circumferential groove on the side wall. In such a case, the tire may explode when using a repair kit.
 >

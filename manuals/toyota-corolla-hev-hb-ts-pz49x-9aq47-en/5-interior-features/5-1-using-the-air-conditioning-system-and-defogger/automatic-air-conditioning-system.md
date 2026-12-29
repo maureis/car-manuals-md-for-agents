@@ -206,17 +206,15 @@ Close all windows. If dust thrown up by the vehicle is still drawn into the vehi
 
 ### Operation of the air conditioning system in Eco drive mode
 
+<a id="page-350"></a>
+
 - In Eco drive mode, the air conditioning system is controlled as follows to prioritize fuel efficiency:
   - Engine speed and compressor operation controlled to restrict heating/cooling capacity
   - Fan speed restricted when automatic mode is selected
 - To improve air conditioning performance, perform the following operations:
   - Adjust the fan speed
   - Turn off Eco drive mode (→[P.332](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-332))
-- Even when the drive mode is set to
-
-<a id="page-350"></a>
-
-Eco drive mode, the air conditioning eco mode can be turned off by pressing the “FAST/ECO” switch. (→[P.349](automatic-air-conditioning-system.md#page-349))
+- Even when the drive mode is set to Eco drive mode, the air conditioning eco mode can be turned off by pressing the “FAST/ECO” switch. (→[P.349](automatic-air-conditioning-system.md#page-349))
 
 ### When the outside temperature falls to nearly 0°C (32°F)
 
@@ -294,7 +292,8 @@ Some functions can be customized. (→[P.529](../../8-vehicle-specifications/8-2
 >
 > #### To prevent damage to the nanoe™ X generator (if equipped)
 >
-> Do not insert anything into the front passenger’s side vent, attach anything to it, or use sprays around it. These actions could cause the generator to malfunction.
+> Do not insert anything into the front passenger’s side vent, attach anything to it, or use sprays around it.\
+> These actions could cause the generator to malfunction.
 
 ## Using automatic mode
 
@@ -312,7 +311,7 @@ Therefore, the fan may stop for a while until warm or cool air is ready to flow 
 
 ## Windshield wiper de-icer (if equipped)
 
-![Figure, page 351](figures/p351-1.webp)
+![Windshield wiper de-icer switch](figures/p351-1-windshield-wiper-de-icer-switch.webp)
 
 Prevent ice from building up on the windshield and wiper blades.
 

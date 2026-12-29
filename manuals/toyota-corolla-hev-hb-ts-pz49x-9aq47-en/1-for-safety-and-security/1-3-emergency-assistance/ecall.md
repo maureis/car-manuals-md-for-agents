@@ -35,7 +35,8 @@ pages: [72, 81]
 
 `C` Indicator lights
 
-\*: This button is intended for communication with the eCall system operator. Other SOS buttons available in other systems of a motor vehicle do not relate to the device and are not intended for communication with the eCall system operator.
+\*: This button is intended for communication with the eCall system operator.\
+Other SOS buttons available in other systems of a motor vehicle do not relate to the device and are not intended for communication with the eCall system operator.
 
 ## Emergency Notification Services
 

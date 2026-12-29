@@ -45,7 +45,8 @@ Press the ![Figure, page 515](figures/p515-1.webp) switch to turn off TRC.
 >
 > #### When shifting the shift lever
 >
-> Be careful not to shift the shift lever with the accelerator pedal depressed. This may lead to unexpected rapid acceleration of the vehicle that may cause an accident resulting in death or serious injury.
+> Be careful not to shift the shift lever with the accelerator pedal depressed.\
+> This may lead to unexpected rapid acceleration of the vehicle that may cause an accident resulting in death or serious injury.
 >
 > To release the parking brake by shifting to N. (→[P.213](../../4-driving/4-2-driving-procedures/parking-brake.md#page-213))
 

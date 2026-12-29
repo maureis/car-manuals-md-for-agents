@@ -81,7 +81,8 @@ If the interior lights remain on when the power switch is turned off, the lights
 ### The interior lights may turn on automatically when
 
 If any of the SRS airbags deploy (inflate) or in the event of a strong rear impact, the interior lights will turn on automatically.\
-The interior lights will turn off automatically after approximately 20 minutes. The interior lights can be turned off manually. However, in order to help prevent further collisions, it is recommended that they be left on until safety can be ensured.\
+The interior lights will turn off automatically after approximately 20 minutes.\
+The interior lights can be turned off manually. However, in order to help prevent further collisions, it is recommended that they be left on until safety can be ensured.\
 (The interior lights may not turn on automatically depending on the force of the impact and conditions of the collision.)
 
 ### Customization

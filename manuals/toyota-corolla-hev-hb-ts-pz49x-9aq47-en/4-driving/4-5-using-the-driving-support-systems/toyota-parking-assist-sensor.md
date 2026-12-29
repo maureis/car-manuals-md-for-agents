@@ -153,10 +153,7 @@ The following situations may occur during use.
 
 Certain vehicle conditions and the surrounding environment may affect the ability of a sensor to correctly detect objects. Particular instances where this may occur are listed below.
 
-- There is dirt, snow or ice on a sensor.
-
-(Cleaning the sensors will resolve this problem.)
-
+- There is dirt, snow or ice on a sensor. (Cleaning the sensors will resolve this problem.)
 - A sensor is frozen. (Thawing the area will resolve this problem.)\
   In especially cold weather, if a sensor is frozen the sensor display may be displayed abnormally, or objects, such as a wall, may not be detected.
 - A sensor is covered in any way.
@@ -228,8 +225,6 @@ The shape of the object may prevent the sensor from detecting it. Pay particular
 
 People may not be detected if they are wearing certain types of clothing.
 
-### The distance and buzzer
-
 ## Sensor detection display, object distance
 
 ### Detection range of the sensors
@@ -245,6 +240,8 @@ People may not be detected if they are wearing certain types of clothing.
 The diagram shows the detection range of the sensors. Note that the sensors cannot detect objects that are extremely close to the vehicle.
 
 The range of the sensors may change depending on the shape of the object, etc.
+
+### The distance and buzzer
 
 | Approximate distance to obstacle | Buzzer |
 |---|---|
@@ -276,9 +273,7 @@ A buzzer sounds when the sensors are operating.
 ### Adjusting the buzzer volume
 
 The buzzer volume can be adjusted on the multi-information display.\
-The volume of buzzers for the
-
-Toyota parking assist-sensor and RCTA function (if equipped) will be adjusted simultaneously.
+The volume of buzzers for the Toyota parking assist-sensor and RCTA function (if equipped) will be adjusted simultaneously.
 
 Use the meter control switches to change settings. (→[P.114](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-114), [120](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-12-3-inch-display.md#page-120))
 

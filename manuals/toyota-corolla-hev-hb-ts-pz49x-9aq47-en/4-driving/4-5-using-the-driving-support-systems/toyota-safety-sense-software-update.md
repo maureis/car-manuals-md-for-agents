@@ -55,9 +55,9 @@ The current software version can be checked from the driving assist function upd
 
 | Language | URL | QR code |
 |---|---|---|
-| English | https://www.toyota-europe.com/manual?parameter=om9aq47e. corollahbwg.2610.hev.vh | ![Figure, page 238](figures/p238-1.webp) |
-| French | https://www.toyota-europe.com/manual?parameter=om12v70k. corollahbwg.2610.hev.vh | ![Figure, page 238](figures/p238-2.webp) |
-| Spanish | https://www.toyota-europe.com/manual?parameter=om9aq48s. corollahbwg.2610.hev.vh | ![Figure, page 238](figures/p238-3.webp) |
+| English | https://www.toyota-europe.com/manual?parameter=om9aq47e.corollahbwg.2610.hev.vh | ![Figure, page 238](figures/p238-1.webp) |
+| French | https://www.toyota-europe.com/manual?parameter=om12v70k.corollahbwg.2610.hev.vh | ![Figure, page 238](figures/p238-2.webp) |
+| Spanish | https://www.toyota-europe.com/manual?parameter=om9aq48s.corollahbwg.2610.hev.vh | ![Figure, page 238](figures/p238-3.webp) |
 
 2. Select the file which includes the previously checked system version.
 

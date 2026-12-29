@@ -142,7 +142,8 @@ Comply with the relevant vehicle registration laws and confirm the availability 
 >   The exhaust system and exhaust gases can be extremely hot. These hot parts may cause a fire if there is any flammable material nearby.
 > - During normal driving, do not turn off the hybrid system. Turning the hybrid system off while driving will not cause loss of steering or braking control, however, power assist to the steering will be lost. This will make it more difficult to steer smoothly, so you should pull over and stop the vehicle as soon as it is safe to do so.\
 >   In the event of an emergency, such as if it becomes impossible to stop the vehicle in the normal way: →[P.454](../../7-when-trouble-arises/7-1-essential-information/if-your-vehicle-has-to-be-stopped-in-an-emergency.md#page-454)
-> - Vehicles without paddle shift switches: Use engine braking (shift position B) to maintain a safe speed when driving down a steep hill. Using the brakes continuously may cause the brakes to overheat and lose effectiveness. (→[P.204](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-204))
+> - Vehicles without paddle shift switches: Use engine braking (shift position B) to maintain a safe speed when driving down a steep hill.\
+>   Using the brakes continuously may cause the brakes to overheat and lose effectiveness. (→[P.204](../4-2-driving-procedures/hybrid-transmission-vehicles-without-paddle-shift-switches.md#page-204))
 > - Vehicles with paddle shift switches: Use engine braking (downshift) to maintain a safe speed when driving down a steep hill.\
 >   Using the brakes continuously may cause the brakes to overheat and lose effectiveness. (→[P.207](../4-2-driving-procedures/hybrid-transmission-vehicles-with-paddle-shift-switches.md#page-207))
 > - Do not adjust the positions of the steering wheel, the seat, or the inside or outside rear view mirrors while driving.\
@@ -161,7 +162,8 @@ Comply with the relevant vehicle registration laws and confirm the availability 
 >   Doing so may result in an accident or damage to the vehicle.
 > - Do not shift the shift lever to P while the vehicle is moving.\
 >   Doing so can damage the transmission and may result in a loss of vehicle control.
-> - Do not shift the shift lever to R while the vehicle is moving forward. Doing so can damage the transmission and may result in a loss of vehicle control.
+> - Do not shift the shift lever to R while the vehicle is moving forward.\
+>   Doing so can damage the transmission and may result in a loss of vehicle control.
 
 <a id="page-186"></a>
 
@@ -205,7 +207,8 @@ Comply with the relevant vehicle registration laws and confirm the availability 
 >
 > - Do not attach adhesive discs to the windshield or windows. Do not place containers such as air fresheners on the instrument panel or dashboard. Adhesive discs or containers may act as lenses, causing a fire in the vehicle.
 > - Do not leave a door or window open if the curved glass is coated with a metallized film such as a silver-colored one. Reflected sunlight may cause the glass to act as a lens, causing a fire.
-> - Always apply the parking brake, shift the shift lever to P, stop the hybrid system and lock the vehicle. Do not leave the vehicle unattended while the “READY” indicator is illuminated.\
+> - Always apply the parking brake, shift the shift lever to P, stop the hybrid system and lock the vehicle.\
+>   Do not leave the vehicle unattended while the “READY” indicator is illuminated.\
 >   If the vehicle is parked with the shift lever in P but the parking brake is not set, the vehicle may start to move, possibly leading to an accident.
 > - Do not touch the exhaust pipes while the “READY” indicator is illuminated or immediately after turning the hybrid system off.\
 >   Doing so may cause burns.
@@ -246,7 +249,8 @@ Comply with the relevant vehicle registration laws and confirm the availability 
 >
 > #### Avoiding damage to vehicle parts
 >
-> - Do not turn the steering wheel fully in either direction and hold it there for an extended period of time. Doing so may damage the power steering.
+> - Do not turn the steering wheel fully in either direction and hold it there for an extended period of time.\
+>   Doing so may damage the power steering.
 > - When driving over bumps in the road, drive as slowly as possible to avoid damaging the wheels, underside of the vehicle, etc.
 >
 > #### If you get a flat tire while driving

@@ -79,7 +79,8 @@ Pull the armrest down.
 >
 > #### Items unsuitable for the cup holder
 >
-> Do not place anything other than cups or beverage cans in the cup holders. Other items may be thrown out of the holders in the event of an accident or sudden braking and cause injury. If possible, cover hot drinks to prevent burns.
+> Do not place anything other than cups or beverage cans in the cup holders.\
+> Other items may be thrown out of the holders in the event of an accident or sudden braking and cause injury. If possible, cover hot drinks to prevent burns.
 
 ## Bottle holders/door pockets
 
@@ -128,7 +129,8 @@ The console box lid can be slid forward or backward.
 >
 > #### Caution while driving
 >
-> Keep the console box closed. Injuries may result in the event of an accident or sudden braking.
+> Keep the console box closed.\
+> Injuries may result in the event of an accident or sudden braking.
 
 ## Open trays (if equipped)
 
@@ -147,8 +149,7 @@ The console box lid can be slid forward or backward.
 >
 > #### Caution while driving
 >
-> Observe the following precautions when putting items in the open tray.\
-> Failure to do so may cause items to be thrown out of the tray in the event of sudden braking or steering. In these cases, the items may interfere with pedal operation or cause driver distraction, resulting in an accident.
+> Observe the following precautions when putting items in the open tray. Failure to do so may cause items to be thrown out of the tray in the event of sudden braking or steering. In these cases, the items may interfere with pedal operation or cause driver distraction, resulting in an accident.
 >
 > - Do not store items in the tray that can easily shift or roll out.
 > - Do not stack items in the tray higher than the tray’s edge.

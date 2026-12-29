@@ -226,7 +226,6 @@ Instances of the RCTA function unnecessarily detecting a vehicle and/or object m
 - When a sensor or the area around a sensor is extremely hot or cold
 - If the suspension has been modified or tires of a size other than specified are installed
 - If the front of the vehicle is raised or lowered due to the carried load
-
 - When towing with the vehicle
 
 ---

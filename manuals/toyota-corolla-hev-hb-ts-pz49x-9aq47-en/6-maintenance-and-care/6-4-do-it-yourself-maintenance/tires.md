@@ -86,7 +86,8 @@ When replacing the tires, check the tire valves for deformation, cracks, and oth
 >
 > #### Driving on rough roads
 >
-> Take particular care when driving on roads with loose surfaces or potholes. These conditions may cause losses in tire inflation pressure, reducing the cushioning ability of the tires. In addition, driving on rough roads may cause damage to the tires themselves, as well as the vehicle’s wheels and body.
+> Take particular care when driving on roads with loose surfaces or potholes.\
+> These conditions may cause losses in tire inflation pressure, reducing the cushioning ability of the tires. In addition, driving on rough roads may cause damage to the tires themselves, as well as the vehicle’s wheels and body.
 
 ## Tire rotation
 
