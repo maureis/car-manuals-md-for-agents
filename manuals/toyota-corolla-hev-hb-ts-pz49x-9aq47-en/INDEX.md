@@ -8,10 +8,64 @@ Knowledge base built from the owner's manual for the Corolla hybrid, hatchback a
 (wagon), publication PZ49X-9AQ47-EN, issue 1/10/2026, 680 pages. Each topic file reproduces its
 pages of the manual 1:1, with the manual's illustrations in the section's `figures/` folder.
 
-Which cars it covers: the cover gives "L/O 1/10/2026", read here as the line-off (production) date,
-so the edition is taken to apply to cars built from 1 October 2026 until the next edition. For
-earlier cars use the [previous edition, PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md)
-(cars built from 8 January 2024).
+Which cars it covers: hybrid hatchbacks and Touring Sports built from January 2026. The cover gives
+"L/O 1/10/2026"; L/O is the line-off (production) date, so Toyota issued this edition for cars built
+from October 2026. Cars built from 5 January 2026 until then have their own edition,
+**PZ49X-9AL73-EN** (L/O 05/01/2026, 672 pages). It is not in this repository, because its text
+differs from this one only in the points below.
+
+### Differences for cars built from January to September 2026
+
+The topic files reproduce the October edition. For a car built before October 2026 (or when the
+build date is unknown), check this list before answering. Page numbers are those of this edition;
+"January" is what PZ49X-9AL73-EN says.
+
+- **Headlight switch** ([p. 217](4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-217) to 219):
+  the switch itself is different.
+  - January: three positions that stay where they are set, 1 AUTO, 2 front position, tail, license
+    plate and instrument panel lights, 3 headlights and all of those lights. In AUTO the lights,
+    daytime running lights included, turn on and off automatically. There is no procedure for
+    turning the headlights off by holding the switch. With the power switch turned to ACC or OFF,
+    the lights turn off once the driver's door is opened.
+  - October: 1 headlights, 2 AUTO, 3 front position lights/off. Position 3 springs back to AUTO.
+  - To tell the two apart in the car: if the switch springs back to AUTO from one of its end
+    positions, it is the October type.
+- **Lights left on with the power switch off** turn off after 20 minutes in January, 10 minutes in
+  October: luggage compartment light
+  ([p. 147](3-before-driving/3-2-opening-closing-and-locking-the-doors/back-door.md#page-147),
+  [p. 150](3-before-driving/3-2-opening-closing-and-locking-the-doors/back-door.md#page-150)),
+  12-volt battery-saving function
+  ([p. 219](4-driving/4-3-operating-the-lights-and-wipers/headlight-switch.md#page-219)), interior lights
+  ([p. 357](5-interior-features/5-2-using-the-interior-lights/interior-lights-list.md#page-357)), vanity lights
+  ([p. 380](5-interior-features/5-4-other-interior-features/other-interior-features.md#page-380)).
+- **Auto power off** in ACC or ON
+  ([p. 201](4-driving/4-2-driving-procedures/power-ignition-switch.md#page-201)): after more than
+  20 minutes in January, "more than a few minutes" in October.
+- **Warning messages**
+  ([p. 472](7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-message-is-displayed.md#page-472) to 473):
+  October adds the message "Shift into P before exiting vehicle" and the advice to check for foreign
+  matter on the rear bumper near the radar sensor.
+- **Vehicle data recording**
+  ([p. 7](front-matter/for-your-information.md#page-7) to 8): October adds that personal information
+  identifying the owner is not recorded, and that data may be used for customer support related to a
+  collision.
+- **Notes only**: October adds where the security indicator is
+  ([p. 103](2-vehicle-status-information-and-indicators/2-1-instrument-cluster/warning-lights-and-indicators.md#page-103))
+  and that the rear seat reminder setting follows My Settings
+  ([p. 532](8-vehicle-specifications/8-2-customization/customizable-features.md#page-532)).
+- **Jack certification**: on p. 499 in January, in the certifications in
+  October ([p. 675](back-matter/certifications.md#page-675) to 677).
+
+Page numbers also differ by up to two pages from p. 219 on. The comparison covered the text of the
+manual without its illustrations and without the certifications.
+
+To read the January edition itself, open Toyota's
+[owner's manual catalogue](https://www.toyota.co.uk/customer/manuals), choose Corolla, "Corolla Hybrid
+Hatchback / Touring Sports", and the line-off date 5 January 2026, or search for PZ49X-9AL73-EN.
+
+For cars built before 2026 use the
+[edition PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md); it says what to do for
+cars built from February 2025.
 
 This edition describes Toyota Safety Sense software Ver. 3
 ([p. 237](4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense-software-update.md#page-237)).

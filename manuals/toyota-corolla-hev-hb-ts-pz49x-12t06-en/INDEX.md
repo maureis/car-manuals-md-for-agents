@@ -8,13 +8,28 @@ Knowledge base built from the owner's manual for the Corolla hybrid, hatchback a
 (wagon), publication PZ49X-12T06-EN, issue 08/01/2024, 648 pages. Each topic file reproduces its
 pages of the manual 1:1, with the manual's illustrations in the section's `figures/` folder.
 
-Which cars it covers: the cover gives "L/O 08/01/2024", read here as the line-off (production) date,
-so the edition is taken to apply to cars built from 8 January 2024 until the next edition,
-[PZ49X-9AQ47-EN](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/INDEX.md) (cars built from 1 October 2026).
+Which cars it covers: the cover gives "L/O 08/01/2024"; L/O is the line-off (production) date, so the
+edition applies to cars built from 8 January 2024 until the next edition, PZ49X-12T95-EN
+(L/O 03/02/2025, 652 pages).
+
+- **Cars built from February to December 2025**: their edition, PZ49X-12T95-EN, is not in this
+  repository. It is in Toyota's [owner's manual catalogue](https://www.toyota.co.uk/customer/manuals)
+  under Corolla, "Corolla Hybrid Hatchback / Touring Sports", line-off date 3 February 2025. This
+  edition is the closest one here (also Toyota Safety Sense Ver. 2), but the two differ. Known
+  differences: the order in which the radar cruise control distances change
+  ([p. 275](4-driving/4-5-using-the-driving-support-systems/dynamic-radar-cruise-control.md#page-275)) is reversed,
+  the RCTA alert distances
+  ([p. 305](4-driving/4-5-using-the-driving-support-systems/rcta-rear-crossing-traffic-alert-function.md#page-305)) are
+  shorter (30 m instead of 40 m for a fast vehicle), Predictive Efficient Drive is new, and the auto
+  anti-glare inside mirror
+  ([p. 165](3-before-driving/3-4-adjusting-the-steering-wheel-and-mirrors/inside-rear-view-mirror.md#page-165))
+  has no on/off setting. This list is not complete.
+- **Cars built from January 2026**: use
+  [PZ49X-9AQ47-EN](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/INDEX.md).
 
 This edition describes Toyota Safety Sense software Ver. 2 (p. 232). The software can be updated
 after purchase, so check the version in the car before answering questions about the driving support
-systems. For a car with Ver. 3, read the next edition instead:
+systems. For a car with Ver. 3, read PZ49X-9AQ47-EN instead:
 [Toyota Safety Sense software update, p. 237](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense-software-update.md#page-237)
 and the rest of its [section 4-5, pp. 237–338](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/README.md#4-5-using-the-driving-support-systems).
 That edition is written for newer cars, so it also describes equipment an older car may lack, such as

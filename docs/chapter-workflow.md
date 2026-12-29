@@ -354,6 +354,12 @@ Found in the second edition of the Corolla manual (PZ49X-9AQ47-EN):
 
 ## A new edition of a manual that is already here
 
+- Find every edition in between before naming the cars an edition covers. Toyota's catalogue
+  (<https://www.toyota.co.uk/customer/manuals>) lists each edition with its line-off date, which is
+  the "L/O" date on the cover. The newest edition's date is not the date its content came in.
+- An edition that differs only in a few points from one already here does not get its own folder. The
+  INDEX of the edition that is here names it (publication number, line-off date, where to find it)
+  and lists the differences, and the tables of manuals give the earlier starting date.
 - Compare the two PDFs first (word diff by topic title; section numbers may have shifted). The old
   edition stays; the new one gets its own folder.
 - Draft the new edition from its own PDF. The hand corrections of the old edition can be carried
