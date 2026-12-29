@@ -72,8 +72,7 @@ Use jumper cables that can reach the specified terminals and connecting point.
 5. Start the engine of the second vehicle. Increase the engine speed slightly and maintain at that level for approximately 5 minutes to recharge the 12-volt battery of your vehicle.
 6. Open and close any of the doors of your vehicle with the power switch OFF.
 7. Maintain the engine speed of the second vehicle and start the hybrid system of your vehicle by turning the power switch to ON.
-8. Make sure the “READY” indicator comes on. If the indicator does not come on, contact any authorized Toyota retailer or\
-   Toyota authorized repairer, or any reliable repairer.
+8. Make sure the “READY” indicator comes on. If the indicator does not come on, contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 9. Once the hybrid system has started, remove the jumper cables in the exact reverse order from which they were connected.
 10. M20A-FXS engine: Close the exclusive jump starting terminal cover and install the fuse box cover to its original position.
 

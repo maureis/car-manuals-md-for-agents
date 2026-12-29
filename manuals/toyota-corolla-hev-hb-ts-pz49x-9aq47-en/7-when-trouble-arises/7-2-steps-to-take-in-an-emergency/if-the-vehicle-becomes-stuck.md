@@ -30,7 +30,7 @@ Do not press the shift release button after shifting the shift lever to P.
 
 ### When it is difficult to free the vehicle
 
-Press the ![Figure, page 515](figures/p515-1.webp) switch to turn off TRC.
+Press the ![TRC OFF switch icon](figures/p515-1-trc-off-switch-icon.webp) switch to turn off TRC.
 
 ![Figure, page 515](figures/p515-2.webp)
 

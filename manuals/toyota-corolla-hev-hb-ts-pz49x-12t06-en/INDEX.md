@@ -9,11 +9,16 @@ Knowledge base built from the owner's manual for the Corolla hybrid, hatchback a
 pages of the manual 1:1, with the manual's illustrations in the section's `figures/` folder.
 
 Which cars it covers: the cover gives "L/O 08/01/2024", read here as the line-off (production) date,
-so the edition is taken to apply to cars built from 8 January 2024 until the next edition.
+so the edition is taken to apply to cars built from 8 January 2024 until the next edition,
+[PZ49X-9AQ47-EN](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/INDEX.md) (cars built from 1 October 2026).
 
 This edition describes Toyota Safety Sense software Ver. 2 (p. 232). The software can be updated
 after purchase, so check the version in the car before answering questions about the driving support
-systems.
+systems. For a car with Ver. 3, read the next edition instead:
+[Toyota Safety Sense software update, p. 237](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/4-5-using-the-driving-support-systems/toyota-safety-sense-software-update.md#page-237)
+and the rest of its [section 4-5, pp. 237–338](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/README.md#4-5-using-the-driving-support-systems).
+That edition is written for newer cars, so it also describes equipment an older car may lack, such as
+the camera of the [driver monitor, p. 247](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/4-driving/4-5-using-the-driving-support-systems/driver-monitor.md#page-247).
 
 How to use this index:
 

@@ -206,17 +206,15 @@ Close all windows. If dust thrown up by the vehicle is still drawn into the vehi
 
 ### Operation of the air conditioning system in Eco drive mode
 
+<a id="page-342"></a>
+
 - In Eco drive mode, the air conditioning system is controlled as follows to prioritize fuel efficiency:
   - Engine speed and compressor operation controlled to restrict heating/cooling capacity
   - Fan speed restricted when automatic mode is selected
 - To improve air conditioning performance, perform the following operations:
   - Adjust the fan speed
   - Turn off Eco drive mode (→[P.323](../../4-driving/4-5-using-the-driving-support-systems/driving-mode-select-switch.md#page-323))
-- Even when the drive mode is set to
-
-<a id="page-342"></a>
-
-Eco drive mode, the air conditioning eco mode can be turned off by pressing the “FAST/ECO” switch. (→[P.341](automatic-air-conditioning-system.md#page-341))
+- Even when the drive mode is set to Eco drive mode, the air conditioning eco mode can be turned off by pressing the “FAST/ECO” switch. (→[P.341](automatic-air-conditioning-system.md#page-341))
 
 ### When the outside temperature falls to nearly 0°C (32°F)
 

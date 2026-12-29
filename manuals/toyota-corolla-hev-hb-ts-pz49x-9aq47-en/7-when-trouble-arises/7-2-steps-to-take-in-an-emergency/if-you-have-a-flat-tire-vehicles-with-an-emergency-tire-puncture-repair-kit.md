@@ -154,7 +154,8 @@ The expiry date is shown on the bottle. Do not use sealant whose expiry date has
 
 **Hatchback**
 
-1. Vehicles with deck board: Open the deck board. (→[P.363](../../5-interior-features/5-3-using-the-storage-features/luggage-compartment-features.md#page-363)) Vehicles without deck board: Lift the deck mat.
+1. Vehicles with deck board: Open the deck board. (→[P.363](../../5-interior-features/5-3-using-the-storage-features/luggage-compartment-features.md#page-363))\
+   Vehicles without deck board: Lift the deck mat.
 
 ![Figure, page 481](figures/p481-1.webp)
 
@@ -246,9 +247,10 @@ Tire inflation pressure is specified on the label as shown. (→[P.525](../../8-
 
 `C` Inflate the tire until the specified air pressure.
 
-- If the tire inflation pressure is still lower than the specified point after inflation for 35 minutes with the switch to ![Figure, page 484](figures/p484-3.webp) (on), the tire is too damaged to be repaired. Turn the compressor switch to ![Switch off symbol](figures/p484-4-switch-off-symbol.webp) (off) and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
+- If the tire inflation pressure is still lower than the specified point after inflation for 35 minutes with the switch to ![Switch on symbol](figures/p484-3-switch-on-symbol.webp) (on), the tire is too damaged to be repaired. Turn the compressor switch to ![Switch off symbol](figures/p484-4-switch-off-symbol.webp) (off) and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 - If the tire inflation pressure exceeds the specified air pressure, let out some air to adjust the tire inflation pressure. (→[P.486](if-you-have-a-flat-tire-vehicles-with-an-emergency-tire-puncture-repair-kit.md#page-486), [525](../../8-vehicle-specifications/8-1-specifications/maintenance-data-fuel-oil-level-etc.md#page-525))
-16. Turn the compressor switch to ![Figure, page 484](figures/p484-5.webp) (off).
+
+16. Turn the compressor switch to ![Switch off symbol](figures/p484-5-switch-off-symbol.webp) (off).
 
 ![Figure, page 484](figures/p484-6.webp)
 
@@ -337,7 +339,7 @@ If the air pressure is under the designated pressure, turn the compressor switch
 >
 > - After inflation of the tire has completed, the sealant may splatter when the hose is disconnected or some air is let out of the tire.
 > - Follow the operation procedure to repair the tire. If the procedures not followed, the sealant may spray out.
-> - Keep back from the tire while it is being repaired, as there is a chance of it bursting while the repair operation is being performed. If you notice any cracks or deformation of the tire, turn ![Figure, page 487](figures/p487-1.webp) (off) the compressor switch and stop the repair operation immediately.
+> - Keep back from the tire while it is being repaired, as there is a chance of it bursting while the repair operation is being performed. If you notice any cracks or deformation of the tire, turn ![Switch off symbol](figures/p487-1-switch-off-symbol.webp) (off) the compressor switch and stop the repair operation immediately.
 > - The repair kit may overheat if operated for a long period of time. Do not operate the repair kit continuously for more than 40 minutes.
 > - Parts of the repair kit become hot during operation. Be careful when handling the repair kit during and after operation. Do not touch the metal part around the connecting area between the bottle and compressor. It will be extremely hot.
 > - Do not attach the vehicle speed warning sticker to an area other than the one indicated. If the sticker is attached to an area where an SRS airbag is located, such as the pad of the steering wheel, it may prevent the SRS airbag from operating properly.

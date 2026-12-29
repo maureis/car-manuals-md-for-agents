@@ -18,8 +18,9 @@ Vehicles and software covered:
   p. 6 links to the online manual.
 - Everything outside the multimedia system is in the vehicle's own manual, to which this one refers
   as the "Owner's manual". In this repository, with
-  the same model name on its cover (the print does not link the two editions):
-  [Corolla HEV HB-TS Owner's Manual, PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md).
+  the same model name on its cover (the print does not name the edition):
+  [Corolla HEV HB-TS Owner's Manual, PZ49X-9AQ47-EN](../toyota-corolla-hev-hb-ts-pz49x-9aq47-en/INDEX.md), for cars built from
+  October 2026, and [PZ49X-12T06-EN](../toyota-corolla-hev-hb-ts-pz49x-12t06-en/INDEX.md), for cars built from January 2024.
 
 How to use this index:
 

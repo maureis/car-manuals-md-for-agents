@@ -115,7 +115,7 @@ A warning with the tire pressure warning light and warning buzzer when there is 
 
 - When “Immediately Check Tire when Safe” is displayed (Emergency Warning)
 
-A warning with the tire pressure warning light and warning buzzer when there is a known level of low tire pressure with the appearance of the tire due to pressure suddenly lowering. (Ways of coping: →[P.466](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-466), [488](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-you-have-a-flat-tire-vehicles-with-an-emergency-tire-puncture-repair-kit.md#page-488))\
+A warning with the tire pressure warning light and warning buzzer when there is a known level of low tire pressure with the appearance of the tire due to pressure suddenly lowering. (Ways of coping: →[P.466](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-466), [488](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-you-have-a-flat-tire-vehicles-with-a-spare-tire.md#page-488))\
 However, the system may not be able to detect sudden tire ruptures (bursting, etc.).
 
 The tire pressure detected by the tire pressure warning system can be displayed on the multi-information display.

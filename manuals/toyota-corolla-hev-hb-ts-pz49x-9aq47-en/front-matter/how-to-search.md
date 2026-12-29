@@ -34,7 +34,7 @@ pages: [11, 11]
 
 ### Searching by title
 
-- Table of contents: →P.2
+- Table of contents: →[P.2](../INDEX.md)
 
 ![Figure, page 11](figures/p011-4.webp)
 

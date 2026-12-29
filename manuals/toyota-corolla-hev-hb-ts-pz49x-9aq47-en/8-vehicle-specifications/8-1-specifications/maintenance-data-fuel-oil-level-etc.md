@@ -48,7 +48,6 @@ pages: [518, 527]
 <tr><td>Rear</td><td>1530 mm (60.2 in.)</td></tr>
 <tr><td rowspan="2">Gross vehicle mass</td><td>2ZR-FXE engine</td><td>1835 kg (4045 lb.)*2<br>1885 kg (4156 lb.)*3</td></tr>
 <tr><td>M20A-FXS engine</td><td>1955 kg (4310 lb.)</td></tr>
-
 <tr><td rowspan="2">Maximum permissible axle capacity</td><td>Front</td><td>1050 kg (2315 lb.)</td></tr>
 <tr><td>Rear</td><td>970 kg (2138 lb.)</td></tr>
 <tr><td colspan="2">Drawbar load</td><td>75 kg (165 lb.)</td></tr>
@@ -191,7 +190,7 @@ How to read oil container labels:
 
 Either or both API registered marks are added to some oil containers to help you select the oil you should use.
 
-![Figure, page 523](figures/p523-1.webp)
+![API Service Symbol and ILSAC Certification Mark](figures/p523-1-api-service-symbol-and-ilsac-certification-mark.webp)
 
 `A` API Service Symbol
 
@@ -231,11 +230,9 @@ The International Lubricant Specification Advisory Committee (ILSAC) Certificati
 
 ## Electrical system (12-volt battery)
 
-12.0 V or higher<br>(Turn the power switch off and turn on the high beam headlights for 30 seconds.)
-
-Charging rates
-
-5 A max.</td></tr>
+<table>
+<tr><td>Open voltage at 20°C (68°F):</td><td>12.0 V or higher<br>(Turn the power switch off and turn on the high beam headlights for 30 seconds.)</td></tr>
+<tr><td>Charging rates</td><td>5 A max.</td></tr>
 </table>
 
 ## Hybrid transmission
@@ -255,8 +252,6 @@ If replacement is necessary, contact any authorized Toyota retailer or Toyota au
 >
 > Using transmission fluid other than the above type may cause abnormal noise or vibration, or ultimately damage the transmission of your vehicle.
 
-Open voltage at 20°C (68°F):
-
 <a id="page-525"></a>
 
 ## Brakes
@@ -274,7 +269,8 @@ Open voltage at 20°C (68°F):
 
 ## Steering
 
-Less than 30 mm (1.2 in.)</td></tr>
+<table>
+<tr><td>Free play</td><td>Less than 30 mm (1.2 in.)</td></tr>
 </table>
 
 ## Tires and wheels
@@ -283,14 +279,12 @@ Less than 30 mm (1.2 in.)</td></tr>
 
 <table>
 <tr><td>Tire size</td><td colspan="3">195/65R15 91H</td></tr>
-<tr><td rowspan="3">Tire inflation pressure (Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
+<tr><td rowspan="3">Tire inflation pressure<br>(Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
 <tr><td>More than 160 km/h (100 mph)</td><td>280 (2.8, 41)</td><td>270 (2.7, 39)</td></tr>
 <tr><td>160 km/h (100 mph) or less</td><td>250 (2.5, 36)</td><td>240 (2.4, 35)</td></tr>
 <tr><td>Wheel size</td><td colspan="3">15 × 6 1/2J</td></tr>
 <tr><td>Wheel nut torque</td><td colspan="3">103 N•m (10.5 kgf•m, 76 ft•lbf)</td></tr>
 </table>
-
-Free play
 
 <a id="page-526"></a>
 
@@ -298,7 +292,7 @@ Free play
 
 <table>
 <tr><td>Tire size</td><td colspan="3">205/55R16 91V</td></tr>
-<tr><td rowspan="3">Tire inflation pressure (Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
+<tr><td rowspan="3">Tire inflation pressure<br>(Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
 <tr><td>More than 160 km/h (100 mph)</td><td>Type A*:<br>280 (2.8, 41)<br>Type B*:<br>250 (2.5, 36)</td><td>Type A*:<br>270 (2.7, 39)<br>Type B*:<br>250 (2.5, 36)</td></tr>
 <tr><td>160 km/h (100 mph) or less</td><td>Type A*:<br>250 (2.5, 36)<br>Type B*:<br>220 (2.2, 32)</td><td>Type A*:<br>240 (2.4, 35)<br>Type B*:<br>220 (2.2, 32)</td></tr>
 <tr><td>Wheel size</td><td colspan="3">16 × 7J</td></tr>
@@ -311,7 +305,7 @@ Free play
 
 <table>
 <tr><td>Tire size</td><td colspan="3">225/45R17 91W</td></tr>
-<tr><td rowspan="3">Tire inflation pressure (Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
+<tr><td rowspan="3">Tire inflation pressure<br>(Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
 <tr><td>More than 160 km/h (100 mph)</td><td>260 (2.6, 38)</td><td>240 (2.4, 35)</td></tr>
 <tr><td>160 km/h (100 mph) or less</td><td>230 (2.3, 33)</td><td>210 (2.1, 30)</td></tr>
 <tr><td>Wheel size</td><td colspan="3">17 × 7 1/2J</td></tr>
@@ -320,14 +314,11 @@ Free play
 
 **18-inch tires**
 
-Tire size
-
-225/40R18 92W
-
 <a id="page-527"></a>
 
 <table>
-<tr><td rowspan="3">Tire inflation pressure (Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
+<tr><td>Tire size</td><td colspan="3">225/40R18 92W</td></tr>
+<tr><td rowspan="3">Tire inflation pressure<br>(Recommended cold tire inflation pressure)</td><td>Vehicle speed</td><td>Front wheel<br>kPa (kgf/cm² or bar, psi)</td><td>Rear wheel<br>kPa (kgf/cm² or bar, psi)</td></tr>
 <tr><td>More than 160 km/h (100 mph)</td><td>260 (2.6, 38)</td><td>240 (2.4, 35)</td></tr>
 <tr><td>160 km/h (100 mph) or less</td><td>230 (2.3, 33)</td><td>210 (2.1, 30)</td></tr>
 <tr><td>Wheel size</td><td colspan="3">18 × 8J</td></tr>
@@ -338,7 +329,7 @@ Tire size
 
 <table>
 <tr><td>Tire size</td><td>T125/70D17 98M</td></tr>
-<tr><td>Tire inflation pressure (Recommended cold tire inflation pressure)</td><td>420 kPa (4.2 kgf/cm² or bar, 60 psi)</td></tr>
+<tr><td>Tire inflation pressure<br>(Recommended cold tire inflation pressure)</td><td>420 kPa (4.2 kgf/cm² or bar, 60 psi)</td></tr>
 <tr><td>Wheel size</td><td>17 × 4T</td></tr>
 <tr><td>Wheel nut torque</td><td>103 N•m (10.5 kgf•m, 76 ft•lbf)</td></tr>
 </table>

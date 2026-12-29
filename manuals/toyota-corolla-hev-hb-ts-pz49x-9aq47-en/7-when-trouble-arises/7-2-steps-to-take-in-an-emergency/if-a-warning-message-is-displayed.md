@@ -287,7 +287,7 @@ The system or part shown on the multi-information display is malfunctioning. Hav
 
 ### If a message that indicates the need for referring to Owner’s Manual is displayed
 
-- If “Engine Coolant Temp High” is displayed, follow the instructions accordingly. (→[P.511](if-the-12-volt-battery-is-discharged.md#page-511))
+- If “Engine Coolant Temp High” is displayed, follow the instructions accordingly. (→[P.511](if-your-vehicle-overheats.md#page-511))
 - If “Exhaust Filter Full” is displayed, follow the instructions accordingly. (→[P.333](../../4-driving/4-5-using-the-driving-support-systems/gpf-gasoline-particulate-filter-system.md#page-333))
 - If any of the following messages are displayed on the multi-information display, it may indicate a malfunction. Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately.
   - “Smart Entry & Start System Malfunction”

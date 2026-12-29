@@ -308,9 +308,7 @@ When replacing a steel wheel with a steel wheel (including a compact spare tire)
 
 <a id="page-498"></a>
 
-When replacing an aluminum wheel with a steel wheel (including a compact spare tire), tighten the wheel nuts until the tapered portion `A` comes into loose contact with the disc wheel seat
-
-`B`.
+When replacing an aluminum wheel with a steel wheel (including a compact spare tire), tighten the wheel nuts until the tapered portion `A` comes into loose contact with the disc wheel seat `B`.
 
 ![Figure, page 498](figures/p498-1.webp)
 

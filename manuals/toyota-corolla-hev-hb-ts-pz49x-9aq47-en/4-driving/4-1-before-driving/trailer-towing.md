@@ -218,7 +218,7 @@ To maintain engine braking efficiency and charging system performance when using
 
 ### If the engine overheats
 
-Towing a loaded trailer up a long, steep incline in temperatures exceeding 30°C (85°F) may result in the engine overheating. If the engine coolant temperature gauge indicates that the engine is overheating, turn the air conditioning off immediately, leave the road and stop the vehicle in a safe place. (→[P.511](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-12-volt-battery-is-discharged.md#page-511))
+Towing a loaded trailer up a long, steep incline in temperatures exceeding 30°C (85°F) may result in the engine overheating. If the engine coolant temperature gauge indicates that the engine is overheating, turn the air conditioning off immediately, leave the road and stop the vehicle in a safe place. (→[P.511](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-your-vehicle-overheats.md#page-511))
 
 ### When parking the vehicle
 

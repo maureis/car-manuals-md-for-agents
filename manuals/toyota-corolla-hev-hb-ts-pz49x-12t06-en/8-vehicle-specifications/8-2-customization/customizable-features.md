@@ -124,7 +124,7 @@ Definition of symbols: O = Available, — = Not available
 <tr><td>Pop-up display*3</td><td>On</td><td>Off</td><td>—</td><td>O</td><td>—</td></tr>
 </table>
 
-\*1: For details about each function: →[P.109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-109), [115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-115)
+\*1: For details about each function: →[P.109](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-7-inch-display.md#page-109), [115](../../2-vehicle-status-information-and-indicators/2-1-instrument-cluster/multi-information-display-12-3-inch-display.md#page-115)
 
 \*2: The default setting varies according to country.
 

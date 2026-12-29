@@ -40,7 +40,9 @@ The installation of an RF-transmitter system in your vehicle could affect electr
 - SRS airbag system
 - Seat belt pretensioner system
 
-Be sure to check with any authorized Toyota retailer or Toyota authorized repairer, or any reliable <a id="page-7"></a> repairer for precautionary measures or special instructions regarding installation of an RF-transmitter system.
+<a id="page-7"></a>
+
+Be sure to check with any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer for precautionary measures or special instructions regarding installation of an RF-transmitter system.
 
 Further information regarding frequency bands, power levels, antenna positions and installation provisions for the installation of RF-transmitters, is available on request at any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 
@@ -79,10 +81,12 @@ Toyota may use the data recorded in this computer to diagnose malfunctions, cond
 
 Toyota will not disclose the recorded data to a third party except:
 
+<a id="page-8"></a>
+
   - With the consent of the vehicle owner or with the consent of the lessee if the vehicle is leased
   - In response to an official request by the police, a court of law or a government agency
   - For use by Toyota in a lawsuit
-  - For research purposes where the data is not tied to a specific vehicle or <a id="page-8"></a> vehicle owner
+  - For research purposes where the data is not tied to a specific vehicle or vehicle owner
 
 Image data and some associated data recorded by the vehicle can be erased by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 

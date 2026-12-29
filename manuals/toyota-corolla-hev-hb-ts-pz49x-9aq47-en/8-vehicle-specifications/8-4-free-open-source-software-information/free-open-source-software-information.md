@@ -24,7 +24,8 @@ http://www.opensourceautomotive.com/dcm/19MC/
 ## Gauges and meters
 
 This product contains Free/Open Source Software (FOSS).\
-The license information and/or the source code of such FOSS can be found at the following URL. https://www.denso.com/global/en/opensource/meter/toyota/
+The license information and/or the source code of such FOSS can be found at the following URL.\
+https://www.denso.com/global/en/opensource/meter/toyota/
 
 ## Digital Key
 

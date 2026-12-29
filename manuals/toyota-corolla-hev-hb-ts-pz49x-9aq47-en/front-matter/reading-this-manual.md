@@ -20,7 +20,7 @@ pages: [10, 10]
 
 | Symbols | Meanings |
 |---|---|
-|  |  |
+| ![Figure, page 10](figures/p010-1.webp) | WARNING:<br>Explains something that, if not obeyed, could cause death or serious injury to people. |
 | ![Figure, page 10](figures/p010-2.webp) | NOTICE:<br>Explains something that, if not obeyed, could cause damage to or a malfunction in the vehicle or its equipment. |
 | ![Figure, page 10](figures/p010-3.webp) | Indicates operating or working procedures. Follow the steps in numerical order. |
 
@@ -38,7 +38,7 @@ pages: [10, 10]
 | Symbols | Meanings |
 |---|---|
 | ![Figure, page 10](figures/p010-8.webp) | Indicates the component or position being explained. |
-| ![Figure, page 10](figures/p010-9.webp) | Means Do not, Do not do this, or Do not let this happen. |
+| ![Figure, page 10](figures/p010-9.webp) | Means **Do not**, **Do not do this**, or **Do not let this happen**. |
 
 ---
 

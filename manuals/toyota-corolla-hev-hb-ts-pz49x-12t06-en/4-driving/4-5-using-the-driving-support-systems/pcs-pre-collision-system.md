@@ -117,6 +117,8 @@ When driving at a low speed, if the accelerator pedal is strongly depressed and 
 
 When the system determines that the possibility of a collision is high, the Adaptive Variable Suspension system (→[P.326](driving-assist-systems.md#page-326)) controls the damping force of the shock absorbers to help maintain an appropriate vehicle posture.
 
+<a id="page-244"></a>
+
 > [!CAUTION]
 > **WARNING**
 >
@@ -136,12 +138,6 @@ When the system determines that the possibility of a collision is high, the Adap
 > - The emergency steering assist will be canceled when the system determines that lane departure prevention control has completed.
 > - Depending on operations performed by the driver, emergency steering assist may not operate or operation may be canceled.
 >   - If the accelerator pedal is depressed strongly, the steering wheel is turned heavily, the brake pedal is depressed, or the turn signal lever is operated, the system may determine that the driver is taking evasive action and the emergency steering assist may not operate.
-
-<a id="page-244"></a>
-
-> [!CAUTION]
-> **WARNING**
->
 >   - While the emergency steering assist is operating, if the accelerator pedal is depressed strongly, the steering wheel is turned heavily, or the brake pedal is depressed, the system may determine that the driver is taking evasive action and emergency steering assist operation may be canceled.
 >   - While the emergency steering assist is operating, if the steering wheel is held or turned in the opposite direction of system operation, emergency steering assist operation will be canceled.
 

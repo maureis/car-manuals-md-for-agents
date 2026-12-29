@@ -198,7 +198,7 @@ The gauges and meters can be customized in ![Figure, page 111](figures/p111-2.we
 > #### To prevent damage to the engine and its components
 >
 > - Do not let the indicator needle of the tachometer enter the red zone, which indicates the maximum engine speed.
-> - The engine may be overheating if the engine coolant temperature gauge is in the red zone (H). In this case, immediately stop the vehicle in a safe place, and check the engine after it has cooled completely. (→[P.511](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-the-12-volt-battery-is-discharged.md#page-511))
+> - The engine may be overheating if the engine coolant temperature gauge is in the red zone (H). In this case, immediately stop the vehicle in a safe place, and check the engine after it has cooled completely. (→[P.511](../../7-when-trouble-arises/7-2-steps-to-take-in-an-emergency/if-your-vehicle-overheats.md#page-511))
 
 ## Odometer and trip meter display
 

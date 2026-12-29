@@ -19,7 +19,8 @@ pages: [460, 461]
 
 ## Visible symptoms
 
-- Fluid leaks under the vehicle. (Water dripping from the air conditioning after use is normal.)
+- Fluid leaks under the vehicle.\
+  (Water dripping from the air conditioning after use is normal.)
 - Flat-looking tires or uneven tire wear
 - Engine coolant temperature gauge needle continually points higher than normal.
 

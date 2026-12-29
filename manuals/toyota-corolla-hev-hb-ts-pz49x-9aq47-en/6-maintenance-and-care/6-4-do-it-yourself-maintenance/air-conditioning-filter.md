@@ -30,9 +30,7 @@ pages: [438, 439]
 
 <a id="page-439"></a>
 
-4. Unlock the filter cover (`A`), pull the filter cover out of the claws
-
-(`B`), and remove the filter cover.
+4. Unlock the filter cover (`A`), pull the filter cover out of the claws (`B`), and remove the filter cover.
 
 ![Filter cover](figures/p439-1-filter-cover.webp)
 

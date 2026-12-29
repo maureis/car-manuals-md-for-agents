@@ -128,7 +128,8 @@ The console box lid can be slid forward or backward.
 >
 > #### Caution while driving
 >
-> Keep the console box closed. Injuries may result in the event of an accident or sudden braking.
+> Keep the console box closed.\
+> Injuries may result in the event of an accident or sudden braking.
 
 ## Open trays (if equipped)
 

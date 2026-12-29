@@ -34,7 +34,8 @@ pages: [457, 460]
 > #### While towing
 >
 > - When towing using cables or chains, avoid sudden starts, etc. which place excessive stress on the towing eyelets, cables or chains. The towing eyelets, cables or chains may become damaged, broken debris may hit people, and cause serious damage.
-> - Do not turn the power switch off. There is a possibility that the steering wheel is locked and cannot be operated.
+> - Do not turn the power switch off.\
+>   There is a possibility that the steering wheel is locked and cannot be operated.
 >
 > #### Installing towing eyelets to the vehicle
 >

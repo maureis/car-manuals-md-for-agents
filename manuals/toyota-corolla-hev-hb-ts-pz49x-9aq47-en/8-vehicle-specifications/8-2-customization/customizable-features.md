@@ -27,7 +27,7 @@ pages: [529, 544]
 2. Select “Vehicle customise”.
 3. Select the item to change the settings of from the list.
 
-For functions that can be turned on/off, select ![Figure, page 529](figures/p529-2.webp) (ON)/ ![Figure, page 529](figures/p529-3.webp) (OFF).
+For functions that can be turned on/off, select ![ON](figures/p529-2-on-toggle.webp) (ON)/ ![OFF](figures/p529-3-off-toggle.webp) (OFF).
 
 Various setting can be changed. Refer to the list of settings that can be changed for details.
 
@@ -359,16 +359,13 @@ Definition of symbols: O = Available, — = Not available
 
 ### Road Sign Assist (→[P.274](../../4-driving/4-5-using-the-driving-support-systems/rsa-road-sign-assist.md#page-274))
 
-<table>
-<tr><td rowspan="3">Function</td><td rowspan="3">Customized setting</td><td></td><td rowspan="3"><code>B</code></td><td rowspan="3"><code>C</code></td></tr>
-<tr><td><code>A</code></td></tr>
-<tr><td></td></tr>
-<tr><td>Road Sign Assist*2</td><td>• On<br>• Off</td><td>—</td><td>O</td><td>—</td></tr>
-<tr><td>Excess speed notification method*2</td><td>• None<br>• Visual<br>• Visual & Audible</td><td>—</td><td>O</td><td>—</td></tr>
-<tr><td>Other notifications method (For vehicles with a multimedia system)*2</td><td>• None<br>• Visual<br>• Visual & Audible</td><td>—</td><td>O</td><td>—</td></tr>
-<tr><td>Excess speed notification level*1, 2</td><td>• 10 km/h (5 mph)<br>• 5 km/h (3 mph)<br>• 2 km/h (1 mph)</td><td>—</td><td>O</td><td>—</td></tr>
-<tr><td>Speed limit change notification*2</td><td>• On<br>• Off</td><td>—</td><td>O</td><td>—</td></tr>
-</table>
+| Function | Customized setting | `A` | `B` | `C` |
+|---|---|---|---|---|
+| Road Sign Assist\*2 | • On<br>• Off | — | O | — |
+| Excess speed notification method\*2 | • None<br>• Visual<br>• Visual & Audible | — | O | — |
+| Other notifications method (For vehicles with a multimedia system)\*2 | • None<br>• Visual<br>• Visual & Audible | — | O | — |
+| Excess speed notification level\*1, 2 | • 10 km/h (5 mph)<br>• 5 km/h (3 mph)<br>• 2 km/h (1 mph) | — | O | — |
+| Speed limit change notification\*2 | • On<br>• Off | — | O | — |
 
 \*1: The customized setting varies according to country
 
@@ -376,12 +373,9 @@ Definition of symbols: O = Available, — = Not available
 
 ### Driver break suggestion (→[P.267](../../4-driving/4-5-using-the-driving-support-systems/lda-lane-departure-alert.md#page-267))
 
-<table>
-<tr><td rowspan="3">Function</td><td rowspan="3">Customized setting</td><td></td><td rowspan="3"><code>B</code></td><td rowspan="3"><code>C</code></td></tr>
-<tr><td><code>A</code></td></tr>
-<tr><td></td></tr>
-<tr><td>Driver break suggestion</td><td>• On<br>• Off</td><td>—</td><td>O</td><td>—</td></tr>
-</table>
+| Function | Customized setting | `A` | `B` | `C` |
+|---|---|---|---|---|
+| Driver break suggestion | • On<br>• Off | — | O | — |
 
 ### Driver monitor (→[P.247](../../4-driving/4-5-using-the-driving-support-systems/driver-monitor.md#page-247))
 
@@ -393,12 +387,9 @@ Definition of symbols: O = Available, — = Not available
 
 ### BSM (Blind Spot Monitor)\*1 (→[P.299](../../4-driving/4-5-using-the-driving-support-systems/bsm-blind-spot-monitor.md#page-299))
 
-<table>
-<tr><td rowspan="3">Function</td><td rowspan="3">Customized setting</td><td></td><td rowspan="3"><code>B</code></td><td rowspan="3"><code>C</code></td></tr>
-<tr><td><code>A</code></td></tr>
-<tr><td></td></tr>
-<tr><td>BSM (Blind Spot Monitor)</td><td>• On<br>• Off</td><td>—</td><td>O</td><td>—</td></tr>
-</table>
+| Function | Customized setting | `A` | `B` | `C` |
+|---|---|---|---|---|
+| BSM (Blind Spot Monitor) | • On<br>• Off | — | O | — |
 
 <a id="page-541"></a>
 

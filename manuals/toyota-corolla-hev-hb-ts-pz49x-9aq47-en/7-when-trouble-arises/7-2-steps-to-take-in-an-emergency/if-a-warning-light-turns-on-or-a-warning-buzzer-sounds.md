@@ -23,19 +23,19 @@ pages: [462, 471]
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 462](figures/p462-1.webp)<br>(Red) | Indicates that:<br>● The brake fluid level is low; or<br>● The brake system is malfunctioning<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. Continuing to drive the vehicle may be dangerous. |
+| ![Brake system warning light (red)](figures/p462-1-brake-system-warning-light-red.webp)<br>(Red) | Indicates that:<br>● The brake fluid level is low; or<br>● The brake system is malfunctioning<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. Continuing to drive the vehicle may be dangerous. |
 
 ### Brake system warning light (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 462](figures/p462-2.webp)<br>(Yellow) | Indicates a malfunction in:<br>● The regenerative braking system;<br>● The electronically controlled brake system; or<br>● The parking brake system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
+| ![Brake system warning light (yellow)](figures/p462-2-brake-system-warning-light-yellow.webp)<br>(Yellow) | Indicates a malfunction in:<br>● The regenerative braking system;<br>● The electronically controlled brake system; or<br>● The parking brake system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
 
 ### High coolant temperature warning light\* (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 462](figures/p462-3.webp) | Indicates that the engine coolant temperature is excessively high<br>→Immediately stop the vehicle in a safe place.<br>Handling method (→[P.511](if-your-vehicle-overheats.md#page-511)) |
+| ![High coolant temperature warning light](figures/p462-3-high-coolant-temperature-warning-light.webp) | Indicates that the engine coolant temperature is excessively high<br>→Immediately stop the vehicle in a safe place.<br>Handling method (→[P.511](if-your-vehicle-overheats.md#page-511)) |
 
 \*: This light illuminates on the multi-information display.
 
@@ -45,7 +45,7 @@ pages: [462, 471]
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 463](figures/p463-1.webp) | Indicates that the temperature of the hybrid system is excessively high<br>→Stop the vehicle in a safe place.<br>Handling method (→[P.511](if-your-vehicle-overheats.md#page-511)) |
+| ![Hybrid system overheat warning light](figures/p463-1-hybrid-system-overheat-warning-light.webp) | Indicates that the temperature of the hybrid system is excessively high<br>→Stop the vehicle in a safe place.<br>Handling method (→[P.511](if-your-vehicle-overheats.md#page-511)) |
 
 \*: This light illuminates on the multi-information display.
 
@@ -53,7 +53,7 @@ pages: [462, 471]
 
 | Warning light | Details/Actions |
 |---|---|
-|  | Indicates a malfunction in the vehicle’s charging system<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. |
+| ![Charging system warning light](figures/p463-2-charging-system-warning-light.webp) | Indicates a malfunction in the vehicle’s charging system<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. |
 
 \*: This light illuminates on the multi-information display.
 
@@ -61,7 +61,7 @@ pages: [462, 471]
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 463](figures/p463-2.webp) | Indicates that the engine oil pressure is excessively low<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. |
+| ![Low engine oil pressure warning light](figures/p463-3-low-engine-oil-pressure-warning-light.webp) | Indicates that the engine oil pressure is excessively low<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. |
 
 \*: This light illuminates on the multi-information display.
 
@@ -69,7 +69,7 @@ pages: [462, 471]
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 463](figures/p463-3.webp) | Indicates a malfunction in:<br>● The hybrid system;<br>● The electronic engine control system;<br>● The electronic throttle control system;<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. |
+| ![Malfunction indicator lamp](figures/p463-4-malfunction-indicator-lamp.webp) | Indicates a malfunction in:<br>● The hybrid system;<br>● The electronic engine control system;<br>● The electronic throttle control system;<br>→Immediately stop the vehicle in a safe place and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer. |
 
 <a id="page-464"></a>
 
@@ -77,19 +77,19 @@ pages: [462, 471]
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 464](figures/p464-1.webp) | Indicates a malfunction in:<br>● The SRS airbag system; or<br>● The seat belt pretensioner system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
+| ![SRS warning light](figures/p464-1-srs-warning-light.webp) | Indicates a malfunction in:<br>● The SRS airbag system; or<br>● The seat belt pretensioner system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
 
 ### ABS warning light
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 464](figures/p464-2.webp) | Indicates a malfunction in:<br>● The ABS; or<br>● The brake assist system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
+| ![ABS warning light](figures/p464-2-abs-warning-light.webp) | Indicates a malfunction in:<br>● The ABS; or<br>● The brake assist system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
 
 ### Inappropriate pedal operation warning light\* (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 464](figures/p464-3.webp) | When a buzzer sounds:<br>● Brake Override System is malfunctioning<br>● Drive-Start Control is malfunctioning<br>● Drive-Start Control is operating<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471))<br>When a buzzer does not sound:<br>Brake Override System is operating.<br>→Release the accelerator pedal and depress the brake pedal. |
+| ![Inappropriate pedal operation warning light](figures/p464-3-inappropriate-pedal-operation-warning-light.webp) | When a buzzer sounds:<br>● Brake Override System is malfunctioning<br>● Drive-Start Control is malfunctioning<br>● Drive-Start Control is operating<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471))<br>When a buzzer does not sound:<br>Brake Override System is operating.<br>→Release the accelerator pedal and depress the brake pedal. |
 
 \*: This light illuminates on the multi-information display.
 
@@ -97,25 +97,21 @@ pages: [462, 471]
 
 ### Electric power steering system warning light (warning buzzer)
 
-<table>
-<tr><td colspan="3">Warning light</td><td>Details/Actions</td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td><img src="figures/p465-1.webp" alt="Figure, page 465"></td><td></td><td>Indicates a malfunction in the EPS (Electric Power Steering) sys-</td></tr>
-<tr><td></td><td>(Red)</td><td></td><td>tem</td></tr>
-<tr><td></td><td>or</td><td></td><td>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable</td></tr>
-<tr><td></td><td></td><td></td><td>repairer immediately.</td></tr>
-<tr><td></td><td>(Yellow)</td><td></td><td></td></tr>
-<tr><td colspan="4">■ Low fuel level warning light</td></tr>
-<tr><td colspan="3">Warning light</td><td>Details/Actions</td></tr>
-<tr><td></td><td></td><td></td><td>Indicates that remaining fuel is approximately 6.4 L (1.7 gal., 1.4</td></tr>
-<tr><td></td><td><img src="figures/p465-3.webp" alt="Figure, page 465"></td><td></td><td>Imp. gal.) or less<br>→Refuel the vehicle.</td></tr>
-</table>
+| Warning light | Details/Actions |
+|---|---|
+| ![Electric power steering system warning light (red)](figures/p465-1-electric-power-steering-warning-light-red.webp)<br>(Red)<br>or<br>![Electric power steering system warning light (yellow)](figures/p465-2-electric-power-steering-warning-light-yellow.webp)<br>(Yellow) | Indicates a malfunction in the EPS (Electric Power Steering) system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
+
+### Low fuel level warning light
+
+| Warning light | Details/Actions |
+|---|---|
+| ![Low fuel level warning light](figures/p465-3-low-fuel-level-warning-light.webp) | Indicates that remaining fuel is approximately 6.4 L (1.7 gal., 1.4 Imp. gal.) or less<br>→Refuel the vehicle. |
 
 ### Driver’s and front passenger’s seat belt reminder light (warning buzzer)\*
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 465](figures/p465-4.webp) | Warns the driver and/or front passenger to fasten their seat belts<br>→Fasten the seat belt.<br>If the front passenger’s seat is occupied, the front passenger’s seat belt also needs to be fastened to make the warning light (warning buzzer) turn off. |
+| ![Driver's and front passenger's seat belt reminder light](figures/p465-4-front-seat-belt-reminder-light.webp) | Warns the driver and/or front passenger to fasten their seat belts<br>→Fasten the seat belt.<br>If the front passenger’s seat is occupied, the front passenger’s seat belt also needs to be fastened to make the warning light (warning buzzer) turn off. |
 
 \*: Driver’s and front passenger’s seat belt warning buzzer:
 
@@ -125,7 +121,7 @@ The driver’s and front passenger’s seat belt warning buzzer sounds to alert 
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 465](figures/p465-5.webp)<br>(if equipped) | Warns the rear passengers to fasten their seat belts<br>→Fasten the seat belt. |
+| ![Rear passengers' seat belt reminder lights](figures/p465-5-rear-seat-belt-reminder-lights.webp)<br>(if equipped) | Warns the rear passengers to fasten their seat belts<br>→Fasten the seat belt. |
 
 \*: Rear passengers’ seat belt warning buzzer:
 
@@ -137,13 +133,13 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 466](figures/p466-1.webp) | When the light comes on after blinking for approximately 1 minute:<br>Malfunction in the tire pressure warning system<br>→Have the system checked by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.<br>When the light comes on (a buzzer sounds):<br>Low tire inflation pressure from natural causes<br>→After the temperature of the tires has lowered sufficiently, check the inflation pressure of each tire and adjust them to the specified level. (→[P.435](../../6-maintenance-and-care/6-4-do-it-yourself-maintenance/tire-inflation-pressure.md#page-435))<br>Low tire inflation pressure from flat tire<br>→Immediately stop the vehicle in a safe place and perform the necessary actions. (→[P.469](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-469)) |
+| ![Tire pressure warning light](figures/p466-1-tire-pressure-warning-light.webp) | When the light comes on after blinking for approximately 1 minute:<br>Malfunction in the tire pressure warning system<br>→Have the system checked by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.<br>When the light comes on (a buzzer sounds):<br>Low tire inflation pressure from natural causes<br>→After the temperature of the tires has lowered sufficiently, check the inflation pressure of each tire and adjust them to the specified level. (→[P.435](../../6-maintenance-and-care/6-4-do-it-yourself-maintenance/tire-inflation-pressure.md#page-435))<br>Low tire inflation pressure from flat tire<br>→Immediately stop the vehicle in a safe place and perform the necessary actions. (→[P.469](if-a-warning-light-turns-on-or-a-warning-buzzer-sounds.md#page-469)) |
 
 ### Toyota parking assist-sensor OFF indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 466](figures/p466-2.webp)<br>(Flashes)<br>(if equipped) | Indicates a malfunction in the Toyota parking assist-sensor function<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately.<br>Indicates that the system is temporarily unavailable, possibly due to a sensor being dirty or covered with ice, etc.<br>→Follow the instructions displayed on the multi-information display. (→[P.306](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-306)) |
+| ![Toyota parking assist-sensor OFF indicator](figures/p466-2-parking-assist-sensor-off-indicator.webp)<br>(Flashes)<br>(if equipped) | Indicates a malfunction in the Toyota parking assist-sensor function<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately.<br>Indicates that the system is temporarily unavailable, possibly due to a sensor being dirty or covered with ice, etc.<br>→Follow the instructions displayed on the multi-information display. (→[P.306](../../4-driving/4-5-using-the-driving-support-systems/toyota-parking-assist-sensor.md#page-306)) |
 
 <a id="page-467"></a>
 
@@ -151,31 +147,31 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 467](figures/p467-1.webp) | Indicates a malfunction in the PCS (Pre-Collision System).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471))<br>If the PCS (Pre-Collision System) or VSC (Vehicle Stability Control) system is disabled, the PCS warning light will illuminate.<br>→[P.248](../../4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-248) |
+| ![PCS warning light](figures/p467-1-pcs-warning-light.webp) | Indicates a malfunction in the PCS (Pre-Collision System).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471))<br>If the PCS (Pre-Collision System) or VSC (Vehicle Stability Control) system is disabled, the PCS warning light will illuminate.<br>→[P.248](../../4-driving/4-5-using-the-driving-support-systems/pcs-pre-collision-system.md#page-248) |
 
 ### LTA indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 467](figures/p467-2.webp)<br>(Yellow) | Indicates a malfunction in the LTA (Lane Tracing Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
+| ![LTA indicator](figures/p467-2-lta-indicator.webp)<br>(Yellow) | Indicates a malfunction in the LTA (Lane Tracing Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
 
 ### LDA indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 467](figures/p467-3.webp)<br>(Yellow) | Indicates a malfunction in the LDA (Lane Departure Alert).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
+| ![LDA indicator](figures/p467-3-lda-indicator.webp)<br>(Yellow) | Indicates a malfunction in the LDA (Lane Departure Alert).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
 
 ### PDA indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 467](figures/p467-4.webp)<br>(Yellow) | Indicates a malfunction in the PDA (Proactive Driving Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
+| ![PDA indicator](figures/p467-4-pda-indicator.webp)<br>(Yellow) | Indicates a malfunction in the PDA (Proactive Driving Assist).<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
 
 ### Dynamic radar cruise control indicator (warning buzzer)
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 467](figures/p467-5.webp)<br>(Yellow) | Indicates a malfunction in the dynamic radar cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
+| ![Dynamic radar cruise control indicator](figures/p467-5-dynamic-radar-cruise-control-indicator.webp)<br>(Yellow) | Indicates a malfunction in the dynamic radar cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
 
 <a id="page-468"></a>
 
@@ -183,13 +179,13 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 468](figures/p468-1.webp)<br>(Yellow) | Indicates a malfunction in the cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
+| ![Cruise control indicator](figures/p468-1-cruise-control-indicator.webp)<br>(Yellow) | Indicates a malfunction in the cruise control.<br>→Follow the instructions displayed on the multi-information display. (→[P.471](if-a-warning-message-is-displayed.md#page-471)) |
 
 ### Driving assist information indicator
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 468](figures/p468-2.webp) | Indicates either of the following systems may be malfunctioning.<br>● PCS (Pre-Collision System)<br>● LDA (Lane Departure Alert)<br>→Follow the instructions displayed on the multi-information display.<br>Indicates any of the following systems are malfunctioning, disabled, or turned off.<br>● PKSB (Parking Support Brake)\*<br>● BSM (Blind Spot Monitor)\*<br>● RCTA (Rear crossing traffic alert)\*<br>● Safe Exit Assist \* →Follow the instructions displayed on the multi-information display. |
+| ![Driving assist information indicator](figures/p468-2-driving-assist-information-indicator.webp) | Indicates either of the following systems may be malfunctioning.<br>● PCS (Pre-Collision System)<br>● LDA (Lane Departure Alert)<br>→Follow the instructions displayed on the multi-information display.<br>Indicates any of the following systems are malfunctioning, disabled, or turned off.<br>● PKSB (Parking Support Brake)\*<br>● BSM (Blind Spot Monitor)\*<br>● RCTA (Rear crossing traffic alert)\*<br>● Safe Exit Assist \*<br>→Follow the instructions displayed on the multi-information display. |
 
 \*: If equipped
 
@@ -197,7 +193,7 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 468](figures/p468-3.webp) | Indicates a malfunction in:<br>● The VSC system;<br>● The TRC system; or<br>● The hill-start assist control system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
+| ![Slip indicator](figures/p468-3-slip-indicator.webp) | Indicates a malfunction in:<br>● The VSC system;<br>● The TRC system; or<br>● The hill-start assist control system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
 
 <a id="page-469"></a>
 
@@ -205,13 +201,13 @@ The rear passengers’ seat belt warning buzzer sounds to alert the rear passeng
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 469](figures/p469-1.webp)<br>(Flashes) | It is possible that the parking brake is not fully engaged or released<br>→Operate the parking brake switch once again.<br>This light comes on the parking brake is not released. If the light turns off after the parking brakes is fully released, the system is operating normally. |
+| ![Parking brake indicator](figures/p469-1-parking-brake-indicator.webp)<br>(Flashes) | It is possible that the parking brake is not fully engaged or released<br>→Operate the parking brake switch once again.<br>This light comes on the parking brake is not released. If the light turns off after the parking brakes is fully released, the system is operating normally. |
 
 ### Brake hold operated indicator
 
 | Warning light | Details/Actions |
 |---|---|
-| ![Figure, page 469](figures/p469-2.webp)<br>(Flashes) | Indicates a malfunction in the brake hold system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
+| ![Brake hold operated indicator](figures/p469-2-brake-hold-operated-indicator.webp)<br>(Flashes) | Indicates a malfunction in the brake hold system<br>→Have the vehicle inspected by any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer immediately. |
 
 ### Warning buzzer
 

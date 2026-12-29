@@ -246,6 +246,7 @@ Tire inflation pressure is specified on the label as shown. (→[P.511](../../8-
 
 - If the tire inflation pressure is still lower than the specified point after inflation for 35 minutes with the switch to ![Switch on symbol](figures/p466-7-switch-on-symbol.webp) (on), the tire is too damaged to be repaired. Turn the compressor switch to ![Switch off symbol](figures/p466-8-switch-off-symbol.webp) (off) and contact any authorized Toyota retailer or Toyota authorized repairer, or any reliable repairer.
 - If the tire inflation pressure exceeds the specified air pressure, let out some air to adjust the tire inflation pressure. (→[P.469](if-you-have-a-flat-tire-vehicles-with-an-emergency-tire-puncture-repair-kit.md#page-469), [511](../../8-vehicle-specifications/8-1-specifications/maintenance-data-fuel-oil-level-etc.md#page-511))
+
 16. Turn the compressor switch to ![Switch off symbol](figures/p467-1-switch-off-symbol.webp) (off).
 
 ![Figure, page 467](figures/p467-2.webp)
