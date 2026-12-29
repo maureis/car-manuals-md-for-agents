@@ -1,0 +1,29 @@
+<!-- Included by the Primer theme in every page's <head>.
+     Renders GitHub alerts ("> [!NOTE]" etc.), which Jekyll's kramdown leaves as plain blockquotes. -->
+<style>
+  .markdown-body blockquote.gh-alert { color: inherit; padding: .5rem 1rem; border-left: .25em solid var(--alert-color); }
+  .gh-alert-title { font-weight: 600; color: var(--alert-color); margin-bottom: .25rem !important; }
+  .gh-alert-note      { --alert-color: #0969da; }
+  .gh-alert-tip       { --alert-color: #1a7f37; }
+  .gh-alert-important { --alert-color: #8250df; }
+  .gh-alert-warning   { --alert-color: #9a6700; }
+  .gh-alert-caution   { --alert-color: #cf222e; }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var marker = /^\s*\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*(<br\s*\/?>)?\s*/i;
+    document.querySelectorAll(".markdown-body blockquote").forEach(function (bq) {
+      var p = bq.querySelector("p");
+      var m = p && bq.firstElementChild === p && p.innerHTML.match(marker);
+      if (!m) return;
+      var type = m[1].toLowerCase();
+      p.innerHTML = p.innerHTML.replace(marker, "");
+      if (!p.textContent.trim()) p.remove();
+      var title = document.createElement("p");
+      title.className = "gh-alert-title";
+      title.textContent = type.charAt(0).toUpperCase() + type.slice(1);
+      bq.prepend(title);
+      bq.classList.add("gh-alert", "gh-alert-" + type);
+    });
+  });
+</script>
