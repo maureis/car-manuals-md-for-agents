@@ -17,6 +17,10 @@ plugins:
 # Every manual and supplement folder needs an entry (docs/conventions.md, "Website").
 defaults:
   - scope:
+      path: manuals/bmw-4-series-gran-coupe-01405b8f5c5-en
+    values:
+      title_suffix: "BMW 4 Series Gran Coupé Owner's Handbook (01405B8F5C5)"
+  - scope:
       path: manuals/toyota-corolla-hev-hb-ts-pz49x-12t06-en
     values:
       title_suffix: "Toyota Corolla HEV HB-TS Owner's Manual (PZ49X-12T06-EN)"
